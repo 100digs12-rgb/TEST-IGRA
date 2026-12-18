@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Таверна и арсенал · Обзор базы</title>
+<style>
+:root{color-scheme:dark;--paper:#f9ecd4;--gold:#ffcf80;--dim:#c4b5aa;--edge:#594336;--link:#91ede1;--bg:#14131c}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 3vw 7rem;max-width:1640px;background:var(--bg);color:var(--paper);font:17px/1.5 "Segoe UI",sans-serif}
+nav,header,footer{display:flex;align-items:center;gap:1.15em;flex-wrap:wrap}
+nav{padding:1.2em 0;border-bottom:1px solid var(--edge);font-size:.92em}nav strong{margin-right:auto;letter-spacing:.11em}
+h1,h2,h3{font:normal clamp(1.7rem,2.4vw,2.8rem)/1.12 Georgia,serif;color:var(--gold);margin:0}
+h1{font-size:clamp(2.85rem,5.75vw,6.6rem);letter-spacing:-.03em;margin:.1em 0 .11em}
+h3{font-size:1.35rem;margin:1.5rem 0 .7rem}p{margin:.7em 0 1.4em;max-width:78ch;color:var(--dim)}p strong{color:var(--paper)}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover,button:hover{color:white}a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+.hero{margin:3.3rem 0 2.5rem}.hero small{color:var(--gold);letter-spacing:.18em}
+.hero p{font-size:1.08rem}
+kbd{font:600 .94em "Segoe UI",sans-serif;border:1px solid #735a42;border-bottom-width:2px;border-radius:4px;padding:.05em .37em;background:#312429;color:var(--gold);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.55rem}
+article header{margin:0 0 1.1em;gap:.6em}
+header span{font-variant-numeric:tabular-nums;color:#b29b8c;align-self:baseline}header a{margin-left:auto;font-size:.95em}
+video,img{display:block;width:100%;border-radius:4px}video{aspect-ratio:16/9;background:#080812}
+.markers{display:flex;flex-flow:row wrap;margin:.84em 0;gap:6px}
+button{color:var(--paper);background:#211e27;padding:.48em .62em;text-align:left;border:1px solid #504141;border-radius:5px;font:inherit;font-size:.9em;cursor:pointer}
+button span{color:var(--gold);font-variant-numeric:tabular-nums;font-size:.9em;margin-right:.46em}
+button:hover,button[aria-current="true"]{background:#45312b;border-color:#e0a75c}
+section,footer{border-top:1px solid var(--edge);padding-top:2rem;margin-top:3rem}
+figure{margin:0}figure a{display:block}figure a:hover img{outline:1px solid var(--gold)}figcaption{font-size:.94rem;color:var(--dim);margin-top:.46em}
+.third{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip{margin:1em 0 2.5rem}.strip figure{border:1px solid var(--edge);padding:10px}
+table{width:100%;max-width:1050px;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.6em .8em;border-bottom:1px solid #483947}th{font-weight:500}.table{overflow:auto}td{white-space:nowrap}
+footer{color:var(--dim);font-size:.9em}footer a:last-child{margin-left:auto}
+@media(max-width:990px){.grid{grid-template-columns:1fr}.four,.third{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{margin:2rem 0}article{margin-bottom:1.5rem}}
+@media(max-width:600px){body{font-size:15px}.four,.third{grid-template-columns:1fr}nav strong{width:100%}nav{gap:.7em}header h2{font-size:1.5rem}th,td{font-size:.83em;padding:.6em}article header{gap:.4em}}
+.walk{display:grid;grid-template-columns:2fr 1fr;gap:1.55rem;align-items:start}
+.walk svg{width:100%;margin:auto;border:1px solid var(--edge);background:#201c27;border-radius:4px;max-width:530px}
+@media(max-width:850px){.walk{grid-template-columns:1fr}}
+</style></head>
+<body id="top">
+<nav aria-label="Разделы"><strong>БАЗА &nbsp; / &nbsp; BLENDER 5.3</strong><a href="#walk">Маршрут</a><a href="Проходы.html">План этажей</a><a href="#scenes">Кадры</a><a href="Модели.html">63 модели</a><a href="Движения.html">32 движения</a><a href="#compare">Правки</a><a href="#hud">Интерфейс</a><a href="../README.md">Управление</a></nav>
+<main><div class="hero"><small>ПОЛИГОН &nbsp; · &nbsp; ИСКАТЕЛЬ REFIT3</small>
+<h1>Таверна и арсенал</h1>
+<p>Для прогулки откройте <strong>Start.cmd</strong> в папке «База». Нажмите <kbd>F1</kbd> для перехода к любой станции, <kbd>E</kbd> для действия и <kbd>V</kbd> для смены камеры. Здесь можно выбрать главу и посмотреть её со звуком.</p>
+</div>
+<div class="grid"><article><header><span>01</span><h2>Зал и кабина</h2><a href="Обзор.mp4">37,79 с ↗</a></header>
+<video controls playsinline preload="metadata" poster="Video/Обзор-0.png" aria-label="Зал и кабина" src="Обзор.mp4"></video>
+<div class="markers" aria-label="Главы"><button data-second="0"><span>0:00</span>Старт</button><button data-second="2.208"><span>0:02</span>Места у огня</button><button data-second="7"><span>0:07</span>Гардероб</button><button data-second="12.917"><span>0:12</span>Вид снаружи</button><button data-second="17.875"><span>0:17</span>Повар</button><button data-second="25.708"><span>0:25</span>Зелья</button><button data-second="28.667"><span>0:28</span>Воскрешение</button><button data-second="32.917"><span>0:32</span>Лифт</button><button data-second="35.375"><span>0:35</span>Сценарии F1</button></div></article>
+<article><header><span>02</span><h2>Арсенал и тир</h2><a href="Арсенал.mp4">33,58 с ↗</a></header>
+<video controls playsinline preload="metadata" poster="Video/Арсенал-2.png" aria-label="Арсенал и тир" src="Арсенал.mp4"></video>
+<div class="markers" aria-label="Главы"><button data-second="0"><span>0:00</span>Лестница</button><button data-second="5.958"><span>0:05</span>Оружейная</button><button data-second="10.292"><span>0:10</span>Малый пресс</button><button data-second="14.542"><span>0:14</span>Большой пресс</button><button data-second="19.792"><span>0:19</span>Ковка</button><button data-second="25.24"><span>0:25</span>Третий удар</button><button data-second="26.5"><span>0:26</span>Припасы</button><button data-second="28.667"><span>0:28</span>Манекены</button><button data-second="31.875"><span>0:31</span>Камера V</button></div></article></div>
+<p>Записи собраны по игровым командам с помощью рендера полигона. Между эпизодами использованы переходы и выдача тестовых предметов. Стереодорожка сведена из событий игры. Видео 1280 × 720, 24 кадра в секунду.</p>
+<section id="walk"><article><header><span>03</span><h2>Пешком через оба этажа</h2><a href="Маршрут.mp4">55,29 с ↗</a></header>
+<p>Один проход от старта без монтажных склеек и быстрых переходов. Жёлтая точка на схеме следует за игроком. Выберите главу или перетащите ползунок видео.</p>
+<div class="walk"><div><video id="walkvideo" controls playsinline preload="metadata" poster="Video/Маршрут-6.png" src="Маршрут.mp4" aria-label="Маршрут по базе"></video>
+<div class="markers" aria-label="Разделы прогулки"><button data-second="0"><span>0:00</span>Старт</button><button data-second="6.042"><span>0:06</span>Кабина</button><button data-second="12.25"><span>0:12</span>К лестнице</button><button data-second="17.458"><span>0:17</span>Спуск</button><button data-second="22.708"><span>0:22</span>Арсенал</button><button data-second="29.292"><span>0:29</span>Стрельбище</button><button data-second="34.208"><span>0:34</span>Обратный путь</button><button data-second="42.292"><span>0:42</span>Подъём</button><button data-second="48.5"><span>0:48</span>У камина</button></div></div>
+<svg viewBox="0 0 400 460" role="img" aria-label="Схема этажа и положение игрока"><g id="level0" ><text id="tit0" x="17" y="24" font-size="16" fill="#ffcf80" font-weight="600">ГЛАВНЫЙ ЗАЛ  ·  0 м</text>
+<g transform="translate(200 273) scale(17 -17)">
+<path d="M-9.6 -6.5 L-9.6 6.5 H-.77 V10.7 H3.27 V6.5 H9.6 V-6.5 Z" fill="#402729" stroke="#ad8861" stroke-width=".08"/>
+<g fill="#a44f35" stroke="#edba70" stroke-width=".045"><rect transform="translate(-6.48 5.86) rotate(0)" x="-2.02" y="-0.64" width="4.04" height="1.28" rx=".095"/><rect transform="translate(-6.2 0) rotate(180)" x="-1.445" y="-0.56" width="2.89" height="1.12" rx=".095"/><rect transform="translate(-8.28 2.86) rotate(45)" x="-0.68" y="-0.56" width="1.36" height="1.12" rx=".095"/><rect transform="translate(-4.12 2.86) rotate(-45)" x="-0.68" y="-0.56" width="1.36" height="1.12" rx=".095"/><rect transform="translate(-6.2 2.28) rotate(0)" x="-0.66" y="-0.66" width="1.32" height="1.32" rx=".095"/><rect transform="translate(-2.97 5.85) rotate(0)" x="-0.985" y="-0.575" width="1.97" height="1.15" rx=".095"/><rect transform="translate(5.07 5.86) rotate(0)" x="-0.67" y="-0.575" width="1.34" height="1.15" rx=".095"/><rect transform="translate(7.13 3.98) rotate(-90)" x="-0.615" y="-0.615" width="1.23" height="1.23" rx=".095"/><rect transform="translate(7.13 1.98) rotate(-90)" x="-1.3" y="-0.565" width="2.6" height="1.13" rx=".095"/><rect transform="translate(7.13 -2.16) rotate(-90)" x="-2.84" y="-0.565" width="5.68" height="1.13" rx=".095"/><rect transform="translate(8.32 2.28) rotate(-90)" x="-0.525" y="-0.35" width="1.05" height="0.7" rx=".095"/></g>
+<path d="M-7.55 -6.5H-.55V-2.38H-2.75V-4.3H-7.55Z" fill="#75513c" stroke="#c89251" stroke-width=".09"/>
+<path d="M-7.25 -6.5v2.2M-6.95 -6.5v2.2M-6.65 -6.5v2.2M-6.35 -6.5v2.2M-6.05 -6.5v2.2M-5.75 -6.5v2.2M-5.45 -6.5v2.2M-5.15 -6.5v2.2M-4.85 -6.5v2.2M-4.55 -6.5v2.2M-4.25 -6.5v2.2M-3.95 -6.5v2.2M-3.65 -6.5v2.2M-3.35 -6.5v2.2M-3.05 -6.5v2.2M-2.75 -3.98h2.2M-2.75 -3.66h2.2M-2.75 -3.34h2.2M-2.75 -3.02h2.2M-2.75 -2.70h2.2" stroke="#c89251" stroke-width=".056"/>
+<polyline points="0.05,-3.08 1.2579,-1.9929 1.25,8.8821 1.25,-3.2429 -8.2498,-3.2999 -8.2702,-5.4248 -1.6453,-5.4" fill="none" stroke="#88eee4" stroke-linecap="round" stroke-dasharray=".1 .29" stroke-width=".115"/>
+<g id="here0" transform="translate(.05 -3.08)"><circle r=".87" fill="#fff49c" opacity=".22"/><circle r=".432" fill="#fff49c" stroke="#1b151e" stroke-width=".11"/></g>
+</g><g font-size="14" font-weight="600" stroke="#1c1323" stroke-width="2.6" paint-order="stroke" fill="#f3e7d4">
+<text x="88.65" y="197.18" text-anchor="middle">Камин</text><text x="152.23" y="202.95999999999998" text-anchor="middle">Шкаф</text><text x="221.25" y="106.74000000000001" text-anchor="middle">Лифт</text><text x="270.21" y="205.34" text-anchor="middle">Аппарат</text><text x="94.6" y="297.99" text-anchor="middle">Диван</text><text x="288.4" y="271.3" text-anchor="middle">Лавка</text><text x="111.43" y="338.45" text-anchor="middle">Лестница</text><text x="207.99" y="348.31" text-anchor="middle">Старт</text></g></g><g id="level1" style="display:none"><text id="tit1" x="17" y="24" font-size="16" fill="#ffcf80" font-weight="600">АРСЕНАЛ  ·  −4,4 м</text>
+<g transform="translate(200 331) scale(17 -17)">
+<path d="M-9.6 -6.5 L-9.6 6.5 H-4.5 V17.4 H4.5 V6.5 H9.6 V-6.5 Z" fill="#26263e" stroke="#ad8861" stroke-width=".08"/>
+<g fill="#79628f" stroke="#edba70" stroke-width=".045"><rect transform="translate(-8.54 0.15) rotate(90)" x="-2.5" y="-0.775" width="5" height="1.55" rx=".095"/><rect transform="translate(-8.54 -1.22) rotate(90)" x="-0.715" y="-0.46" width="1.43" height="0.92" rx=".095"/><rect transform="translate(-8.54 0.99) rotate(90)" x="-1.185" y="-0.46" width="2.37" height="0.92" rx=".095"/><rect transform="translate(-5.77 5.78) rotate(0)" x="-2.34" y="-0.69" width="4.68" height="1.38" rx=".095"/><rect transform="translate(-6.61 6.12) rotate(0)" x="-1.305" y="-0.31" width="2.61" height="0.62" rx=".095"/><rect transform="translate(5.65 5.43) rotate(0)" x="-1.425" y="-0.71" width="2.85" height="1.42" rx=".095"/><rect transform="translate(9.02 0.77) rotate(-90)" x="-2.67" y="-0.52" width="5.34" height="1.04" rx=".095"/><circle cx="-1.42" cy="10.66" r=".5"/><circle cx="1.47" cy="15.17" r=".5"/></g>
+<path d="M-7.55 -6.5H-.55V-2.38H-2.75V-4.3H-7.55Z" fill="#75513c" stroke="#c89251" stroke-width=".09"/>
+<path d="M-7.25 -6.5v2.2M-6.95 -6.5v2.2M-6.65 -6.5v2.2M-6.35 -6.5v2.2M-6.05 -6.5v2.2M-5.75 -6.5v2.2M-5.45 -6.5v2.2M-5.15 -6.5v2.2M-4.85 -6.5v2.2M-4.55 -6.5v2.2M-4.25 -6.5v2.2M-3.95 -6.5v2.2M-3.65 -6.5v2.2M-3.35 -6.5v2.2M-3.05 -6.5v2.2M-2.75 -3.98h2.2M-2.75 -3.66h2.2M-2.75 -3.34h2.2M-2.75 -3.02h2.2M-2.75 -2.70h2.2" stroke="#c89251" stroke-width=".056"/>
+<polyline points="-1.6453,-5.4 -1.65,-1.4 -0.0296,-0.0252 -0.0001,8.4748 0,14.9748" fill="none" stroke="#88eee4" stroke-linecap="round" stroke-dasharray=".1 .29" stroke-width=".115"/>
+<g id="here1" transform="translate(.05 -3.08)"><circle r=".87" fill="#fff49c" opacity=".22"/><circle r=".432" fill="#fff49c" stroke="#1b151e" stroke-width=".11"/></g>
+</g><g font-size="14" font-weight="600" stroke="#1c1323" stroke-width="2.6" paint-order="stroke" fill="#f3e7d4">
+<text x="101.4" y="260.62" text-anchor="middle">Ковка</text><text x="291.8" y="263" text-anchor="middle">Сундук</text><text x="90.69" y="327.6" text-anchor="middle">Прессы</text><text x="303.7" y="337.8" text-anchor="middle">Припасы</text><text x="200" y="53.89999999999998" text-anchor="middle">Тир</text><text x="111.6" y="395.26" text-anchor="middle">Лестница</text></g></g></svg></div>
+</article></section>
+<section id="scenes"><h2>Проверка в окне Blender</h2><p>Кадры получены во время прогона с событиями клавиатуры и мыши. Любое изображение можно открыть в полном размере.</p>
+<div class="grid third"><figure><a href="InputCheck/served.png"><img loading="lazy" src="InputCheck/served.png" alt="Готовая порция на прилавке"></a><figcaption>Готовая порция на прилавке</figcaption></figure>
+<figure><a href="InputCheck/Small.png"><img loading="lazy" src="InputCheck/Small.png" alt="Кристалл в малом прессе"></a><figcaption>Кристалл в малом прессе</figcaption></figure>
+<figure><a href="InputCheck/Large.png"><img loading="lazy" src="InputCheck/Large.png" alt="Двуручный хват большого рычага"></a><figcaption>Двуручный хват большого рычага</figcaption></figure>
+<figure><a href="InputCheck/forge.png"><img loading="lazy" src="InputCheck/forge.png" alt="Серия ударов молотком"></a><figcaption>Серия ударов молотком</figcaption></figure>
+<figure><a href="InputCheck/damage.png"><img loading="lazy" src="InputCheck/damage.png" alt="Прицел и сумма урона"></a><figcaption>Прицел и сумма урона</figcaption></figure>
+<figure><a href="InputCheck/revive.png"><img loading="lazy" src="InputCheck/revive.png" alt="Воскрешение союзника"></a><figcaption>Воскрешение союзника</figcaption></figure></div>
+</section>
+<section><h2>Свет в редактируемой сцене</h2><p>Четыре вида из «База.blend» в Cycles. Это кадры для проверки материалов, расстановки света и теней.</p>
+<div class="grid"><figure><a href="Light/hall.png"><img loading="lazy" src="Light/hall.png" alt="Зал с открытой кабиной"></a><figcaption>Зал с открытой кабиной</figcaption></figure>
+<figure><a href="Light/fire.png"><img loading="lazy" src="Light/fire.png" alt="Камин и диван"></a><figcaption>Камин и диван</figcaption></figure>
+<figure><a href="Light/shop.png"><img loading="lazy" src="Light/shop.png" alt="Два прилавка"></a><figcaption>Два прилавка</figcaption></figure>
+<figure><a href="Light/vault.png"><img loading="lazy" src="Light/vault.png" alt="Арка и подземный зал"></a><figcaption>Арка и подземный зал</figcaption></figure></div>
+</section>
+<section><h2>Модели и крепления</h2><p>В <a href="Модели.html">галерее моделей</a> доступны исходные листы, габариты, пять основных ракурсов и раскрывающаяся разборка каждого модуля.</p>
+<div class="grid strip"><figure><a href="Models/Angles/Closet.png"><img loading="lazy" src="Models/Angles/Closet.png" alt="Створки, петли и украшения гардероба"></a><figcaption>Створки, петли и украшения гардероба</figcaption></figure>
+<figure><a href="Models/Angles/Large.png"><img loading="lazy" src="Models/Angles/Large.png" alt="Рама, плита, шток и рычаг большого пресса"></a><figcaption>Рама, плита, шток и рычаг большого пресса</figcaption></figure></div>
+</section>
+<section id="compare"><h2>Что изменилось</h2>
+<h3>Кисть повара</h3><div class="grid"><figure><a href="V07/chef.png"><img loading="lazy" src="V07/chef.png" alt="V07 · Фаланги расходились при движении"></a><figcaption>V07 · Фаланги расходились при движении</figcaption></figure>
+<figure><a href="V08/chef.png"><img loading="lazy" src="V08/chef.png" alt="V08 · Кисти и одежда двигаются со скелетом"></a><figcaption>V08 · Кисти и одежда двигаются со скелетом</figcaption></figure></div>
+<h3>Посадка Искателя</h3><div class="grid"><figure><a href="Third02/seat3p-0.8.png"><img loading="lazy" src="Third02/seat3p-0.8.png" alt="Ранний вариант · Голени скрывались в диване"></a><figcaption>Ранний вариант · Голени скрывались в диване</figcaption></figure>
+<figure><a href="Third03/seat3p-0.85.png"><img loading="lazy" src="Third03/seat3p-0.85.png" alt="После смещения таза и настройки суставов"></a><figcaption>После смещения таза и настройки суставов</figcaption></figure></div>
+<h3>Цвет в игровом окне</h3><div class="grid"><figure><a href="Perf/window-initial.png"><img loading="lazy" src="Perf/window-initial.png" alt="Первый запуск · Повторное преобразование цвета"></a><figcaption>Первый запуск · Повторное преобразование цвета</figcaption></figure>
+<figure><a href="InputCheck/window.png"><img loading="lazy" src="InputCheck/window.png" alt="После коррекции · Вернулся контраст интерфейса и теней"></a><figcaption>После коррекции · Вернулся контраст интерфейса и теней</figcaption></figure></div>
+</section>
+<section id="hud"><h2>Интерфейс в трёх разрешениях</h2><p>На кадрах шкалы проверены на значениях до 10 000. Меню открываются в исходном разрешении.</p>
+<div class="table"><table><tbody><tr><th>Здоровье и выносливость</th><td><a href="HUD/max-1280.png">1280 × 720</a></td><td><a href="HUD/max-1920.png">1920 × 1080</a></td><td><a href="HUD/max-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Гардероб</th><td><a href="HUD/closet-1280.png">1280 × 720</a></td><td><a href="HUD/closet-1920.png">1920 × 1080</a></td><td><a href="HUD/closet-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Оружейная</th><td><a href="HUD/chest-1280.png">1280 × 720</a></td><td><a href="HUD/chest-1920.png">1920 × 1080</a></td><td><a href="HUD/chest-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Ковка</th><td><a href="HUD/forge-1280.png">1280 × 720</a></td><td><a href="HUD/forge-1920.png">1920 × 1080</a></td><td><a href="HUD/forge-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Сценарии</th><td><a href="HUD/panel-1280.png">1280 × 720</a></td><td><a href="HUD/panel-1920.png">1920 × 1080</a></td><td><a href="HUD/panel-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Точки перехода</th><td><a href="HUD/tour-1280.png">1280 × 720</a></td><td><a href="HUD/tour-1920.png">1920 × 1080</a></td><td><a href="HUD/tour-2560.png">2560 × 1440</a></td></tr>
+<tr><th>Управление и звук</th><td><a href="HUD/controls-1280.png">1280 × 720</a></td><td><a href="HUD/controls-1920.png">1920 × 1080</a></td><td><a href="HUD/controls-2560.png">2560 × 1440</a></td></tr></tbody></table></div></section>
+</main><footer><a href="../Отчёт.md">Отчёт и ограничения</a><a href="InputCheck/window.json">Проверка ввода</a><a href="contacts.json">Зазоры</a><a href="roundtrip.json">Проверка FBX</a><a href="#top">Наверх ↑</a></footer>
+<script>
+for(const article of document.querySelectorAll('article')){
+ const video=article.querySelector('video')
+ const buttons=Array.from(article.querySelectorAll('button'))
+ function mark(){
+   const now=video.currentTime+.001
+   buttons.forEach((b,i)=>b.setAttribute('aria-current',String(+b.dataset.second<=now&&(!buttons[i+1]||now<+buttons[i+1].dataset.second))))
+ }
+ for(const b of buttons)b.addEventListener('click',()=>{
+   video.currentTime=+b.dataset.second
+   video.play().catch(()=>{})
+   mark()
+ })
+ video.addEventListener('play',()=>{
+   for (const other of document.querySelectorAll('video'))if(other!==video)other.pause()
+ })
+ video.addEventListener('timeupdate',mark)
+}
+const trail=[[0,0.05,-3.08,0],[42,1.2579,-1.9929,0],[145,1.25,8.8821,0],[294,1.25,-3.2429,0],[386,-8.2498,-3.2999,0],[419,-8.2702,-5.4248,0],[494,-1.6453,-5.4,-3.2],[545,-1.65,-1.4,-4.4],[619,-0.0296,-0.0252,-4.4],[703,-0.0001,8.4748,-4.4],[821,0,14.9748,-4.4],[910,0,8.4748,-4.4],[982,0,-0.0252,-4.4],[1015,-1.6423,-1.3737,-4.4],[1061,-1.6499,-5.3737,-3.2],[1131,-8.2749,-5.4,0],[1164,-8.2699,-3.275,0],[1285,0.1028,-3.0788,0]]
+const walk=document.getElementById('walkvideo')
+function locate(){
+ const frame=walk.currentTime*24
+ const i=trail.findIndex(pt=>pt[0]>=frame)
+ let x,y
+ if(i<1){[,x,y]=i<0?trail[trail.length-1]:trail[0]}
+ else {
+   const [until,b,c]=trail[i], [,a,d]=trail[i-1]
+   const length=Math.max(1,Math.round(8*Math.hypot(b-a,c-d)))
+   const q=Math.min(1,Math.max(0,1-(until-frame)/length))
+   x=a+(b-a)*q
+   y=d+(c-d)*q
+ }
+ const below=frame>=494&&frame<1061
+ for(const floor of [0,1]){
+   document.getElementById('level'+floor).style.display=(+below===floor)?'':'none'
+   document.getElementById('here'+floor).setAttribute('transform','translate('+x+' '+y+')')
+ }
+}
+for(const event of ['timeupdate','seeking','seeked','loadedmetadata'])walk.addEventListener(event,locate)
+locate()
+</script></body></html>

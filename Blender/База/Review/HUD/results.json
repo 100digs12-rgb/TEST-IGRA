@@ -1,0 +1,170 @@
+[
+  {
+    "file": "max-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 0,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "closet-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "chest-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "controls-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 40,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "panel-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 39,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "forge-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 5,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "tour-1280.png",
+    "width": 1280,
+    "height": 720,
+    "hit_tests": 22,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "max-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 0,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "closet-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "chest-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "controls-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 40,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "panel-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 39,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "forge-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 5,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "tour-1920.png",
+    "width": 1920,
+    "height": 1080,
+    "hit_tests": 22,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "max-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 0,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "closet-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "chest-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 11,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "controls-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 40,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "panel-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 39,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "forge-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 5,
+    "hp": 10000,
+    "energy": 10000
+  },
+  {
+    "file": "tour-2560.png",
+    "width": 2560,
+    "height": 1440,
+    "hit_tests": 22,
+    "hp": 10000,
+    "energy": 10000
+  }
+]

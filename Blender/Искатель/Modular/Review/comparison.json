@@ -1,0 +1,20 @@
+{
+  "front": {
+    "silhouette": 0.9007,
+    "hood": 0.9304,
+    "body": 0.8866,
+    "legs": 0.8953
+  },
+  "back": {
+    "silhouette": 0.9037,
+    "hood": 0.9382,
+    "body": 0.8852,
+    "legs": 0.8991
+  },
+  "side": {
+    "silhouette": 0.8566,
+    "hood": 0.8838,
+    "body": 0.8261,
+    "legs": 0.8528
+  }
+}

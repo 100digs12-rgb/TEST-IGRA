@@ -1,0 +1,135 @@
+"""Read-only validation of the generated asset. Run on the authoring file or the stage."""
+from pathlib import Path
+import bpy,sys,math
+from mathutils import Vector,Matrix
+from mathutils.bvhtree import BVHTree
+from collections import Counter
+src=Path(__file__).parent
+for name in ['settings.py','animate.py']:
+    exec((src/name).read_text(encoding='utf8'))
+sc=bpy.context.scene
+rig=sc.objects['Seeker']
+pb=rig.pose.bones
+def update():
+    rig.update_tag()
+    bpy.context.view_layer.update()
+if 'Orbit' in sc.objects:
+    env={'__name__':'__main__'}
+    exec(bpy.data.texts['control.py'].as_string(),env)
+    v=env['View'](sc)
+    for _ in range(2):
+        p=env['Player']()
+        p.follow=v.follow
+        for first in (False,True,False):
+            p.first=first
+            p.yaw+=.3
+            p.advance(.31,{'W','SHIFT'},first)
+            v.show(p)
+            update()
+            assert sc.camera.name==('Eyes' if first else 'Orbit')
+            assert all(o.hide_render==first for o in v.body) and all(o.hide_render!=first for o in v.arms)
+            assert len(v.arms)>50 and len(v.body)>400
+            assert sc.camera.location.z>0
+    print('CAMERAS OK',len(v.arms))
+else:
+    assert all(n in bpy.data.actions for n in CLIPS)
+    assert len(bpy.data.actions)==7
+    sc.frame_set(1)
+    rig.animation_data.action=None
+    assert len(pb)>=78
+    assert all(img.packed_file for img in bpy.data.images if img.name.startswith('Woven_'))
+    items=[o for o in sc.objects if o.type=='MESH' and o.parent==rig]
+    for o in items:
+        assert o.data.uv_layers and len(o.data.polygons)
+        if o.parent_type=='BONE':
+            assert o.parent_bone in pb
+        else:
+            assert o.modifiers['Skin weights'].object==rig
+            for v in o.data.vertices:
+                assert abs(sum(g.weight for g in v.groups)-1)<1e-4,(o.name,v.index)
+    original=list(rig['Team'])
+    rig['Team']=[.56,.04,.05]
+    update()
+    assert abs(bpy.data.materials['Team'].diffuse_color[0]-.56)<1e-4,list(bpy.data.materials['Team'].diffuse_color)
+    rig['Team']=original
+    update()
+    keys=sc.objects['Face'].data.shape_keys
+    for expr in [*MOODS.values(),*VISEMES.values(),dict(BlinkL=1),dict(BlinkR=1)]:
+        set_face(rig,expr,0)
+        update()
+        for k,value in expr.items():
+            if k in keys.key_blocks:assert abs(keys.key_blocks[k].value-value)<1e-4,(k,keys.key_blocks[k].value,value)
+    for datablock in [rig,*bpy.data.shape_keys,*bpy.data.materials]:
+        if datablock.animation_data:
+            for fc in datablock.animation_data.drivers:
+                assert fc.driver.is_valid,(datablock.name,fc.data_path)
+    for b in pb:b.matrix_basis=Matrix.Identity(4)
+    set_face(rig,{},0)
+    update()
+    for i,s in SIDES:
+        for label,tip in [('Arm','Sleeve'),('Leg','Shin')]:
+            k=label+s
+            target=pb['IK.'+k]
+            pb[tip+s].rotation_euler.x=.25 if label=='Leg' else -.25
+            target.location=Vector((.04*i,-.08,.12))
+            rig['IK_'+k]=1.
+            update()
+            err=(pb[tip+s].tail-target.head).length
+            print('IK',k,round(err,5),[round(v,3) for v in pb[tip+s].head])
+            assert err<.007,err
+            rig['IK_'+k]=0.
+            target.location=(0,0,0)
+            update()
+    print('SKIN, FACE, IK, ACCENTS OK',len(items))
+    def tree(obs,graph):
+        verts=[];faces=[]
+        for ob in obs:
+            obj=ob.evaluated_get(graph)
+            m=obj.matrix_world
+            n=len(verts)
+            verts.extend(m@p.co for p in obj.data.vertices)
+            faces.extend([n+i for i in f.vertices] for f in obj.data.polygons)
+        return BVHTree.FromPolygons(verts,faces)
+    # Check unintentional crossings. Mounted edges touch their own support by design.
+    groups={name:[o for o in items if name in o.users_collection[0].name] for name in ['Перчатки','Пояс','Карманы','Разгрузка','Ботинки','Лицо','Капюшон','Очки']}
+    groups['Legs']=[o for o in items if o.name.startswith('Leg •')]
+    groups['Teeth']=[o for o in items if 'tooth' in o.name]
+    groups['Lips']=[sc.objects['Face']]
+    groups['Bag']=[o for o in items if o['joint'] in ('Bag','FlapBag')]
+    groups['Cargo']=[o for o in items if 'Pocket' in o['joint']]
+    groups['Core']=[o for o in items if o.name.startswith('Overall')]
+    groups['Sleeve']=[o for o in items if o.name.startswith('Sleeve • forearm')]
+    pairs=[('Перчатки',n) for n in ['Карманы','Разгрузка','Legs','Пояс']]+[('Лицо','Очки'),('Лицо','Капюшон'),('Bag','Cargo'),('Bag','Legs'),('Lips','Teeth'),('Sleeve','Разгрузка'),('Sleeve','Core')]
+    if 'quick' not in sys.argv:
+        for mode,clip in enumerate(CLIPS[:6]):
+            if 'tune' in sys.argv and mode not in (3,5):continue
+            action=bpy.data.actions[clip]
+            rig.animation_data.action=action
+            failures=Counter()
+            floors=[]
+            for frame in range(1,int(action.frame_range.y)+1,1 if 'full' in sys.argv else 3 if mode!=5 else 6):
+                sc.frame_set(frame)
+                graph=bpy.context.evaluated_depsgraph_get()
+                cache={}
+                def bvh(key):
+                    if key not in cache:cache[key]=tree(groups[key],graph)
+                    return cache[key]
+                for a,b in (pairs if mode!=5 else [('Lips','Teeth')]):
+                    hits=bvh(a).overlap(bvh(b))
+                    if a=='Lips':hits=[p for p in hits if p[0]<666]  # exclude roots in the gum line
+                    if hits:
+                        failures[a+' / '+b]+=1
+                        print('cross',frame,a,b,len(hits))
+                floors.append(min((o.matrix_world@v.co).z for ob in groups['Ботинки'] if ob.name.startswith('Tread') for o in [ob.evaluated_get(graph)] for v in o.data.vertices))
+            print(clip,'floor',round(min(floors),3),round(max(floors),3),'crossings',dict(failures),flush=True)
+    for i,s in SIDES:
+        for j,key in enumerate(DIGITS):
+            for ix in range(2 if j==0 else 3):
+                b=pb[key+'.'+s+str(ix)]
+                motions=[]
+                for clip in CLIPS[:3]:
+                    rig.animation_data.action=bpy.data.actions[clip]
+                    sc.frame_set(6)
+                    motions.append(b.rotation_euler.y)
+                assert max(motions)-min(motions)>.24,(b.name,motions)
+    print('DIGITS OK')

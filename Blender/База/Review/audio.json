@@ -1,0 +1,398 @@
+{
+  "closet": {
+    "path": "Approved/Живой-гардероб-v2.wav",
+    "approval": true,
+    "seconds": 3.0,
+    "channels": 2,
+    "sha256": "7f7be7f13fa02209948b44877aa9774058b809a50ccb31046d183b1f6ff7097e",
+    "peak": 0.84592,
+    "rms": 0.17608
+  },
+  "refuse": {
+    "path": "Approved/Нехватка-дублонов.wav",
+    "approval": true,
+    "seconds": 0.53,
+    "channels": 2,
+    "sha256": "8e4f8b95dd752a75761be869219b35d43452336dc9f24f9e6ff8f535d8656aca",
+    "peak": 0.20718,
+    "rms": 0.05143
+  },
+  "crushGem": {
+    "path": "Approved/08-Кристалл.wav",
+    "approval": true,
+    "seconds": 1.31,
+    "channels": 2,
+    "sha256": "e01af013094ea4492fd476cb8a7418b414f5abf7676486d1cb744605cfa1849e",
+    "peak": 0.42892,
+    "rms": 0.03921
+  },
+  "crushRelic": {
+    "path": "Approved/09-Реликвия.wav",
+    "approval": true,
+    "seconds": 1.63,
+    "channels": 2,
+    "sha256": "92069cd767532cfe3bd7021d50dcd0b5107c557c9561dcaa46093684537ef951",
+    "peak": 0.41318,
+    "rms": 0.03913
+  },
+  "crushBlank": {
+    "path": "Approved/10-Оружие.wav",
+    "approval": true,
+    "seconds": 1.55,
+    "channels": 2,
+    "sha256": "346ee4b526ac501df5667dae3821c387bdf7c420286a51765837a5e39cd89898",
+    "peak": 0.42242,
+    "rms": 0.04442
+  },
+  "fire": {
+    "path": "Test/fire.wav",
+    "approval": false,
+    "seconds": 9.2,
+    "channels": 1,
+    "sha256": "e42f187fc202cf5e073d766978e4f5af310f126700014a3871b7fb14be717c59",
+    "peak": 0.41998,
+    "rms": 0.08025
+  },
+  "pot": {
+    "path": "Test/pot.wav",
+    "approval": false,
+    "seconds": 8.0,
+    "channels": 1,
+    "sha256": "38b265e67783dccd71c4b8d9bff88ecf527809e7d14832e8be4cde96542353e8",
+    "peak": 0.41998,
+    "rms": 0.09071
+  },
+  "room": {
+    "path": "Test/room.wav",
+    "approval": false,
+    "seconds": 12.0,
+    "channels": 1,
+    "sha256": "0bd5d8e12ebc21ae9871b0a52281abbf3bbb890c9cc76cacbfb62f1897b769fc",
+    "peak": 0.41998,
+    "rms": 0.10834
+  },
+  "lift": {
+    "path": "Test/lift.wav",
+    "approval": false,
+    "seconds": 6.0,
+    "channels": 1,
+    "sha256": "b452ae4c5f66b0496f41df7951b421c6505a1d4fb881666c83443f5417357549",
+    "peak": 0.41998,
+    "rms": 0.07367
+  },
+  "stepWood": {
+    "path": "Test/stepWood.wav",
+    "approval": false,
+    "seconds": 0.45,
+    "channels": 1,
+    "sha256": "ccc243e28bb37f32ee940b63ccf29c684941601bf2f3d030cc71e803bbba136c",
+    "peak": 0.67697,
+    "rms": 0.08541
+  },
+  "stepStone": {
+    "path": "Test/stepStone.wav",
+    "approval": false,
+    "seconds": 0.444,
+    "channels": 1,
+    "sha256": "ac09816f3ba509c4ae8962dfae62f6855fad576e12bdd9fefef4e86c4b615989",
+    "peak": 0.67697,
+    "rms": 0.10108
+  },
+  "seat": {
+    "path": "Test/seat.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "5887b341988879a0d187db0c8882e664f4ee633d72cbd2f46a441b340077dba8",
+    "peak": 0.67697,
+    "rms": 0.11098
+  },
+  "pickup": {
+    "path": "Test/pickup.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "09678e5784df56d6c0160fc5bb96b3d7c76e26e63005a4fdc4d8414454599d95",
+    "peak": 0.67697,
+    "rms": 0.06009
+  },
+  "land_item": {
+    "path": "Test/land_item.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "35009dd2898fc92a028bd83ef2465a6ceb491f12eed8a5fb160f2a15d4fe77fd",
+    "peak": 0.67697,
+    "rms": 0.06127
+  },
+  "place": {
+    "path": "Test/place.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "09ce3f9489c057bc53456e04305e040c1ec588525a2ef39a897be74811baa319",
+    "peak": 0.67697,
+    "rms": 0.06536
+  },
+  "release": {
+    "path": "Test/release.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "a404ee81ba6d7f2265d59f4b1735d1f009d3916e1f6a76f16012d4d99cfb9868",
+    "peak": 0.67697,
+    "rms": 0.06415
+  },
+  "latch": {
+    "path": "Test/latch.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "be9e511ea468921f5f686be7184e67c07b0d0943b51292e73c7c0bb238cef2d1",
+    "peak": 0.67697,
+    "rms": 0.04684
+  },
+  "chest": {
+    "path": "Test/chest.wav",
+    "approval": false,
+    "seconds": 0.82,
+    "channels": 1,
+    "sha256": "970be3c2e1942c9dc2fe38dc99557b1ee55ee17ca6bd24617ee1d0dc8f592140",
+    "peak": 0.67697,
+    "rms": 0.1233
+  },
+  "tray": {
+    "path": "Test/tray.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "802290994227a5c8a8190cceb40c2d186069e7a3c8a5de338b1733bf787f8a16",
+    "peak": 0.67697,
+    "rms": 0.07587
+  },
+  "switch": {
+    "path": "Test/switch.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "16643b4b4e16d48a259179634fdd5ae460d79dc4382f0163b8b01736fdc77cb7",
+    "peak": 0.67697,
+    "rms": 0.09456
+  },
+  "resurrect": {
+    "path": "Test/resurrect.wav",
+    "approval": false,
+    "seconds": 1.847,
+    "channels": 1,
+    "sha256": "66526f2aea3f29f564779ad014423ace91285e278ed87b13286f02ea5c231a77",
+    "peak": 0.67697,
+    "rms": 0.1622
+  },
+  "swing": {
+    "path": "Test/swing.wav",
+    "approval": false,
+    "seconds": 0.261,
+    "channels": 1,
+    "sha256": "0b782f0746ae6d139a93e436dd38422164c1b5bf4c3ceb3de899aa01ebbec9d7",
+    "peak": 0.67697,
+    "rms": 0.12057
+  },
+  "strike": {
+    "path": "Test/strike.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "a89fdb3051a95032926a5c37e951ad1d645a7bb42efe696cc2fde4bf11e16130",
+    "peak": 0.67697,
+    "rms": 0.05846
+  },
+  "leverSmall": {
+    "path": "Test/leverSmall.wav",
+    "approval": false,
+    "seconds": 1.0,
+    "channels": 1,
+    "sha256": "79f86f338d55da808e278a9581ccf27e1ff3c6f8749ccd09400d5f25eef9eab3",
+    "peak": 0.67697,
+    "rms": 0.17408
+  },
+  "leverLarge": {
+    "path": "Test/leverLarge.wav",
+    "approval": false,
+    "seconds": 2.0,
+    "channels": 1,
+    "sha256": "ad4070c482bc43dd15e629f82cb8f6f8f0773a9ffccf0017711eab28b5ad263d",
+    "peak": 0.67697,
+    "rms": 0.16987
+  },
+  "reel": {
+    "path": "Test/reel.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "b31dd95c90373d52b25ab3db3486bf3f01ccc697db5762b826c45be1ef4089a2",
+    "peak": 0.67697,
+    "rms": 0.1333
+  },
+  "coins": {
+    "path": "Test/coins.wav",
+    "approval": false,
+    "seconds": 0.926,
+    "channels": 1,
+    "sha256": "c3b86562ecb4b65d2c7b91df3fbd7a61203e69f91069ad98d29ed8e497818cfe",
+    "peak": 0.67697,
+    "rms": 0.09671
+  },
+  "hammer": {
+    "path": "Test/hammer.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "fe457c742e5d19aedd08d4f9b66d5672b176b802ef64b865f363d787045cc4cc",
+    "peak": 0.67697,
+    "rms": 0.09428
+  },
+  "break": {
+    "path": "Test/break.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "a30054ed5094492bcfec0b5087a45e32c20770e17dd2e4a7a046e047223d0732",
+    "peak": 0.67697,
+    "rms": 0.10636
+  },
+  "success": {
+    "path": "Test/success.wav",
+    "approval": false,
+    "seconds": 1.438,
+    "channels": 1,
+    "sha256": "f90540e54e7bb98cdcf85029230097a196bc2dc1d11c38da4cce33104d126c6b",
+    "peak": 0.67697,
+    "rms": 0.12625
+  },
+  "shatter": {
+    "path": "Test/shatter.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "615a99f786372710f7adc2b2aeb595c850b8585f0e75644e5c6c6a56278e6819",
+    "peak": 0.67697,
+    "rms": 0.08335
+  },
+  "steady": {
+    "path": "Test/steady.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "b0515f68f8d14af9efd5063bb83e7ec605c122082cab66aad89114e318f4682c",
+    "peak": 0.67697,
+    "rms": 0.13962
+  },
+  "bowl": {
+    "path": "Test/bowl.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "c2a95fac806575d33126d18f0e5a7620cd8bfb3d56e015f91900dfad73c81250",
+    "peak": 0.67697,
+    "rms": 0.05685
+  },
+  "ladle": {
+    "path": "Test/ladle.wav",
+    "approval": false,
+    "seconds": 0.869,
+    "channels": 1,
+    "sha256": "3c08bbe269894ee84788156903644966ab594d7bd79dfe17a41e6977bb66b0dd",
+    "peak": 0.67697,
+    "rms": 0.14099
+  },
+  "slurp": {
+    "path": "Test/slurp.wav",
+    "approval": false,
+    "seconds": 0.951,
+    "channels": 1,
+    "sha256": "c3d84ad4781de4dd2c8619e0c75548f1b4d4d0ff303e0ab79cae6055c928d6cd",
+    "peak": 0.67697,
+    "rms": 0.13743
+  },
+  "gulp": {
+    "path": "Test/gulp.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "372aa64790289e99bf5c40364c3d01b0d17affcfa7ecbc78f6c2c310760ab986",
+    "peak": 0.67697,
+    "rms": 0.10955
+  },
+  "cork": {
+    "path": "Test/cork.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "c8bdd639a13753aec7a2b1abf8a39d29154e3e9d471a933abbe8487489768eed",
+    "peak": 0.67697,
+    "rms": 0.06219
+  },
+  "splash": {
+    "path": "Test/splash.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "8b80c9e87e94cd77361820decb6ddfba8c088a88730e718618ba498777850caa",
+    "peak": 0.67697,
+    "rms": 0.14007
+  },
+  "glass": {
+    "path": "Test/glass.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "84fe229a7c9481b0d3be5ddb5f783e610a350748deb7d8deff0280adc4a0ae11",
+    "peak": 0.67697,
+    "rms": 0.09774
+  },
+  "menu": {
+    "path": "Test/menu.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "bf6a53cd0cb2f9086f7e305dd4ea8379eb68dc82c78186f14d193ae6eb12d717",
+    "peak": 0.67697,
+    "rms": 0.10734
+  },
+  "hover": {
+    "path": "Test/hover.wav",
+    "approval": false,
+    "seconds": 0.107,
+    "channels": 1,
+    "sha256": "08e13b882a6b43f0c79031e01fbd5d686b56ee4f28ac8166c46bfd24064d9dc0",
+    "peak": 0.67697,
+    "rms": 0.11489
+  },
+  "select": {
+    "path": "Test/select.wav",
+    "approval": false,
+    "seconds": 0.259,
+    "channels": 1,
+    "sha256": "037c3e8f22b198db58fa323ccd1d5009404c23faa354aaa1130e1837bd47b397",
+    "peak": 0.67697,
+    "rms": 0.13301
+  },
+  "purchase": {
+    "path": "Test/purchase.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "50f0d2f7bd5f2b3a7924e3d544e67bb69c6c82a0d7074f5367393f593e937644",
+    "peak": 0.67697,
+    "rms": 0.10646
+  },
+  "full": {
+    "path": "Test/full.wav",
+    "approval": false,
+    "seconds": 0.768,
+    "channels": 1,
+    "sha256": "51e76d253577be6718cbbba24dea68a47013551361eb8495fe676642c1a9746e",
+    "peak": 0.67697,
+    "rms": 0.10164
+  }
+}

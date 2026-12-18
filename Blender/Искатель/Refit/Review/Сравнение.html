@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Искатель · Сравнение с главным рисунком</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f8f2eb;background:#191723;font:16px/1.45 "Segoe UI",sans-serif}
+main{width:min(96%,1774px,calc(200vh - 420px));min-width:min(96%,770px);margin:1rem auto}
+header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{font-size:clamp(22px,3vw,34px);letter-spacing:-.03em;margin:0}
+a{color:#74eeea;text-underline-offset:4px}
+figure{position:relative;margin:14px 0 0;aspect-ratio:2;background:#d3d0d1;overflow:hidden;border-radius:8px;touch-action:pan-y;cursor:ew-resize;user-select:none;--cut:22.3%}
+img{display:block;width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+#drawing{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure::after{content:"";position:absolute;top:0;bottom:0;left:var(--cut);width:2px;box-shadow:0 0 0 1px #22213290;background:white;transform:translateX(-1px)}
+input{width:100%;margin:10px 0;accent-color:#ffc044;cursor:ew-resize}
+button{font:inherit;color:inherit;background:#322e43;border:1px solid #625972;border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover,button:focus-visible{color:#17131e;background:#ffc044}
+small{font-size:14px;color:#cfc8dd}
+footer{margin-top:18px;border-top:1px solid #52485f;padding-top:12px}
+</style>
+<main>
+<header><h1>Искатель</h1><nav><a href="Motion.mp4">Движение</a><a href="Expressions.mp4">Мимика</a><a href="Assembly.png">Разборка</a><a href="Turnaround.png">Четыре вида</a></nav></header>
+<figure aria-label="Слева основной рисунок, справа рендер в Т-позе">
+<img src="Pattern.png" alt="Модель Refit в трёх проекциях">
+<img id="drawing" src="../../../../Концепт/ТЕСТ-Игра/Референсы/Скины/Искатель.png" alt="Главный рисунок Искателя">
+</figure>
+<input type="range" min="0" max="100" step="0.1" value="22.3" aria-label="Доля главного рисунка слева">
+<header>
+<button data-cut="100">← Главный рисунок</button>
+<small>Тяните разделитель по изображению</small>
+<button data-cut="0">Модель Refit →</button>
+</header>
+<footer><small>Слева прежняя версия, справа Refit</small>
+<nav><a href="BeforeAfter.png">В полный рост</a><a href="Profile.png">Профиль</a><a href="Rear.png">Затылок</a><a href="BeforeAfterFace.png">Лицо</a><a href="HalfSquat.png">Полуприсед</a></nav>
+</footer>
+</main>
+<script>
+const bar=document.querySelector('input'),panel=document.querySelector('figure')
+function update(){panel.style.setProperty('--cut',bar.value+'%')}
+function move(e){
+  const box=panel.getBoundingClientRect()
+  bar.value=100*(e.clientX-box.left)/box.width
+  update()
+}
+panel.onpointerdown=e=>{panel.setPointerCapture(e.pointerId);move(e)}
+panel.onpointermove=e=>{if(panel.hasPointerCapture(e.pointerId))move(e)}
+bar.oninput=update
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{bar.value=b.dataset.cut;update()}
+update()
+</script>
+</html>

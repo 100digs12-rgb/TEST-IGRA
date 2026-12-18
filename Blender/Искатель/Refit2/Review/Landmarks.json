@@ -1,0 +1,16 @@
+{
+  "Refit": {
+    "profile_mean_error_px": 6.63,
+    "left_glove_IoU": 0.4835,
+    "right_glove_IoU": 0.4916,
+    "dark_knee_fraction": 0.0028,
+    "concept_dark_knee_fraction": 0.5857
+  },
+  "Refit2": {
+    "profile_mean_error_px": 5.88,
+    "left_glove_IoU": 0.7864,
+    "right_glove_IoU": 0.8236,
+    "dark_knee_fraction": 0.1079,
+    "concept_dark_knee_fraction": 0.5857
+  }
+}

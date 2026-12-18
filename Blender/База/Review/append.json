@@ -1,0 +1,312 @@
+{
+  "Arcade": {
+    "name": "Arcade • Воскрешение",
+    "objects": 8,
+    "meshes": 3
+  },
+  "Bench": {
+    "name": "Bench • Опора прессов",
+    "objects": 2,
+    "meshes": 1
+  },
+  "Carpet": {
+    "name": "Carpet • Ковёр",
+    "objects": 2,
+    "meshes": 1
+  },
+  "ChairL": {
+    "name": "ChairL • Кресло • L",
+    "objects": 4,
+    "meshes": 2
+  },
+  "ChairR": {
+    "name": "ChairR • Кресло • R",
+    "objects": 4,
+    "meshes": 2
+  },
+  "Chef": {
+    "name": "Chef • Повар-скелет",
+    "objects": 3,
+    "meshes": 1
+  },
+  "Chest": {
+    "name": "Chest • Оружейная",
+    "objects": 10,
+    "meshes": 5
+  },
+  "Closet": {
+    "name": "Closet • Живой гардероб",
+    "objects": 23,
+    "meshes": 11
+  },
+  "Forge": {
+    "name": "Forge • Мастерская",
+    "objects": 14,
+    "meshes": 4
+  },
+  "Hall": {
+    "name": "Hall • Зал и колонны",
+    "objects": 8,
+    "meshes": 4
+  },
+  "Hearth": {
+    "name": "Hearth • Камин",
+    "objects": 28,
+    "meshes": 14
+  },
+  "Large": {
+    "name": "Large • Большой пресс",
+    "objects": 20,
+    "meshes": 8
+  },
+  "Lift": {
+    "name": "Lift • Неподвижный лифт",
+    "objects": 24,
+    "meshes": 11
+  },
+  "Pot": {
+    "name": "Pot • Чан",
+    "objects": 4,
+    "meshes": 2
+  },
+  "Relics": {
+    "name": "Relics • Реликвии",
+    "objects": 12,
+    "meshes": 1
+  },
+  "Small": {
+    "name": "Small • Малый пресс",
+    "objects": 20,
+    "meshes": 8
+  },
+  "Sofa": {
+    "name": "Sofa • Диван",
+    "objects": 8,
+    "meshes": 4
+  },
+  "Soup": {
+    "name": "Soup • Похлёбка",
+    "objects": 20,
+    "meshes": 13
+  },
+  "Stairs": {
+    "name": "Stairs • Два марша",
+    "objects": 4,
+    "meshes": 2
+  },
+  "Stores": {
+    "name": "Stores • Полка припасов",
+    "objects": 32,
+    "meshes": 1
+  },
+  "Table": {
+    "name": "Table • Круглый столик",
+    "objects": 2,
+    "meshes": 1
+  },
+  "Target0": {
+    "name": "Target0 • Манекен • 1",
+    "objects": 2,
+    "meshes": 1
+  },
+  "Target1": {
+    "name": "Target1 • Манекен • 2",
+    "objects": 2,
+    "meshes": 1
+  },
+  "Vault": {
+    "name": "Vault • Каменный зал",
+    "objects": 11,
+    "meshes": 5
+  },
+  "Vials": {
+    "name": "Vials • Зелья",
+    "objects": 45,
+    "meshes": 22
+  },
+  "blank0": {
+    "name": "blank0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "blank1": {
+    "name": "blank1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "blank2": {
+    "name": "blank2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "blank3": {
+    "name": "blank3 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "bowl0": {
+    "name": "bowl0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "bowl1": {
+    "name": "bowl1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "bowl2": {
+    "name": "bowl2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "coin0": {
+    "name": "coin0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "cork0": {
+    "name": "cork0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "empty0": {
+    "name": "empty0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "gem0": {
+    "name": "gem0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "gem1": {
+    "name": "gem1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "gem2": {
+    "name": "gem2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "gem3": {
+    "name": "gem3 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "hand0": {
+    "name": "hand0 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "hand1": {
+    "name": "hand1 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "juice0": {
+    "name": "juice0 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "juice1": {
+    "name": "juice1 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "juice2": {
+    "name": "juice2 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "juice3": {
+    "name": "juice3 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "juice4": {
+    "name": "juice4 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "meal0": {
+    "name": "meal0 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "meal1": {
+    "name": "meal1 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "meal2": {
+    "name": "meal2 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  },
+  "potion0": {
+    "name": "potion0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "potion1": {
+    "name": "potion1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "potion2": {
+    "name": "potion2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "potion3": {
+    "name": "potion3 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "potion4": {
+    "name": "potion4 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "relic0": {
+    "name": "relic0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "relic1": {
+    "name": "relic1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "relic2": {
+    "name": "relic2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "soul0": {
+    "name": "soul0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "soup0": {
+    "name": "soup0 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "soup1": {
+    "name": "soup1 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "soup2": {
+    "name": "soup2 • Образец",
+    "objects": 2,
+    "meshes": 1
+  },
+  "spirit0": {
+    "name": "spirit0 • Привязка эффекта",
+    "objects": 2,
+    "meshes": 1
+  }
+}

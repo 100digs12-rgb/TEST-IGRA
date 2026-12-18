@@ -1,0 +1,78 @@
+{
+  "models": 63,
+  "model_views": 504,
+  "FBX": 96,
+  "fbx_relative_images": 179,
+  "tile_sets": 104,
+  "original_ui": 7,
+  "inventory_icons": 21,
+  "approved": 5,
+  "test_wav": 39,
+  "hud_targets": 384,
+  "window_events": 20,
+  "window_frames": 3764,
+  "visibility": 108,
+  "sha256": {
+    "Start.cmd": "62c742335a6c7709812dbe3adef057e77e9555340bdb2384359458e5e0d1fa71",
+    "База.blend": "7aa755ab6f0048e4e5824d19a3dc7cb238d65e61c983c42e87d30cab46e1e7a0",
+    "Библиотека.blend": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+    "Полигон.blend": "30c7e4eba593fc3369828caa4ea4dac0cbf27be02c93f1e0870b331f03b87603",
+    "Animations/Клипы.blend": "a132cc1e82c3452e44124fcd8015acf4c3e2e05147db76f3c3b9c5e8a526979c",
+    "Animations/Просмотр.blend": "ee0040da555f49feb9dc990c341663ebd25df6466a5ce1077dc25abb5179ec55"
+  },
+  "mesh_checks": {
+    "triangles": 464174,
+    "shells": 8517,
+    "inverted": 0,
+    "holes": 0,
+    "flipped_edges": 0,
+    "degenerate": 0,
+    "uv_distorted": 0,
+    "uv_empty": 0,
+    "zero_volume": 0
+  },
+  "colliders": 103,
+  "service_frames": 2434,
+  "fixture_pairs": 231,
+  "shelf_tests": 270,
+  "frames": 3040,
+  "decoded_stills": 48,
+  "links": {
+    "Карточки.md": {
+      "local": 34,
+      "chapter_buttons": 0
+    },
+    "README.md": {
+      "local": 33,
+      "chapter_buttons": 0
+    },
+    "Отчёт.md": {
+      "local": 41,
+      "chapter_buttons": 0
+    },
+    "Обзор.html": {
+      "local": 80,
+      "chapter_buttons": 27
+    },
+    "Модели.html": {
+      "local": 508,
+      "chapter_buttons": 0
+    },
+    "Движения.html": {
+      "local": 112,
+      "chapter_buttons": 0
+    },
+    "Проходы.html": {
+      "local": 6,
+      "chapter_buttons": 0
+    },
+    "UnityExport": {
+      "local": 17,
+      "chapter_buttons": 0
+    }
+  },
+  "station_runs": 54,
+  "movement_steps": 229127,
+  "movement_m": 6596.472,
+  "route_waypoints": 18
+}

@@ -1,0 +1,38 @@
+         314726 function calls in 0.939 seconds
+
+   Ordered by: internal time
+   List reduced from 254 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       48    0.413    0.009    0.413    0.009 {method 'read_color' of 'GPUFrameBuffer' objects}
+       48    0.036    0.001    0.208    0.004 render.py:87(prepare)
+       48    0.030    0.001    0.086    0.002 effects.py:31(background)
+     1428    0.028    0.000    0.028    0.000 {method 'draw' of 'GPUBatch' objects}
+      384    0.021    0.000    0.042    0.000 effects.py:104(steam)
+       48    0.020    0.000    0.020    0.000 gpu_tools.py:35(upload)
+      480    0.018    0.000    0.018    0.000 {built-in method numpy.array}
+     1896    0.017    0.000    0.029    0.000 canvas.py:77(poly)
+    14904    0.017    0.000    0.024    0.000 effects.py:26(mote)
+      240    0.014    0.000    0.014    0.000 {method 'clear' of 'GPUFrameBuffer' objects}
+       48    0.012    0.000    0.012    0.000 {built-in method numpy.asarray}
+    44412    0.011    0.000    0.011    0.000 {built-in method math.sin}
+     4056    0.010    0.000    0.015    0.000 gpu_tools.py:81(mat)
+       48    0.009    0.000    0.012    0.000 geometry.py:214(world)
+       48    0.009    0.000    0.020    0.000 Refit3.animate.py:39(pose_state)
+       48    0.008    0.000    0.126    0.003 effects.py:143(draw)
+      120    0.008    0.000    0.016    0.000 actors.py:42(transforms)
+       24    0.007    0.000    0.012    0.000 canvas.py:106(arc)
+     1176    0.007    0.000    0.027    0.000 canvas.py:88(box)
+     4512    0.006    0.000    0.006    0.000 actors.py:26(rotation_euler)
+     2784    0.006    0.000    0.008    0.000 actors.py:29(matrix_basis)
+    13512    0.006    0.000    0.006    0.000 canvas.py:60(place)
+    15048    0.006    0.000    0.006    0.000 {method 'extend' of 'list' objects}
+       96    0.006    0.000    0.019    0.000 render.py:168(meshes)
+     1368    0.006    0.000    0.011    0.000 animation.py:179(instances)
+      648    0.005    0.000    0.005    0.000 {built-in method blf.draw}
+       24    0.005    0.000    0.010    0.000 cook.py:30(apply)
+       48    0.005    0.000    0.386    0.008 render.py:202(draw)
+       96    0.005    0.000    0.008    0.000 Refit3.animate.py:11(step)
+    21305    0.005    0.000    0.005    0.000 {built-in method builtins.min}
+
+

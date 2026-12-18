@@ -1,0 +1,87 @@
+{
+  "fixtures": {
+    "modules": 22,
+    "pairs": 231,
+    "contacts": {
+      "Carpet / Sofa": {
+        "triangle_contacts": 216,
+        "shared_box_m": [
+          2.96,
+          0.545,
+          0.0233
+        ]
+      },
+      "Carpet / ChairL": {
+        "triangle_contacts": 185,
+        "shared_box_m": [
+          1.52,
+          1.81999,
+          0.0233
+        ]
+      },
+      "Carpet / ChairR": {
+        "triangle_contacts": 185,
+        "shared_box_m": [
+          1.52,
+          1.81999,
+          0.0233
+        ]
+      },
+      "Carpet / Table": {
+        "triangle_contacts": 208,
+        "shared_box_m": [
+          1.38428,
+          1.38428,
+          0.02442
+        ]
+      },
+      "Bench / Small": {
+        "triangle_contacts": 56,
+        "shared_box_m": [
+          1.26356,
+          1.51482,
+          0.01154
+        ]
+      },
+      "Bench / Large": {
+        "triangle_contacts": 56,
+        "shared_box_m": [
+          1.26356,
+          2.45532,
+          0.01154
+        ]
+      }
+    }
+  },
+  "Stores": {
+    "items": [
+      "soup0",
+      "soup1",
+      "soup2",
+      "potion0",
+      "potion1",
+      "potion2",
+      "potion3",
+      "potion4"
+    ],
+    "positions": 30,
+    "checks": 240,
+    "item_gap_x_m": 0.09999999403953552,
+    "side_margin_m": 0.04999999701976776,
+    "headroom_m": 0.11299999213218692,
+    "obstructions": []
+  },
+  "Relics": {
+    "items": [
+      "relic0",
+      "relic1",
+      "relic2"
+    ],
+    "positions": 10,
+    "checks": 30,
+    "item_gap_x_m": 0.10478699469566344,
+    "side_margin_m": 0.03489349734783172,
+    "headroom_m": 0.034000005960464375,
+    "obstructions": []
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "previous": {
+    "face": {
+      "rgb_mae": 54.1,
+      "dark_IoU": 0.3638,
+      "ivory_IoU": 0.1895
+    },
+    "eyes": {
+      "rgb_mae": 64.46,
+      "dark_IoU": 0.2905,
+      "ivory_IoU": 0.2117
+    },
+    "mouth": {
+      "rgb_mae": 63.63,
+      "dark_IoU": 0.0513,
+      "ivory_IoU": 0.1078
+    },
+    "brows": {
+      "rgb_mae": 69.11,
+      "dark_IoU": 0.3067,
+      "ivory_IoU": 0.0
+    },
+    "nose": {
+      "rgb_mae": 42.86,
+      "dark_IoU": 0.0,
+      "ivory_IoU": 0.0
+    },
+    "front": {
+      "silhouette_IoU": 0.8566,
+      "head_mae": 28.15,
+      "body_mae": 31.1
+    },
+    "back": {
+      "silhouette_IoU": 0.881,
+      "head_mae": 29.02,
+      "body_mae": 31.71
+    },
+    "profile": {
+      "silhouette_IoU": 0.8496,
+      "head_mae": 44.36,
+      "body_mae": 25.54
+    }
+  },
+  "current": {
+    "face": {
+      "rgb_mae": 22.97,
+      "dark_IoU": 0.6622,
+      "ivory_IoU": 0.6673
+    },
+    "eyes": {
+      "rgb_mae": 23.52,
+      "dark_IoU": 0.6976,
+      "ivory_IoU": 0.709
+    },
+    "mouth": {
+      "rgb_mae": 35.55,
+      "dark_IoU": 0.2206,
+      "ivory_IoU": 0.5214
+    },
+    "brows": {
+      "rgb_mae": 25.67,
+      "dark_IoU": 0.7391,
+      "ivory_IoU": 0.0
+    },
+    "nose": {
+      "rgb_mae": 21.12,
+      "dark_IoU": 0.2222,
+      "ivory_IoU": 0.0
+    },
+    "front": {
+      "silhouette_IoU": 0.8648,
+      "head_mae": 22.18,
+      "body_mae": 31.16
+    },
+    "back": {
+      "silhouette_IoU": 0.8783,
+      "head_mae": 27.47,
+      "body_mae": 31.72
+    },
+    "profile": {
+      "silhouette_IoU": 0.8615,
+      "head_mae": 40.46,
+      "body_mae": 25.51
+    }
+  }
+}

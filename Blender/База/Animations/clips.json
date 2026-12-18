@@ -1,0 +1,463 @@
+{
+  "fps": 60,
+  "events_s": {
+    "hit": [
+      2.78,
+      3.38,
+      3.98
+    ],
+    "break": 0.77,
+    "swallow": 1.23,
+    "surface": 1.36,
+    "release": 2.32,
+    "fill": 2.04,
+    "needle": 0.49,
+    "color": 1.54
+  },
+  "clips": [
+    {
+      "file": "Closet_Blink.fbx",
+      "model": "Closet",
+      "action": "Base.Closet_Blink",
+      "parts": [
+        "Closet.Carcass.EyeL",
+        "Closet.Carcass.EyeL.Iris",
+        "Closet.Carcass.EyeR",
+        "Closet.Carcass.EyeR.Iris"
+      ],
+      "seconds": 3.21,
+      "samples": 194,
+      "start": 1,
+      "end": 194
+    },
+    {
+      "file": "Closet_Change.fbx",
+      "model": "Closet",
+      "action": "Base.Closet_Change",
+      "parts": [
+        "Closet.Carcass",
+        "Closet.Carcass.DoorL",
+        "Closet.Carcass.DoorL.Ring",
+        "Closet.Carcass.DoorR",
+        "Closet.Carcass.DoorR.Ring",
+        "Closet.Carcass.EyeL",
+        "Closet.Carcass.EyeL.Iris",
+        "Closet.Carcass.EyeR",
+        "Closet.Carcass.EyeR.Iris",
+        "Closet.Carcass.Funnel",
+        "Closet.Carcass.Tongue"
+      ],
+      "seconds": 3,
+      "samples": 181,
+      "start": 207,
+      "end": 387
+    },
+    {
+      "file": "Lift_Watch.fbx",
+      "model": "Lift",
+      "action": "Base.Lift_Watch",
+      "parts": [
+        "Lift.Entrance.EyeL",
+        "Lift.Entrance.EyeL.Iris",
+        "Lift.Entrance.EyeR",
+        "Lift.Entrance.EyeR.Iris",
+        "Lift.Entrance.GearL",
+        "Lift.Entrance.GearR"
+      ],
+      "seconds": 4.39,
+      "samples": 264,
+      "start": 400,
+      "end": 663
+    },
+    {
+      "file": "Chest_Open.fbx",
+      "model": "Chest",
+      "action": "Base.Chest_Open",
+      "parts": [
+        "Chest.Core",
+        "Chest.Lid",
+        "Chest.Lid.Clasp-1",
+        "Chest.Lid.Clasp1"
+      ],
+      "seconds": 0.84,
+      "samples": 51,
+      "start": 676,
+      "end": 726
+    },
+    {
+      "file": "Chest_Close.fbx",
+      "model": "Chest",
+      "action": "Base.Chest_Close",
+      "parts": [
+        "Chest.Core",
+        "Chest.Lid",
+        "Chest.Lid.Clasp-1",
+        "Chest.Lid.Clasp1"
+      ],
+      "seconds": 0.45,
+      "samples": 28,
+      "start": 739,
+      "end": 766
+    },
+    {
+      "file": "Arcade_Insert.fbx",
+      "model": "Arcade",
+      "action": "Base.Arcade_Insert",
+      "parts": [
+        "Arcade.Drawer",
+        "Arcade.Needle"
+      ],
+      "seconds": 0.61,
+      "samples": 38,
+      "start": 779,
+      "end": 816
+    },
+    {
+      "file": "Arcade_Revive.fbx",
+      "model": "Arcade",
+      "action": "Base.Arcade_Revive",
+      "parts": [
+        "Arcade.Drawer",
+        "Arcade.Needle"
+      ],
+      "seconds": 2.38,
+      "samples": 144,
+      "start": 829,
+      "end": 972
+    },
+    {
+      "file": "Arcade_Recall.fbx",
+      "model": "Arcade",
+      "action": "Base.Arcade_Recall",
+      "parts": [
+        "Arcade.Drawer",
+        "Arcade.Needle"
+      ],
+      "seconds": 2.78,
+      "samples": 168,
+      "start": 985,
+      "end": 1152
+    },
+    {
+      "file": "Forge_Upgrade.fbx",
+      "model": "Forge",
+      "action": "Base.Forge_Upgrade",
+      "parts": [
+        "Forge.Bath",
+        "Forge.Hammer"
+      ],
+      "seconds": 4.15,
+      "samples": 250,
+      "start": 1165,
+      "end": 1414
+    },
+    {
+      "file": "Small_Reels.fbx",
+      "model": "Small",
+      "action": "Base.Small_Reels",
+      "parts": [
+        "Small.Board.Reel0",
+        "Small.Board.Reel1",
+        "Small.Board.Reel2",
+        "Small.Board.Reel3",
+        "Small.Lever",
+        "Small.Piston"
+      ],
+      "seconds": 0.6,
+      "samples": 37,
+      "start": 1427,
+      "end": 1463
+    },
+    {
+      "file": "Small_Press.fbx",
+      "model": "Small",
+      "action": "Base.Small_Press",
+      "parts": [
+        "Small.Board.Reel0",
+        "Small.Board.Reel1",
+        "Small.Board.Reel2",
+        "Small.Board.Reel3",
+        "Small.Lever",
+        "Small.Piston"
+      ],
+      "seconds": 1.85,
+      "samples": 112,
+      "start": 1476,
+      "end": 1587
+    },
+    {
+      "file": "Large_Reels.fbx",
+      "model": "Large",
+      "action": "Base.Large_Reels",
+      "parts": [
+        "Large.Board.Reel0",
+        "Large.Board.Reel1",
+        "Large.Board.Reel2",
+        "Large.Board.Reel3",
+        "Large.Lever",
+        "Large.Piston"
+      ],
+      "seconds": 0.6,
+      "samples": 37,
+      "start": 1600,
+      "end": 1636
+    },
+    {
+      "file": "Large_Press.fbx",
+      "model": "Large",
+      "action": "Base.Large_Press",
+      "parts": [
+        "Large.Board.Reel0",
+        "Large.Board.Reel1",
+        "Large.Board.Reel2",
+        "Large.Board.Reel3",
+        "Large.Lever",
+        "Large.Piston"
+      ],
+      "seconds": 2.85,
+      "samples": 172,
+      "start": 1649,
+      "end": 1820
+    },
+    {
+      "file": "Hearth_Burn.fbx",
+      "model": "Hearth",
+      "action": "Base.Hearth_Burn",
+      "parts": [
+        "Hearth.Fire0",
+        "Hearth.Fire1",
+        "Hearth.Fire10",
+        "Hearth.Fire2",
+        "Hearth.Fire3",
+        "Hearth.Fire4",
+        "Hearth.Fire5",
+        "Hearth.Fire6",
+        "Hearth.Fire7",
+        "Hearth.Fire8",
+        "Hearth.Fire9",
+        "Hearth.Wick-1",
+        "Hearth.Wick1"
+      ],
+      "seconds": 2.4,
+      "samples": 145,
+      "start": 1833,
+      "end": 1977
+    },
+    {
+      "file": "Pot_Serve.fbx",
+      "model": "Pot",
+      "action": "Base.Pot_Serve",
+      "parts": [
+        "Pot.Ladle"
+      ],
+      "seconds": 3.72,
+      "samples": 224,
+      "start": 1990,
+      "end": 2213
+    },
+    {
+      "file": "Chef_Idle.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Idle",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 3.37,
+      "samples": 203,
+      "start": 2226,
+      "end": 2428
+    },
+    {
+      "file": "Chef_Hello.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Hello",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 1.64,
+      "samples": 99,
+      "start": 2441,
+      "end": 2539
+    },
+    {
+      "file": "Chef_Approve.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Approve",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 1.18,
+      "samples": 72,
+      "start": 2552,
+      "end": 2623
+    },
+    {
+      "file": "Chef_Refuse.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Refuse",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 0.8,
+      "samples": 49,
+      "start": 2636,
+      "end": 2684
+    },
+    {
+      "file": "Chef_Walk.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Walk",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 3.57,
+      "samples": 215,
+      "start": 2697,
+      "end": 2911
+    },
+    {
+      "file": "Chef_Serve0.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Serve0",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 3.72,
+      "samples": 224,
+      "start": 2924,
+      "end": 3147
+    },
+    {
+      "file": "Chef_Serve1.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Serve1",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 3.72,
+      "samples": 224,
+      "start": 3160,
+      "end": 3383
+    },
+    {
+      "file": "Chef_Serve2.fbx",
+      "model": "Chef",
+      "action": "Base.Chef_Serve2",
+      "parts": [
+        "Cook"
+      ],
+      "seconds": 3.72,
+      "samples": 224,
+      "start": 3396,
+      "end": 3619
+    },
+    {
+      "file": "Seeker_Idle.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Idle",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 2.5,
+      "samples": 151,
+      "start": 3632,
+      "end": 3782
+    },
+    {
+      "file": "Seeker_Walk.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Walk",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 0.4666666666666666,
+      "samples": 29,
+      "start": 3795,
+      "end": 3823
+    },
+    {
+      "file": "Seeker_Run.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Run",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 0.4083333333333334,
+      "samples": 26,
+      "start": 3836,
+      "end": 3861
+    },
+    {
+      "file": "Seeker_Crouch.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Crouch",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 0.64,
+      "samples": 39,
+      "start": 3874,
+      "end": 3912
+    },
+    {
+      "file": "Seeker_Jump.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Jump",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 1.08,
+      "samples": 66,
+      "start": 3925,
+      "end": 3990
+    },
+    {
+      "file": "Seeker_Sit.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Sit",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 0.59,
+      "samples": 36,
+      "start": 4003,
+      "end": 4038
+    },
+    {
+      "file": "Seeker_Seated.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Seated",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 2.7,
+      "samples": 163,
+      "start": 4051,
+      "end": 4213
+    },
+    {
+      "file": "Seeker_Stand.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Stand",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 0.54,
+      "samples": 33,
+      "start": 4226,
+      "end": 4258
+    },
+    {
+      "file": "Seeker_Carry.fbx",
+      "model": "Seeker",
+      "action": "Base.Seeker_Carry",
+      "parts": [
+        "Seeker"
+      ],
+      "seconds": 1.82,
+      "samples": 110,
+      "start": 4271,
+      "end": 4380
+    }
+  ]
+}

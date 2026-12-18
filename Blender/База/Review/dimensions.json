@@ -1,0 +1,632 @@
+{
+  "Hall": {
+    "size_m": [
+      21.00551,
+      14.56551,
+      5.049
+    ],
+    "bottom_m": -0.297,
+    "parts": 4,
+    "triangles": 73008
+  },
+  "ChairL": {
+    "size_m": [
+      1.43,
+      1.31,
+      1.28502
+    ],
+    "bottom_m": 0.002,
+    "parts": 2,
+    "triangles": 8372
+  },
+  "ChairR": {
+    "size_m": [
+      1.43,
+      1.31,
+      1.28502
+    ],
+    "bottom_m": 0.002,
+    "parts": 2,
+    "triangles": 8372
+  },
+  "Sofa": {
+    "size_m": [
+      2.96,
+      1.31,
+      1.30977
+    ],
+    "bottom_m": 0.002,
+    "parts": 4,
+    "triangles": 13484
+  },
+  "Table": {
+    "size_m": [
+      1.38428,
+      1.38428,
+      0.53262
+    ],
+    "bottom_m": 0.00088,
+    "parts": 1,
+    "triangles": 1884
+  },
+  "Carpet": {
+    "size_m": [
+      5.38,
+      4.28,
+      0.0253
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 5976
+  },
+  "Hearth": {
+    "size_m": [
+      4.69241,
+      1.48521,
+      4.75446
+    ],
+    "bottom_m": -0.00468,
+    "parts": 14,
+    "triangles": 15198
+  },
+  "Closet": {
+    "size_m": [
+      2.20676,
+      1.39696,
+      3.12329
+    ],
+    "bottom_m": 0.0,
+    "parts": 11,
+    "triangles": 12122
+  },
+  "Arcade": {
+    "size_m": [
+      1.64007,
+      1.36201,
+      2.48436
+    ],
+    "bottom_m": -0.0223,
+    "parts": 5,
+    "triangles": 15132
+  },
+  "Lift": {
+    "size_m": [
+      4.95714,
+      6.0165,
+      4.46841
+    ],
+    "bottom_m": -0.2075,
+    "parts": 12,
+    "triangles": 93290
+  },
+  "Soup": {
+    "size_m": [
+      2.59,
+      1.29106,
+      1.4942
+    ],
+    "bottom_m": 0.0,
+    "parts": 16,
+    "triangles": 19352
+  },
+  "Vials": {
+    "size_m": [
+      5.67,
+      1.28666,
+      1.83768
+    ],
+    "bottom_m": 0.0,
+    "parts": 33,
+    "triangles": 35282
+  },
+  "Pot": {
+    "size_m": [
+      1.43809,
+      1.17872,
+      1.64584
+    ],
+    "bottom_m": 0.0,
+    "parts": 2,
+    "triangles": 6618
+  },
+  "Chef": {
+    "size_m": [
+      1.38965,
+      0.74885,
+      2.23839
+    ],
+    "bottom_m": 0.00941,
+    "parts": 1,
+    "triangles": 18132
+  },
+  "Stairs": {
+    "size_m": [
+      7.24855,
+      4.38372,
+      5.85042
+    ],
+    "bottom_m": -4.68092,
+    "parts": 2,
+    "triangles": 18052
+  },
+  "Vault": {
+    "size_m": [
+      19.556,
+      24.256,
+      4.542
+    ],
+    "bottom_m": -4.597,
+    "parts": 5,
+    "triangles": 71676
+  },
+  "Chest": {
+    "size_m": [
+      2.9386,
+      1.61084,
+      1.119
+    ],
+    "bottom_m": 0.0,
+    "parts": 5,
+    "triangles": 7252
+  },
+  "Stores": {
+    "size_m": [
+      5.363,
+      1.2185,
+      2.27
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 6348
+  },
+  "Relics": {
+    "size_m": [
+      2.783,
+      0.76796,
+      1.26556
+    ],
+    "bottom_m": -0.00846,
+    "parts": 1,
+    "triangles": 3644
+  },
+  "Target0": {
+    "size_m": [
+      1.228,
+      0.77854,
+      1.9515
+    ],
+    "bottom_m": -0.001,
+    "parts": 1,
+    "triangles": 2716
+  },
+  "Target1": {
+    "size_m": [
+      1.228,
+      0.77854,
+      1.9515
+    ],
+    "bottom_m": -0.001,
+    "parts": 1,
+    "triangles": 2716
+  },
+  "Bench": {
+    "size_m": [
+      5.0,
+      1.66158,
+      0.6825
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1960
+  },
+  "Small": {
+    "size_m": [
+      1.51482,
+      1.26356,
+      1.70754
+    ],
+    "bottom_m": -0.00904,
+    "parts": 12,
+    "triangles": 4372
+  },
+  "Large": {
+    "size_m": [
+      2.45532,
+      1.26356,
+      1.77054
+    ],
+    "bottom_m": -0.00904,
+    "parts": 12,
+    "triangles": 4400
+  },
+  "Forge": {
+    "size_m": [
+      4.7795,
+      1.5402,
+      2.909
+    ],
+    "bottom_m": 0.0,
+    "parts": 10,
+    "triangles": 9324
+  },
+  "soup0": {
+    "size_m": [
+      0.27,
+      0.2747,
+      0.12889
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 2976
+  },
+  "soup1": {
+    "size_m": [
+      0.332,
+      0.33778,
+      0.15849
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 2976
+  },
+  "soup2": {
+    "size_m": [
+      0.4,
+      0.40696,
+      0.19095
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 2976
+  },
+  "bowl0": {
+    "size_m": [
+      0.27,
+      0.2747,
+      0.12461
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1308
+  },
+  "bowl1": {
+    "size_m": [
+      0.332,
+      0.33778,
+      0.15322
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1308
+  },
+  "bowl2": {
+    "size_m": [
+      0.4,
+      0.40696,
+      0.1846
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1308
+  },
+  "potion0": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.423
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1844
+  },
+  "potion1": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.423
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1844
+  },
+  "potion2": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.423
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1844
+  },
+  "potion3": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.423
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1844
+  },
+  "potion4": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.423
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1844
+  },
+  "relic0": {
+    "size_m": [
+      0.37197,
+      0.33135,
+      0.41069
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 2062
+  },
+  "relic1": {
+    "size_m": [
+      0.37921,
+      0.33135,
+      0.46602
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 2210
+  },
+  "relic2": {
+    "size_m": [
+      0.35,
+      0.33135,
+      0.475
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 978
+  },
+  "blank0": {
+    "size_m": [
+      1.18,
+      0.21,
+      0.143
+    ],
+    "bottom_m": -0.0055,
+    "parts": 1,
+    "triangles": 600
+  },
+  "blank1": {
+    "size_m": [
+      1.18,
+      0.21,
+      0.143
+    ],
+    "bottom_m": -0.0055,
+    "parts": 1,
+    "triangles": 600
+  },
+  "blank2": {
+    "size_m": [
+      1.18,
+      0.21,
+      0.143
+    ],
+    "bottom_m": -0.0055,
+    "parts": 1,
+    "triangles": 600
+  },
+  "blank3": {
+    "size_m": [
+      1.18,
+      0.21,
+      0.143
+    ],
+    "bottom_m": -0.0055,
+    "parts": 1,
+    "triangles": 600
+  },
+  "gem0": {
+    "size_m": [
+      0.23718,
+      0.23698,
+      0.23718
+    ],
+    "bottom_m": -0.11859,
+    "parts": 1,
+    "triangles": 948
+  },
+  "gem1": {
+    "size_m": [
+      0.23718,
+      0.23698,
+      0.23718
+    ],
+    "bottom_m": -0.11859,
+    "parts": 1,
+    "triangles": 948
+  },
+  "gem2": {
+    "size_m": [
+      0.23718,
+      0.23698,
+      0.23718
+    ],
+    "bottom_m": -0.11859,
+    "parts": 1,
+    "triangles": 948
+  },
+  "gem3": {
+    "size_m": [
+      0.23718,
+      0.23698,
+      0.23718
+    ],
+    "bottom_m": -0.11859,
+    "parts": 1,
+    "triangles": 948
+  },
+  "soul0": {
+    "size_m": [
+      0.286,
+      0.28166,
+      0.286
+    ],
+    "bottom_m": -0.143,
+    "parts": 1,
+    "triangles": 738
+  },
+  "coin0": {
+    "size_m": [
+      0.08693,
+      0.08693,
+      0.017
+    ],
+    "bottom_m": -0.0085,
+    "parts": 1,
+    "triangles": 308
+  },
+  "empty0": {
+    "size_m": [
+      0.254,
+      0.24763,
+      0.393
+    ],
+    "bottom_m": 0.0,
+    "parts": 1,
+    "triangles": 1316
+  },
+  "cork0": {
+    "size_m": [
+      0.072,
+      0.06848,
+      0.06
+    ],
+    "bottom_m": -0.026,
+    "parts": 1,
+    "triangles": 76
+  },
+  "spirit0": {
+    "size_m": [
+      0.21325,
+      0.08208,
+      0.20663
+    ],
+    "bottom_m": -0.10859,
+    "parts": 1,
+    "triangles": 628
+  },
+  "hand0": {
+    "size_m": [
+      0.37101,
+      0.26522,
+      0.83056
+    ],
+    "bottom_m": -0.42956,
+    "parts": 1,
+    "triangles": 1008
+  },
+  "hand1": {
+    "size_m": [
+      0.37101,
+      0.26522,
+      0.83056
+    ],
+    "bottom_m": -0.42956,
+    "parts": 1,
+    "triangles": 1008
+  },
+  "juice0": {
+    "size_m": [
+      0.23,
+      0.22592,
+      0.1685
+    ],
+    "bottom_m": 0.017,
+    "parts": 1,
+    "triangles": 452
+  },
+  "juice1": {
+    "size_m": [
+      0.23,
+      0.22592,
+      0.1685
+    ],
+    "bottom_m": 0.017,
+    "parts": 1,
+    "triangles": 452
+  },
+  "juice2": {
+    "size_m": [
+      0.23,
+      0.22592,
+      0.1685
+    ],
+    "bottom_m": 0.017,
+    "parts": 1,
+    "triangles": 452
+  },
+  "juice3": {
+    "size_m": [
+      0.23,
+      0.22592,
+      0.1685
+    ],
+    "bottom_m": 0.017,
+    "parts": 1,
+    "triangles": 452
+  },
+  "juice4": {
+    "size_m": [
+      0.23,
+      0.22592,
+      0.1685
+    ],
+    "bottom_m": 0.017,
+    "parts": 1,
+    "triangles": 452
+  },
+  "meal0": {
+    "size_m": [
+      0.21654,
+      0.21654,
+      0.02635
+    ],
+    "bottom_m": -0.00559,
+    "parts": 1,
+    "triangles": 1668
+  },
+  "meal1": {
+    "size_m": [
+      0.26626,
+      0.26626,
+      0.0324
+    ],
+    "bottom_m": -0.00687,
+    "parts": 1,
+    "triangles": 1668
+  },
+  "meal2": {
+    "size_m": [
+      0.3208,
+      0.3208,
+      0.03903
+    ],
+    "bottom_m": -0.00828,
+    "parts": 1,
+    "triangles": 1668
+  },
+  "Seeker": {
+    "size_m": [
+      0.90044,
+      0.57501,
+      1.84734
+    ],
+    "bottom_m": -0.00332,
+    "parts": 515,
+    "triangles": 61268
+  }
+}

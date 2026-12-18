@@ -1,0 +1,115 @@
+load('animate.py')
+def studio_view():
+    camera(.31,up=.4)
+    for screen in bpy.data.screens:
+        for a in screen.areas:
+            if a.type!='VIEW_3D':continue
+            sp=a.spaces.active
+            sp.shading.type='SOLID';style(sp.shading)
+            sp.overlay.show_overlays=False;sp.show_gizmo=False
+            sp.region_3d.view_rotation=cam.rotation_euler.to_quaternion()
+            sp.region_3d.view_location=(0,0,.92)
+            sp.region_3d.view_distance=2.25
+            sp.region_3d.view_perspective='ORTHO'
+studio_view()
+S.frame_end=289
+S.render.resolution_x=900;S.render.resolution_y=1080
+def set_pose(k,t):
+    follow=Follow()
+    for j in range(120):
+        u=t-(119-j)/120
+        step,walk,run,low,air,rise,impact,h=preview_state(k,u)
+        follow.step(walk,run,step,rise,impact,0,walk*(3+3*run))
+    pose_state(rig,follow,t,step,walk,run,low,air,rise,impact,facial(t) if k==5 else None)
+    bpy.context.view_layer.update()
+def photos():
+    set_pose(0,0)
+    for name,a in [('front',0),('turn',.7),('side',pi/2),('back',pi)]:render(name,a,w=510)
+    render('portrait',.26,.925,2.1,.38,930,1050)
+    render('head',.27,1.53,.81,.24,740,700)
+    S.display.shading.color_type='SINGLE';S.display.shading.light='STUDIO'
+    S.display.shading.show_cavity=True
+    render('clay',.55)
+    style(S.display.shading)
+    for key in ['Карманы','Пояс','Капюшон','Разгрузка','Очки','Перчатки','Ботинки']:groups[key].hide_render=True
+    render('base',.36)
+    for g in groups.values():g.hide_render=False
+    for name,k,t in [('walk',1,.125),('sprint',2,.32),('low',3,.44),('jump',4,.54)]:
+        set_pose(k,t)
+        render(name,1.04,size=2.1,w=800,h=810)
+    for name,expr in [('fear',MOODS['Fear']),('blink',{'BlinkL':1}),('angry',MOODS['Anger']),('aa',VISEMES['AA']),('oo',VISEMES['OO']),('tongue',VISEMES['TH'])]:
+        set_pose(0,0);set_face(rig,expr,0)
+        bpy.context.view_layer.update()
+        keys=bpy.data.objects['Lip.lower'].data.shape_keys
+        print(name,keys.key_blocks['JawOpen'].value,keys.animation_data.drivers[0].is_valid,pb['Face']['JawOpen'],pb['Jaw'].rotation_euler.x)
+        render(name,0,1.5,.63,0,500,440)
+    set_pose(0,0)
+def save(file):
+    S.render.filepath='//'
+    bpy.context.view_layer.update()
+    assert not (D/file).exists()
+    bpy.ops.wm.save_as_mainfile(filepath=str(D/file),compress=True)
+if 'photos' in sys.argv:photos()
+if 'export' in sys.argv:
+    bake(rig)
+    rig.animation_data.action=bpy.data.actions['07 Motion']
+    for label,frame in [('Стойка',1),('Ходьба',37),('Бег',97),('Присед',156),('Прыжок',229),('Остановка',265)]:S.timeline_markers.new(label,frame=frame)
+    root.asset_mark();root.asset_data.description='Искатель • экипировка и управление лицом'
+    S.frame_set(1)
+    studio_view()
+    S.render.resolution_x=900;S.render.resolution_y=1080
+    assert not (D/'Character.blend').exists()
+    bpy.data.libraries.write(str(D/'Character.blend'),{root,*bpy.data.actions},fake_user=True,compress=True)
+    save('Искатель.blend')
+    S.timeline_markers.clear()
+    rig.animation_data.action=bpy.data.actions['06 Face']
+    S.frame_end=247
+    for j,title in enumerate(['Smile',*MOODS,*VISEMES,'Wink.L','Wink.R','Smile']):S.timeline_markers.new(title,frame=round(1+j*.54*24))
+    S.frame_set(1)
+    camera(.09,1.526,.744,.13)
+    S.render.resolution_x=920;S.render.resolution_y=790
+    for a in bpy.context.screen.areas:
+        if a.type=='VIEW_3D':a.spaces.active.region_3d.view_perspective='CAMERA'
+    save('Мимика.blend')
+    rig.animation_data.action=None
+    S.timeline_markers.clear()
+if 'export' in sys.argv or 'stage' in sys.argv:
+    S.name='Полигон • Modular'
+    with bpy.data.libraries.load(str(D/'Base.blend')) as (src,dst):
+        dst.collections=[name for name in src.collections if 'ПОЛИГОН' in name]
+    S.collection.children.link(dst.collections[0])
+    S.world.color=(.014,.02,.055)
+    S.render.resolution_x=1440;S.render.resolution_y=810
+    cam.name='Orbit';cam.data.type='PERSP'
+    cam.data.clip_start=.025
+    eyes=node_object('Eyes',bpy.data.cameras.new('Eyes'),S.collection)
+    eyes.data.clip_start=.025
+    fp=group(S.collection,'Вид от первого лица')
+    for i,s in SIDES:
+        anchor=node_object('FP'+s,None,fp);anchor.parent=eyes
+        for o,b,weights,_ in objects:
+            if not (b=='Sleeve'+s or b=='Hand'+s or any(b.startswith(d+'.'+s) for d in DIGITS)):continue
+            if o.users_collection[0]==groups['Тело']:continue
+            ob=node_object('FP.'+o.name,o.data,fp)
+            ob.parent=anchor
+            ob.matrix_parent_inverse=Matrix.Translation(-pos(i*49,230,0))
+            ob['offset']=list(o.location);ob['joint']=b
+            ob.hide_render=ob.hide_viewport=True
+    for file in ('settings.py','animate.py','motion.py','control.py'):
+        txt=bpy.data.texts.new(file)
+        txt.write(read(file))
+    scope={'__name__':'__main__'}
+    exec(read('control.py'),scope)
+    view=scope['View'](S);p=scope['Player']()
+    for a in bpy.context.screen.areas:
+        if a.type=='VIEW_3D':
+            a.spaces.active.region_3d.view_perspective='CAMERA'
+            a.spaces.active.region_3d.view_camera_zoom=16
+    view.show(p,True)
+    if 'export' in sys.argv:save('Seeker.blend')
+    for title,first in [('third',False),('hands',True)]:
+        p.first=first
+        view.show(p)
+        S.render.resolution_percentage=60
+        S.render.filepath=str(D/(title+'.png'))
+        bpy.ops.render.render(write_still=True)

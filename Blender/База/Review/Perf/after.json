@@ -1,0 +1,185 @@
+{
+  "gpu": "Radeon RX 560X",
+  "rows": [
+    {
+      "station": "Старт",
+      "size": [
+        1280,
+        720
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 10.87,
+      "mean_ms": 13.14,
+      "p95_ms": 20.08,
+      "visible": 12,
+      "particles": 159,
+      "instances": 9
+    },
+    {
+      "station": "Старт",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 13.51,
+      "mean_ms": 15.1,
+      "p95_ms": 22.54,
+      "visible": 12,
+      "particles": 159,
+      "instances": 9
+    },
+    {
+      "station": "Старт",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 0,
+      "samples": 45,
+      "median_ms": 11.12,
+      "mean_ms": 13.67,
+      "p95_ms": 20.78,
+      "visible": 12,
+      "particles": 159,
+      "instances": 9
+    },
+    {
+      "station": "Лавка",
+      "size": [
+        1280,
+        720
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 14.46,
+      "mean_ms": 16.02,
+      "p95_ms": 22.25,
+      "visible": 7,
+      "particles": 112,
+      "instances": 13
+    },
+    {
+      "station": "Лавка",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 14.4,
+      "mean_ms": 16.68,
+      "p95_ms": 27.59,
+      "visible": 7,
+      "particles": 112,
+      "instances": 13
+    },
+    {
+      "station": "Лавка",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 0,
+      "samples": 45,
+      "median_ms": 12.67,
+      "mean_ms": 14.77,
+      "p95_ms": 24.69,
+      "visible": 7,
+      "particles": 112,
+      "instances": 13
+    },
+    {
+      "station": "Подвал",
+      "size": [
+        1280,
+        720
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 10.71,
+      "mean_ms": 11.76,
+      "p95_ms": 19.88,
+      "visible": 8,
+      "particles": 46,
+      "instances": 0
+    },
+    {
+      "station": "Подвал",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 10.4,
+      "mean_ms": 11.8,
+      "p95_ms": 19.31,
+      "visible": 8,
+      "particles": 46,
+      "instances": 0
+    },
+    {
+      "station": "Подвал",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 0,
+      "samples": 45,
+      "median_ms": 8.84,
+      "mean_ms": 10.75,
+      "p95_ms": 19.46,
+      "visible": 8,
+      "particles": 46,
+      "instances": 0
+    },
+    {
+      "station": "Припасы",
+      "size": [
+        1280,
+        720
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 11.76,
+      "mean_ms": 13.95,
+      "p95_ms": 22.82,
+      "visible": 4,
+      "particles": 866,
+      "instances": 30
+    },
+    {
+      "station": "Припасы",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 1,
+      "samples": 45,
+      "median_ms": 12.8,
+      "mean_ms": 15.12,
+      "p95_ms": 23.94,
+      "visible": 4,
+      "particles": 866,
+      "instances": 30
+    },
+    {
+      "station": "Припасы",
+      "size": [
+        1920,
+        1080
+      ],
+      "effects": 0,
+      "samples": 45,
+      "median_ms": 12.21,
+      "mean_ms": 14.74,
+      "p95_ms": 22.49,
+      "visible": 4,
+      "particles": 866,
+      "instances": 30
+    }
+  ]
+}

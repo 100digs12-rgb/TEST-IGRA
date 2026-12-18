@@ -1,0 +1,24 @@
+# Локальные настройки, сеансы игры и проверки окна
+.obsidian/
+Session/
+Temp/
+Blender/База/Review/InputCheck/controls.json
+Blender/База/Review/InputCheck/playtest.json
+Blender/База/Review/Capture-*/
+Blender/База/Versions/Work/
+
+# Кэши, резервные копии Blender и журналы
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+quit.blend
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+.env
+.env.*
+*.pem
+*.key

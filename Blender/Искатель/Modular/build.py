@@ -1,0 +1,41 @@
+from pathlib import Path
+import bpy,sys,math,os
+from math import sin,cos,pi
+D=Path(__file__).resolve().parent
+def read(name):return (D/name).read_text(encoding='utf8')
+def load(name):exec(compile(read(name),name,'exec'),globals())
+assert bpy.app.background and not bpy.data.filepath
+bpy.ops.wm.read_factory_settings(use_empty=True)
+S=bpy.context.scene
+S.name='Искатель • Modular'
+S.render.engine='BLENDER_WORKBENCH'
+S.view_settings.view_transform='Standard'
+S.world=bpy.data.worlds.new('Studio');S.world.color=(.762,.729,.735)
+S.render.fps=24;S.render.resolution_percentage=100
+S.render.resolution_x=700;S.render.resolution_y=820
+def style(sh):
+    sh.light='FLAT';sh.color_type='TEXTURE';sh.background_type='WORLD'
+    sh.show_specular_highlight=False;sh.show_cavity=False
+style(S.display.shading)
+for file in ['settings.py','geometry.py','gear.py','body.py','face.py','extremities.py','bind.py']:load(file)
+cam=node_object('Portrait',bpy.data.cameras.new('Studio'),S.collection)
+cam.data.type='ORTHO';S.camera=cam
+def camera(a=0,aim=.924,size=2.06,up=0):
+    target=Vector((0,0,aim))
+    cam.location=target+Vector((5*sin(a),-5*cos(a),up))
+    cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler()
+    cam.data.ortho_scale=size
+def render(title,angle=0,z=.924,size=2.06,up=0,w=640,h=800):
+    camera(angle,z,size,up)
+    S.render.resolution_x=w;S.render.resolution_y=h
+    S.render.filepath=str(D/(title+'.png'))
+    bpy.ops.render.render(write_still=True)
+print('MODEL',len(objects),len(bones),sum(len(o.data.polygons) for o,_,_,_ in objects))
+if 'draft' in sys.argv:
+    for i,s in SIDES:
+        pb['Arm'+s].rotation_euler.z=-i*.46
+        pb['Sleeve'+s].rotation_euler.x=-.19
+        pb['Thigh'+s].rotation_euler.z=-i*.065
+    render('draft');render('close',.32,1.58,.85,.1,730,650)
+    render('back',2.92);render('side',1.57)
+else:load('finish.py')

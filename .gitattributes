@@ -1,0 +1,9 @@
+# Сохранять исходные байты, включая окончания строк файлов, для которых проверяется SHA-256.
+* -text
+*.blend binary
+*.fbx binary
+*.png binary
+*.gif binary
+*.mp4 binary
+*.wav binary
+*.bin binary

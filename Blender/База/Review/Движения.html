@@ -1,0 +1,123 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Движения · Таверна и арсенал</title>
+    <style>body{background:#14131c;color:#f9ecd4;margin:0 auto 6em;padding:3vw;max-width:1500px;font:17px/1.53 Segoe UI,sans-serif}
+    h1,h2{font:normal clamp(34px,4vw,70px)/1.12 Georgia,serif;color:#ffcf80;margin:.6em 0 .35em}h2{font-size:30px}
+    p{color:#d8cab8;max-width:86ch}a{color:#91ede1}a:hover{color:white}nav{display:flex;flex-wrap:wrap;gap:1em}
+    section{margin:2em 0;border-top:1px solid #554238}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:1.55em}
+    figure{margin:0}img{display:block;width:100%;border-radius:5px;margin-bottom:.6em}
+    strong{color:#ffcf80;font-variant-numeric:tabular-nums}small{display:block;color:#b9a79c}a img:hover{outline:2px solid #ffcf80}
+    </style><nav id="top"><a href="Обзор.html">Обзор</a><a href="#gear">Механизмы</a><a href="#cook">Повар</a>
+    <a href="#player">Искатель</a><a href="#rest">Т-поза и детали</a><a href="Модели.html">Все модели</a></nav>
+    <h1>32 движения в Blender</h1>
+    <p>Откройте <a href="../Animations/Просмотр.blend">Просмотр.blend</a> и нажмите пробел. На каждом маркере камера меняется сама.
+    Для покадровой проверки введите номер кадра на нижней шкале и используйте стрелки влево и вправо. Частота 60 кадров в секунду.</p>
+    <p>Здесь показана геометрия в Workbench. Игровое освещение, цифры на табло, эффекты и звуки доступны в
+    <a href="Обзор.html">видеозаписях полигона</a>. Чистые дорожки NLA собраны в <a href="../Animations/Клипы.blend">Клипы.blend</a>.</p>
+<section id="gear"><h2>Механизмы и очаг</h2><div class="grid">
+<figure><a href="Clips/Closet_Blink.png"><img loading="lazy" src="Clips/Closet_Blink.png" alt="Глаза и моргание"></a>
+            <figcaption><strong>1–194</strong> &nbsp; Глаза и моргание
+            <small>Кадр 145 &nbsp; · &nbsp; <a href="../Animations/Closet_Blink.fbx">Closet_Blink.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Closet_Change.png"><img loading="lazy" src="Clips/Closet_Change.png" alt="Смена цвета"></a>
+            <figcaption><strong>207–387</strong> &nbsp; Смена цвета
+            <small>Кадр 241 &nbsp; · &nbsp; <a href="../Animations/Closet_Change.fbx">Closet_Change.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Lift_Watch.png"><img loading="lazy" src="Clips/Lift_Watch.png" alt="Механизмы лифта"></a>
+            <figcaption><strong>400–663</strong> &nbsp; Механизмы лифта
+            <small>Кадр 538 &nbsp; · &nbsp; <a href="../Animations/Lift_Watch.fbx">Lift_Watch.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chest_Open.png"><img loading="lazy" src="Clips/Chest_Open.png" alt="Крышка открывается"></a>
+            <figcaption><strong>676–726</strong> &nbsp; Крышка открывается
+            <small>Кадр 720 &nbsp; · &nbsp; <a href="../Animations/Chest_Open.fbx">Chest_Open.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chest_Close.png"><img loading="lazy" src="Clips/Chest_Close.png" alt="Крышка закрывается"></a>
+            <figcaption><strong>739–766</strong> &nbsp; Крышка закрывается
+            <small>Кадр 757 &nbsp; · &nbsp; <a href="../Animations/Chest_Close.fbx">Chest_Close.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Arcade_Insert.png"><img loading="lazy" src="Clips/Arcade_Insert.png" alt="Вложение души"></a>
+            <figcaption><strong>779–816</strong> &nbsp; Вложение души
+            <small>Кадр 810 &nbsp; · &nbsp; <a href="../Animations/Arcade_Insert.fbx">Arcade_Insert.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Arcade_Revive.png"><img loading="lazy" src="Clips/Arcade_Revive.png" alt="Воскрешение союзника"></a>
+            <figcaption><strong>829–972</strong> &nbsp; Воскрешение союзника
+            <small>Кадр 889 &nbsp; · &nbsp; <a href="../Animations/Arcade_Revive.fbx">Arcade_Revive.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Arcade_Recall.png"><img loading="lazy" src="Clips/Arcade_Recall.png" alt="Возвращение игрока"></a>
+            <figcaption><strong>985–1152</strong> &nbsp; Возвращение игрока
+            <small>Кадр 1047 &nbsp; · &nbsp; <a href="../Animations/Arcade_Recall.fbx">Arcade_Recall.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Forge_Upgrade.png"><img loading="lazy" src="Clips/Forge_Upgrade.png" alt="Ковка"></a>
+            <figcaption><strong>1165–1414</strong> &nbsp; Ковка
+            <small>Кадр 1332 &nbsp; · &nbsp; <a href="../Animations/Forge_Upgrade.fbx">Forge_Upgrade.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Small_Reels.png"><img loading="lazy" src="Clips/Small_Reels.png" alt="Малые барабаны"></a>
+            <figcaption><strong>1427–1463</strong> &nbsp; Малые барабаны
+            <small>Кадр 1446 &nbsp; · &nbsp; <a href="../Animations/Small_Reels.fbx">Small_Reels.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Small_Press.png"><img loading="lazy" src="Clips/Small_Press.png" alt="Малый пресс"></a>
+            <figcaption><strong>1476–1587</strong> &nbsp; Малый пресс
+            <small>Кадр 1528 &nbsp; · &nbsp; <a href="../Animations/Small_Press.fbx">Small_Press.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Large_Reels.png"><img loading="lazy" src="Clips/Large_Reels.png" alt="Большие барабаны"></a>
+            <figcaption><strong>1600–1636</strong> &nbsp; Большие барабаны
+            <small>Кадр 1619 &nbsp; · &nbsp; <a href="../Animations/Large_Reels.fbx">Large_Reels.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Large_Press.png"><img loading="lazy" src="Clips/Large_Press.png" alt="Большой пресс"></a>
+            <figcaption><strong>1649–1820</strong> &nbsp; Большой пресс
+            <small>Кадр 1760 &nbsp; · &nbsp; <a href="../Animations/Large_Press.fbx">Large_Press.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Hearth_Burn.png"><img loading="lazy" src="Clips/Hearth_Burn.png" alt="Пламя и свечи"></a>
+            <figcaption><strong>1833–1977</strong> &nbsp; Пламя и свечи
+            <small>Кадр 1908 &nbsp; · &nbsp; <a href="../Animations/Hearth_Burn.fbx">Hearth_Burn.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Pot_Serve.png"><img loading="lazy" src="Clips/Pot_Serve.png" alt="Половник"></a>
+            <figcaption><strong>1990–2213</strong> &nbsp; Половник
+            <small>Кадр 2107 &nbsp; · &nbsp; <a href="../Animations/Pot_Serve.fbx">Pot_Serve.fbx</a></small></figcaption></figure>
+</div></section>
+<section id="cook"><h2>Повар</h2><div class="grid">
+<figure><a href="Clips/Chef_Idle.png"><img loading="lazy" src="Clips/Chef_Idle.png" alt="Ожидание"></a>
+            <figcaption><strong>2226–2428</strong> &nbsp; Ожидание
+            <small>Кадр 2332 &nbsp; · &nbsp; <a href="../Animations/Chef_Idle.fbx">Chef_Idle.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Hello.png"><img loading="lazy" src="Clips/Chef_Hello.png" alt="Встреча"></a>
+            <figcaption><strong>2441–2539</strong> &nbsp; Встреча
+            <small>Кадр 2492 &nbsp; · &nbsp; <a href="../Animations/Chef_Hello.fbx">Chef_Hello.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Approve.png"><img loading="lazy" src="Clips/Chef_Approve.png" alt="Покупка"></a>
+            <figcaption><strong>2552–2623</strong> &nbsp; Покупка
+            <small>Кадр 2589 &nbsp; · &nbsp; <a href="../Animations/Chef_Approve.fbx">Chef_Approve.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Refuse.png"><img loading="lazy" src="Clips/Chef_Refuse.png" alt="Отказ"></a>
+            <figcaption><strong>2636–2684</strong> &nbsp; Отказ
+            <small>Кадр 2661 &nbsp; · &nbsp; <a href="../Animations/Chef_Refuse.fbx">Chef_Refuse.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Walk.png"><img loading="lazy" src="Clips/Chef_Walk.png" alt="Переход между прилавками"></a>
+            <figcaption><strong>2697–2911</strong> &nbsp; Переход между прилавками
+            <small>Кадр 2809 &nbsp; · &nbsp; <a href="../Animations/Chef_Walk.fbx">Chef_Walk.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Serve0.png"><img loading="lazy" src="Clips/Chef_Serve0.png" alt="Малая порция"></a>
+            <figcaption><strong>2924–3147</strong> &nbsp; Малая порция
+            <small>Кадр 2984 &nbsp; · &nbsp; <a href="../Animations/Chef_Serve0.fbx">Chef_Serve0.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Serve1.png"><img loading="lazy" src="Clips/Chef_Serve1.png" alt="Средняя порция"></a>
+            <figcaption><strong>3160–3383</strong> &nbsp; Средняя порция
+            <small>Кадр 3286 &nbsp; · &nbsp; <a href="../Animations/Chef_Serve1.fbx">Chef_Serve1.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Chef_Serve2.png"><img loading="lazy" src="Clips/Chef_Serve2.png" alt="Большая порция"></a>
+            <figcaption><strong>3396–3619</strong> &nbsp; Большая порция
+            <small>Кадр 3578 &nbsp; · &nbsp; <a href="../Animations/Chef_Serve2.fbx">Chef_Serve2.fbx</a></small></figcaption></figure>
+</div></section>
+<section id="player"><h2>Искатель Refit3</h2><div class="grid">
+<figure><a href="Clips/Seeker_Idle.png"><img loading="lazy" src="Clips/Seeker_Idle.png" alt="Покой"></a>
+            <figcaption><strong>3632–3782</strong> &nbsp; Покой
+            <small>Кадр 3710 &nbsp; · &nbsp; <a href="../Animations/Seeker_Idle.fbx">Seeker_Idle.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Walk.png"><img loading="lazy" src="Clips/Seeker_Walk.png" alt="Шаг"></a>
+            <figcaption><strong>3795–3823</strong> &nbsp; Шаг
+            <small>Кадр 3810 &nbsp; · &nbsp; <a href="../Animations/Seeker_Walk.fbx">Seeker_Walk.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Run.png"><img loading="lazy" src="Clips/Seeker_Run.png" alt="Бег"></a>
+            <figcaption><strong>3836–3861</strong> &nbsp; Бег
+            <small>Кадр 3849 &nbsp; · &nbsp; <a href="../Animations/Seeker_Run.fbx">Seeker_Run.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Crouch.png"><img loading="lazy" src="Clips/Seeker_Crouch.png" alt="Вприсядку"></a>
+            <figcaption><strong>3874–3912</strong> &nbsp; Вприсядку
+            <small>Кадр 3894 &nbsp; · &nbsp; <a href="../Animations/Seeker_Crouch.fbx">Seeker_Crouch.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Jump.png"><img loading="lazy" src="Clips/Seeker_Jump.png" alt="Прыжок"></a>
+            <figcaption><strong>3925–3990</strong> &nbsp; Прыжок
+            <small>Кадр 3954 &nbsp; · &nbsp; <a href="../Animations/Seeker_Jump.fbx">Seeker_Jump.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Sit.png"><img loading="lazy" src="Clips/Seeker_Sit.png" alt="Посадка"></a>
+            <figcaption><strong>4003–4038</strong> &nbsp; Посадка
+            <small>Кадр 4021 &nbsp; · &nbsp; <a href="../Animations/Seeker_Sit.fbx">Seeker_Sit.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Seated.png"><img loading="lazy" src="Clips/Seeker_Seated.png" alt="На диване"></a>
+            <figcaption><strong>4051–4213</strong> &nbsp; На диване
+            <small>Кадр 4136 &nbsp; · &nbsp; <a href="../Animations/Seeker_Seated.fbx">Seeker_Seated.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Stand.png"><img loading="lazy" src="Clips/Seeker_Stand.png" alt="Подъём"></a>
+            <figcaption><strong>4226–4258</strong> &nbsp; Подъём
+            <small>Кадр 4252 &nbsp; · &nbsp; <a href="../Animations/Seeker_Stand.fbx">Seeker_Stand.fbx</a></small></figcaption></figure>
+<figure><a href="Clips/Seeker_Carry.png"><img loading="lazy" src="Clips/Seeker_Carry.png" alt="Заготовка в руках"></a>
+            <figcaption><strong>4271–4380</strong> &nbsp; Заготовка в руках
+            <small>Кадр 4328 &nbsp; · &nbsp; <a href="../Animations/Seeker_Carry.fbx">Seeker_Carry.fbx</a></small></figcaption></figure>
+</div></section>
+<section id="rest"><h2>Повар в Т-позе</h2>
+    <p>Слева направо — фасад, профиль, спина. Высота с колпаком 2,24 м. Размах рук 2,54 м.
+    <a href="../../../Концепт/ТЕСТ-Игра/Референсы/Лавка/Торговец-Т-поза.png">Основной рисунок</a> ·
+    <a href="Clips/T-silhouette.png">Силуэт</a></p><a href="Clips/T-pose.png"><img src="Clips/T-pose.png" alt="Три вида повара в Т-позе"></a>
+    <h2>Кисть, лицо и фартук</h2><a href="Clips/Cook-details.png"><img src="Clips/Cook-details.png" alt="Пальцы, челюсть и пояс"></a></section>
+    <a href="#top">Наверх</a></html>

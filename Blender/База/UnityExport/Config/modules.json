@@ -1,0 +1,1595 @@
+[
+  {
+    "file": "Models/Hall.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 8,
+    "bytes": 2132316,
+    "meshes": [
+      "Hall.Floor.Geo",
+      "Hall.Geo",
+      "Hall.Roof.Geo",
+      "Hall.Sconces.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/ChairL.fbx",
+    "origin_m": [
+      -8.279999732971191,
+      2.859999895095825,
+      0.0
+    ],
+    "degrees": 45.00000125223908,
+    "objects": 4,
+    "bytes": 325036,
+    "meshes": [
+      "ChairL.Geo",
+      "ChairL.Seat3.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/ChairR.fbx",
+    "origin_m": [
+      -4.119999885559082,
+      2.859999895095825,
+      0.0
+    ],
+    "degrees": -45.00000125223908,
+    "objects": 4,
+    "bytes": 325036,
+    "meshes": [
+      "ChairR.Geo",
+      "ChairR.Seat4.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Sofa.fbx",
+    "origin_m": [
+      -6.199999809265137,
+      0.0,
+      0.0
+    ],
+    "degrees": -179.999991348578,
+    "objects": 8,
+    "bytes": 540588,
+    "meshes": [
+      "Sofa.Geo",
+      "Sofa.Seat0.Geo",
+      "Sofa.Seat1.Geo",
+      "Sofa.Seat2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Table.fbx",
+    "origin_m": [
+      -6.199999809265137,
+      2.2799999713897705,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 92300,
+    "meshes": [
+      "Table.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Carpet.fbx",
+    "origin_m": [
+      -6.199999809265137,
+      2.25,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 152092,
+    "meshes": [
+      "Carpet.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Hearth.fbx",
+    "origin_m": [
+      -6.480000019073486,
+      5.860000133514404,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 28,
+    "bytes": 689436,
+    "meshes": [
+      "Hearth.Fire0.Geo",
+      "Hearth.Fire1.Geo",
+      "Hearth.Fire10.Geo",
+      "Hearth.Fire2.Geo",
+      "Hearth.Fire3.Geo",
+      "Hearth.Fire4.Geo",
+      "Hearth.Fire5.Geo",
+      "Hearth.Fire6.Geo",
+      "Hearth.Fire7.Geo",
+      "Hearth.Fire8.Geo",
+      "Hearth.Fire9.Geo",
+      "Hearth.Geo",
+      "Hearth.Wick-1.Geo",
+      "Hearth.Wick1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Closet.fbx",
+    "origin_m": [
+      -2.9700000286102295,
+      5.849999904632568,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 23,
+    "bytes": 577084,
+    "meshes": [
+      "Closet.Carcass.DoorL.Geo",
+      "Closet.Carcass.DoorL.Ring.Geo",
+      "Closet.Carcass.DoorR.Geo",
+      "Closet.Carcass.DoorR.Ring.Geo",
+      "Closet.Carcass.EyeL.Geo",
+      "Closet.Carcass.EyeL.Iris.Geo",
+      "Closet.Carcass.EyeR.Geo",
+      "Closet.Carcass.EyeR.Iris.Geo",
+      "Closet.Carcass.Funnel.Geo",
+      "Closet.Carcass.Geo",
+      "Closet.Carcass.Tongue.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Arcade.fbx",
+    "origin_m": [
+      5.070000171661377,
+      5.860000133514404,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 8,
+    "bytes": 685100,
+    "meshes": [
+      "Arcade.Drawer.Geo",
+      "Arcade.Geo",
+      "Arcade.Header",
+      "Arcade.HP",
+      "Arcade.Needle.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Lift.fbx",
+    "origin_m": [
+      1.25,
+      6.5,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 24,
+    "bytes": 3726236,
+    "meshes": [
+      "Lift.Cabin.Geo",
+      "Lift.Entrance.Button.Geo",
+      "Lift.Entrance.EyeL.Geo",
+      "Lift.Entrance.EyeL.Iris.Geo",
+      "Lift.Entrance.EyeR.Geo",
+      "Lift.Entrance.EyeR.Iris.Geo",
+      "Lift.Entrance.GateL.Geo",
+      "Lift.Entrance.GateR.Geo",
+      "Lift.Entrance.GearL.Geo",
+      "Lift.Entrance.GearR.Geo",
+      "Lift.Entrance.Geo",
+      "Lift.Entrance.Indicator"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Soup.fbx",
+    "origin_m": [
+      7.130000114440918,
+      1.9800000190734863,
+      0.0
+    ],
+    "degrees": -90.00000250447816,
+    "objects": 20,
+    "bytes": 717196,
+    "meshes": [
+      "Soup.Geo",
+      "Soup.Tag0.Geo",
+      "Soup.Tag0.Price",
+      "Soup.Tag1.Geo",
+      "Soup.Tag1.Price",
+      "Soup.Tag2.Geo",
+      "Soup.Tag2.Price",
+      "Stack.0.0",
+      "Stack.0.1",
+      "Stack.0.2",
+      "Stack.1.0",
+      "Stack.1.1",
+      "Stack.1.2",
+      "Stack.2.0",
+      "Stack.2.1",
+      "Stack.2.2"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Vials.fbx",
+    "origin_m": [
+      7.130000114440918,
+      -2.1600000858306885,
+      0.0
+    ],
+    "degrees": -90.00000250447816,
+    "objects": 45,
+    "bytes": 1302028,
+    "meshes": [
+      "Shop.0",
+      "Shop.1",
+      "Shop.2",
+      "Shop.3",
+      "Shop.4",
+      "Shop.5",
+      "Shop.6",
+      "Shop.7",
+      "Shop.8",
+      "Shop.9",
+      "Vials.Geo",
+      "Vials.Tag0.Geo",
+      "Vials.Tag0.Price",
+      "Vials.Tag1.Geo",
+      "Vials.Tag1.Price",
+      "Vials.Tag10.Geo",
+      "Vials.Tag10.Price",
+      "Vials.Tag2.Geo",
+      "Vials.Tag2.Price",
+      "Vials.Tag3.Geo",
+      "Vials.Tag3.Price",
+      "Vials.Tag4.Geo",
+      "Vials.Tag4.Price",
+      "Vials.Tag5.Geo",
+      "Vials.Tag5.Price",
+      "Vials.Tag6.Geo",
+      "Vials.Tag6.Price",
+      "Vials.Tag7.Geo",
+      "Vials.Tag7.Price",
+      "Vials.Tag8.Geo",
+      "Vials.Tag8.Price",
+      "Vials.Tag9.Geo",
+      "Vials.Tag9.Price"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Pot.fbx",
+    "origin_m": [
+      7.130000114440918,
+      3.9800000190734863,
+      0.0
+    ],
+    "degrees": -90.00000250447816,
+    "objects": 4,
+    "bytes": 317612,
+    "meshes": [
+      "Pot.Geo",
+      "Pot.Ladle.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Chef.fbx",
+    "origin_m": [
+      8.319999694824219,
+      2.2799999713897705,
+      0.0
+    ],
+    "degrees": -90.00000250447816,
+    "objects": 3,
+    "bytes": 920268,
+    "meshes": [
+      "Chef.Geo"
+    ],
+    "bones": 52
+  },
+  {
+    "file": "Models/Stairs.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 4,
+    "bytes": 654572,
+    "meshes": [
+      "Stairs.Geo",
+      "Stairs.WallLights.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Vault.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 11,
+    "bytes": 2287580,
+    "meshes": [
+      "Vault.Arch.Geo",
+      "Vault.Flags.Geo",
+      "Vault.Sconces.Geo",
+      "Vault.Trusses.Geo",
+      "Vault.Walls.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Chest.fbx",
+    "origin_m": [
+      5.650000095367432,
+      5.429999828338623,
+      -4.400000095367432
+    ],
+    "degrees": 0.0,
+    "objects": 10,
+    "bytes": 277068,
+    "meshes": [
+      "Chest.Core.Geo",
+      "Chest.Geo",
+      "Chest.Lid.Clasp-1.Geo",
+      "Chest.Lid.Clasp1.Geo",
+      "Chest.Lid.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Stores.fbx",
+    "origin_m": [
+      9.020000457763672,
+      0.7699999809265137,
+      -4.400000095367432
+    ],
+    "degrees": -90.00000250447816,
+    "objects": 32,
+    "bytes": 231004,
+    "meshes": [
+      "Stores.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Relics.fbx",
+    "origin_m": [
+      -6.610000133514404,
+      6.119999885559082,
+      -2.880000114440918
+    ],
+    "degrees": 0.0,
+    "objects": 12,
+    "bytes": 146748,
+    "meshes": [
+      "Relics.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Target0.fbx",
+    "origin_m": [
+      -1.4199999570846558,
+      10.65999984741211,
+      -4.400000095367432
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 126268,
+    "meshes": [
+      "Target0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Target1.fbx",
+    "origin_m": [
+      1.4700000286102295,
+      15.170000076293945,
+      -4.400000095367432
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 126268,
+    "meshes": [
+      "Target1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Bench.fbx",
+    "origin_m": [
+      -8.539999961853027,
+      0.15000000596046448,
+      -4.400000095367432
+    ],
+    "degrees": 90.00000250447816,
+    "objects": 2,
+    "bytes": 90892,
+    "meshes": [
+      "Bench.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Small.fbx",
+    "origin_m": [
+      -8.539999961853027,
+      -1.2200000286102295,
+      -3.7200000286102295
+    ],
+    "degrees": 90.00000250447816,
+    "objects": 20,
+    "bytes": 219676,
+    "meshes": [
+      "Small.Board.D0",
+      "Small.Board.D1",
+      "Small.Board.D2",
+      "Small.Board.D3",
+      "Small.Board.Geo",
+      "Small.Board.Reel0.Geo",
+      "Small.Board.Reel1.Geo",
+      "Small.Board.Reel2.Geo",
+      "Small.Board.Reel3.Geo",
+      "Small.Geo",
+      "Small.Lever.Geo",
+      "Small.Piston.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Large.fbx",
+    "origin_m": [
+      -8.539999961853027,
+      0.9900000095367432,
+      -3.7200000286102295
+    ],
+    "degrees": 90.00000250447816,
+    "objects": 20,
+    "bytes": 222364,
+    "meshes": [
+      "Large.Board.D0",
+      "Large.Board.D1",
+      "Large.Board.D2",
+      "Large.Board.D3",
+      "Large.Board.Geo",
+      "Large.Board.Reel0.Geo",
+      "Large.Board.Reel1.Geo",
+      "Large.Board.Reel2.Geo",
+      "Large.Board.Reel3.Geo",
+      "Large.Geo",
+      "Large.Lever.Geo",
+      "Large.Piston.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Forge.fbx",
+    "origin_m": [
+      -5.769999980926514,
+      5.78000020980835,
+      -4.400000095367432
+    ],
+    "degrees": 0.0,
+    "objects": 14,
+    "bytes": 385020,
+    "meshes": [
+      "Forge.Bath.Geo",
+      "Forge.Geo",
+      "Forge.Hammer.Geo",
+      "Forge.Odds.Geo",
+      "Forge.Odds.Odds0",
+      "Forge.Odds.Odds1",
+      "Forge.Odds.Odds2",
+      "Forge.Odds.Title0",
+      "Forge.Odds.Title1",
+      "Forge.Odds.Title2"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/soup0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 167196,
+    "meshes": [
+      "soup0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/soup1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 167324,
+    "meshes": [
+      "soup1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/soup2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 166492,
+    "meshes": [
+      "soup2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/bowl0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 74428,
+    "meshes": [
+      "bowl0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/bowl1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 74508,
+    "meshes": [
+      "bowl1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/bowl2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 74044,
+    "meshes": [
+      "bowl2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/potion0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 95212,
+    "meshes": [
+      "potion0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/potion1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 95212,
+    "meshes": [
+      "potion1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/potion2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 95212,
+    "meshes": [
+      "potion2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/potion3.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 95212,
+    "meshes": [
+      "potion3.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/potion4.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 95212,
+    "meshes": [
+      "potion4.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/relic0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 112892,
+    "meshes": [
+      "relic0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/relic1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 118748,
+    "meshes": [
+      "relic1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/relic2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 67196,
+    "meshes": [
+      "relic2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/blank0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 48252,
+    "meshes": [
+      "blank0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/blank1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 48252,
+    "meshes": [
+      "blank1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/blank2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 48252,
+    "meshes": [
+      "blank2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/blank3.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 48252,
+    "meshes": [
+      "blank3.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/gem0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 55932,
+    "meshes": [
+      "gem0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/gem1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 55932,
+    "meshes": [
+      "gem1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/gem2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 55932,
+    "meshes": [
+      "gem2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/gem3.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 55932,
+    "meshes": [
+      "gem3.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/soul0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 58908,
+    "meshes": [
+      "soul0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/coin0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 31740,
+    "meshes": [
+      "coin0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/empty0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 71164,
+    "meshes": [
+      "empty0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/cork0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 21900,
+    "meshes": [
+      "cork0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/spirit0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 47852,
+    "meshes": [
+      "spirit0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/hand0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 75036,
+    "meshes": [
+      "hand0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/hand1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 75052,
+    "meshes": [
+      "hand1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/juice0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 38924,
+    "meshes": [
+      "juice0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/juice1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 38924,
+    "meshes": [
+      "juice1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/juice2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 38924,
+    "meshes": [
+      "juice2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/juice3.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 38924,
+    "meshes": [
+      "juice3.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/juice4.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 38924,
+    "meshes": [
+      "juice4.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/meal0.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 106748,
+    "meshes": [
+      "meal0.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/meal1.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 106540,
+    "meshes": [
+      "meal1.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/meal2.fbx",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "degrees": 0.0,
+    "objects": 2,
+    "bytes": 106700,
+    "meshes": [
+      "meal2.Geo"
+    ],
+    "bones": 0
+  },
+  {
+    "file": "Models/Seeker.fbx",
+    "origin_m": [
+      0.05000000074505806,
+      -3.0799999237060547,
+      0.0
+    ],
+    "degrees": 168.0000046750259,
+    "objects": 516,
+    "bytes": 16072924,
+    "meshes": [
+      "Adjuster backing.L",
+      "Adjuster backing.R",
+      "Adjuster.L • crossbar",
+      "Adjuster.L • crossbar.001",
+      "Adjuster.L • rail",
+      "Adjuster.L • rail.001",
+      "Adjuster.L • tongue",
+      "Adjuster.R • crossbar",
+      "Adjuster.R • crossbar.001",
+      "Adjuster.R • rail",
+      "Adjuster.R • rail.001",
+      "Adjuster.R • tongue",
+      "Back pocket.L",
+      "Back pocket.R",
+      "Back saddle",
+      "Back strap",
+      "Bare foot.L",
+      "Bare foot.R",
+      "Belt • backing",
+      "Belt • bar",
+      "Belt • bar.001",
+      "Belt • latch",
+      "Belt • rail",
+      "Belt • rail.001",
+      "Binding.L",
+      "Binding.L.001",
+      "Binding.R",
+      "Binding.R.001",
+      "Boot • collar.L",
+      "Boot • collar.R",
+      "Boot • quarter.L",
+      "Boot • quarter.R",
+      "Boot • toe.L",
+      "Boot • toe.R",
+      "Bridge pad",
+      "Brow shadow.L",
+      "Brow shadow.R",
+      "Brow.L",
+      "Brow.R",
+      "Buckle pad",
+      "Cap.Index.L2",
+      "Cap.Index.R2",
+      "Cap.Little.L2",
+      "Cap.Little.R2",
+      "Cap.Middle.L2",
+      "Cap.Middle.R2",
+      "Cap.Ring.L2",
+      "Cap.Ring.R2",
+      "Cap.Thumb.L1",
+      "Cap.Thumb.R1",
+      "Collar piping",
+      "Collar piping.001",
+      "Collar snap.L",
+      "Collar snap.R",
+      "Concha.L",
+      "Concha.R",
+      "Ear.L",
+      "Ear.R",
+      "End loop.L",
+      "End loop.R",
+      "End stop",
+      "Eyeball.L",
+      "Eyeball.R",
+      "Eyelet.L",
+      "Eyelet.L.001",
+      "Eyelet.L.002",
+      "Eyelet.L.003",
+      "Eyelet.L.004",
+      "Eyelet.L.005",
+      "Eyelet.L.006",
+      "Eyelet.L.007",
+      "Eyelet.R",
+      "Eyelet.R.001",
+      "Eyelet.R.002",
+      "Eyelet.R.003",
+      "Eyelet.R.004",
+      "Eyelet.R.005",
+      "Eyelet.R.006",
+      "Eyelet.R.007",
+      "Face",
+      "Flex.Index.L0",
+      "Flex.Index.L1",
+      "Flex.Index.L2",
+      "Flex.Index.R0",
+      "Flex.Index.R1",
+      "Flex.Index.R2",
+      "Flex.Little.L0",
+      "Flex.Little.L1",
+      "Flex.Little.L2",
+      "Flex.Little.R0",
+      "Flex.Little.R1",
+      "Flex.Little.R2",
+      "Flex.Middle.L0",
+      "Flex.Middle.L1",
+      "Flex.Middle.L2",
+      "Flex.Middle.R0",
+      "Flex.Middle.R1",
+      "Flex.Middle.R2",
+      "Flex.Ring.L0",
+      "Flex.Ring.L1",
+      "Flex.Ring.L2",
+      "Flex.Ring.R0",
+      "Flex.Ring.R1",
+      "Flex.Ring.R2",
+      "Flex.Thumb.L0",
+      "Flex.Thumb.L1",
+      "Flex.Thumb.R0",
+      "Flex.Thumb.R1",
+      "Forelock",
+      "Forelock • crest",
+      "Frame.L",
+      "Frame.R",
+      "Freckles.L0",
+      "Freckles.L1",
+      "Freckles.L2",
+      "Freckles.L3",
+      "Freckles.R0",
+      "Freckles.R1",
+      "Freckles.R2",
+      "Freckles.R3",
+      "Gasket.L",
+      "Gasket.R",
+      "Gauntlet.L",
+      "Gauntlet.R",
+      "Ghost Ink",
+      "Ghost Ink.001",
+      "Ghost Ink.002",
+      "Ghost Team",
+      "Ghost • edging",
+      "Ghost • patch",
+      "Glass • flash",
+      "Glass • flash.001",
+      "Glass • refraction",
+      "Glass • refraction.001",
+      "Glass • sparkle",
+      "Glass • sparkle.001",
+      "Glove • guard.L",
+      "Glove • guard.R",
+      "Glove • palm.L",
+      "Glove • palm.R",
+      "Glove.Index.L0",
+      "Glove.Index.L1",
+      "Glove.Index.L2",
+      "Glove.Index.R0",
+      "Glove.Index.R1",
+      "Glove.Index.R2",
+      "Glove.Little.L0",
+      "Glove.Little.L1",
+      "Glove.Little.L2",
+      "Glove.Little.R0",
+      "Glove.Little.R1",
+      "Glove.Little.R2",
+      "Glove.Middle.L0",
+      "Glove.Middle.L1",
+      "Glove.Middle.L2",
+      "Glove.Middle.R0",
+      "Glove.Middle.R1",
+      "Glove.Middle.R2",
+      "Glove.Ring.L0",
+      "Glove.Ring.L1",
+      "Glove.Ring.L2",
+      "Glove.Ring.R0",
+      "Glove.Ring.R1",
+      "Glove.Ring.R2",
+      "Glove.Thumb.L0",
+      "Glove.Thumb.L1",
+      "Glove.Thumb.R0",
+      "Glove.Thumb.R1",
+      "Goggle slide • crossbar",
+      "Goggle slide • crossbar.001",
+      "Goggle slide • rail",
+      "Goggle slide • rail.001",
+      "Goggle slide • tongue",
+      "Guard • inset",
+      "Guard • inset.001",
+      "Hair root",
+      "Harness.L • backing",
+      "Harness.L • bar",
+      "Harness.L • bar.001",
+      "Harness.L • latch",
+      "Harness.L • rail",
+      "Harness.L • rail.001",
+      "Harness.R • backing",
+      "Harness.R • bar",
+      "Harness.R • bar.001",
+      "Harness.R • latch",
+      "Harness.R • rail",
+      "Harness.R • rail.001",
+      "Helix.L",
+      "Helix.R",
+      "Hinge buckle.L • crossbar",
+      "Hinge buckle.L • crossbar.001",
+      "Hinge buckle.L • rail",
+      "Hinge buckle.L • rail.001",
+      "Hinge buckle.L • tongue",
+      "Hinge buckle.R • crossbar",
+      "Hinge buckle.R • crossbar.001",
+      "Hinge buckle.R • rail",
+      "Hinge buckle.R • rail.001",
+      "Hinge buckle.R • tongue",
+      "Hinge.L",
+      "Hinge.R",
+      "Hood fold",
+      "Hood fold.001",
+      "Hood panel • seam 0",
+      "Hood panel • seam 15",
+      "Hood panel • seam 18",
+      "Hood panel • seam 21",
+      "Hood panel • seam 3",
+      "Hood panel • seam 6",
+      "Hood panel • seam 9",
+      "Hood trim • facing",
+      "Hood trim • fold",
+      "Hood trim • ribbon",
+      "Hood • backstitch",
+      "Iris.L",
+      "Iris.R",
+      "Joint.Index.L0",
+      "Joint.Index.L1",
+      "Joint.Index.L2",
+      "Joint.Index.R0",
+      "Joint.Index.R1",
+      "Joint.Index.R2",
+      "Joint.Little.L0",
+      "Joint.Little.L1",
+      "Joint.Little.L2",
+      "Joint.Little.R0",
+      "Joint.Little.R1",
+      "Joint.Little.R2",
+      "Joint.Middle.L0",
+      "Joint.Middle.L1",
+      "Joint.Middle.L2",
+      "Joint.Middle.R0",
+      "Joint.Middle.R1",
+      "Joint.Middle.R2",
+      "Joint.Ring.L0",
+      "Joint.Ring.L1",
+      "Joint.Ring.L2",
+      "Joint.Ring.R0",
+      "Joint.Ring.R1",
+      "Joint.Ring.R2",
+      "Joint.Thumb.L0",
+      "Joint.Thumb.L1",
+      "Joint.Thumb.R0",
+      "Joint.Thumb.R1",
+      "Keeper.L",
+      "Keeper.R",
+      "Lacing.L",
+      "Lacing.L.001",
+      "Lacing.L.002",
+      "Lacing.L.003",
+      "Lacing.L.004",
+      "Lacing.L.005",
+      "Lacing.L.006",
+      "Lacing.L.007",
+      "Lacing.R",
+      "Lacing.R.001",
+      "Lacing.R.002",
+      "Lacing.R.003",
+      "Lacing.R.004",
+      "Lacing.R.005",
+      "Lacing.R.006",
+      "Lacing.R.007",
+      "Leg • calf.L",
+      "Leg • calf.R",
+      "Leg • thigh.L",
+      "Leg • thigh.R",
+      "Lens.L",
+      "Lens.R",
+      "Lining",
+      "Lining • collar",
+      "Lock.L0",
+      "Lock.L1",
+      "Lock.L10",
+      "Lock.L11",
+      "Lock.L2",
+      "Lock.L3",
+      "Lock.L4",
+      "Lock.L5",
+      "Lock.L6",
+      "Lock.L7",
+      "Lock.L8",
+      "Lock.L9",
+      "Lock.R0",
+      "Lock.R1",
+      "Lock.R10",
+      "Lock.R11",
+      "Lock.R2",
+      "Lock.R3",
+      "Lock.R4",
+      "Lock.R5",
+      "Lock.R6",
+      "Lock.R7",
+      "Lock.R8",
+      "Lock.R9",
+      "Loop",
+      "Loop.001",
+      "Loop.002",
+      "Loop.003",
+      "Loop.004",
+      "Loop.005",
+      "Loop.006",
+      "Loop.007",
+      "Loop.008",
+      "Loop.009",
+      "Lower tooth 1",
+      "Lower tooth 2",
+      "Lower tooth 3",
+      "Lower tooth 4",
+      "Lower tooth 5",
+      "Nape",
+      "Neck",
+      "Nose",
+      "Nose bridge",
+      "Outsole.L",
+      "Outsole.R",
+      "Overall • jacket",
+      "Overall • seat",
+      "Palm.L",
+      "Palm.R",
+      "Phalanx.Index.L0",
+      "Phalanx.Index.L1",
+      "Phalanx.Index.L2",
+      "Phalanx.Index.R0",
+      "Phalanx.Index.R1",
+      "Phalanx.Index.R2",
+      "Phalanx.Little.L0",
+      "Phalanx.Little.L1",
+      "Phalanx.Little.L2",
+      "Phalanx.Little.R0",
+      "Phalanx.Little.R1",
+      "Phalanx.Little.R2",
+      "Phalanx.Middle.L0",
+      "Phalanx.Middle.L1",
+      "Phalanx.Middle.L2",
+      "Phalanx.Middle.R0",
+      "Phalanx.Middle.R1",
+      "Phalanx.Middle.R2",
+      "Phalanx.Ring.L0",
+      "Phalanx.Ring.L1",
+      "Phalanx.Ring.L2",
+      "Phalanx.Ring.R0",
+      "Phalanx.Ring.R1",
+      "Phalanx.Ring.R2",
+      "Phalanx.Thumb.L0",
+      "Phalanx.Thumb.L1",
+      "Phalanx.Thumb.R0",
+      "Phalanx.Thumb.R1",
+      "Pocket lock",
+      "Pocket lock.001",
+      "Pocket lock.002",
+      "Pocket lock.003",
+      "Pocket tab",
+      "Pocket tab.001",
+      "Pocket tab.002",
+      "Pocket tab.003",
+      "Pouch piping",
+      "Pouch piping.001",
+      "Pouch piping.002",
+      "Pouch piping.003",
+      "Pouch piping.004",
+      "Pouch piping.005",
+      "Pouch piping.006",
+      "Pouch piping.007",
+      "Pouch • cargo.L",
+      "Pouch • cargo.L • cover",
+      "Pouch • cargo.R",
+      "Pouch • cargo.R • cover",
+      "Pouch • chest",
+      "Pouch • chest • cover",
+      "Pouch • utility",
+      "Pouch • utility • cover",
+      "Pupil.L",
+      "Pupil.R",
+      "Rear hook.L • backing",
+      "Rear hook.L • bar",
+      "Rear hook.L • bar.001",
+      "Rear hook.L • latch",
+      "Rear hook.L • rail",
+      "Rear hook.L • rail.001",
+      "Rear hook.R • backing",
+      "Rear hook.R • bar",
+      "Rear hook.R • bar.001",
+      "Rear hook.R • latch",
+      "Rear hook.R • rail",
+      "Rear hook.R • rail.001",
+      "Reflection.L",
+      "Reflection.R",
+      "Ringlet.L0",
+      "Ringlet.L1",
+      "Ringlet.L10",
+      "Ringlet.L11",
+      "Ringlet.L2",
+      "Ringlet.L3",
+      "Ringlet.L4",
+      "Ringlet.L5",
+      "Ringlet.L6",
+      "Ringlet.L7",
+      "Ringlet.L8",
+      "Ringlet.L9",
+      "Ringlet.R0",
+      "Ringlet.R1",
+      "Ringlet.R10",
+      "Ringlet.R11",
+      "Ringlet.R2",
+      "Ringlet.R3",
+      "Ringlet.R4",
+      "Ringlet.R5",
+      "Ringlet.R6",
+      "Ringlet.R7",
+      "Ringlet.R8",
+      "Ringlet.R9",
+      "Shell • hood",
+      "Shoulder sling.L",
+      "Shoulder sling.R",
+      "Sleeve patch.L",
+      "Sleeve patch.R",
+      "Sleeve • deltoid.L",
+      "Sleeve • deltoid.R",
+      "Sleeve • forearm.L",
+      "Sleeve • forearm.R",
+      "Sling mount",
+      "Sling mount • webbing",
+      "Sling mount • webbing.001",
+      "Sling mount.001",
+      "Standing collar",
+      "Strap • woven",
+      "Stud",
+      "Stud.001",
+      "Thenar.L",
+      "Thenar.R",
+      "Tongue",
+      "Tongue.L",
+      "Tongue.R",
+      "Tread.L",
+      "Tread.L.001",
+      "Tread.L.002",
+      "Tread.L.003",
+      "Tread.L.004",
+      "Tread.L.005",
+      "Tread.L.006",
+      "Tread.R",
+      "Tread.R.001",
+      "Tread.R.002",
+      "Tread.R.003",
+      "Tread.R.004",
+      "Tread.R.005",
+      "Tread.R.006",
+      "Upper tooth 1",
+      "Upper tooth 2",
+      "Upper tooth 3",
+      "Upper tooth 4",
+      "Upper tooth 5",
+      "Web belt",
+      "Zip bail",
+      "Zip carriage",
+      "Zip grip",
+      "Zip pin 00",
+      "Zip pin 01",
+      "Zip pin 02",
+      "Zip pin 03",
+      "Zip pin 04",
+      "Zip pin 05",
+      "Zip pin 06",
+      "Zip pin 07",
+      "Zip pin 08",
+      "Zip pin 09",
+      "Zip pin 10",
+      "Zip pin 11",
+      "Zip pin 12",
+      "Zip pin 13",
+      "Zip pin 14",
+      "Zip pin 15",
+      "Zip pin 16",
+      "Zip pin 17",
+      "Zip pin 18",
+      "Zip pin 19",
+      "Zip pin 20",
+      "Zip pin 21",
+      "Zip pin 22",
+      "Zip pin 23",
+      "Zip pin 24",
+      "Zip pin 25",
+      "Zip pin 26",
+      "Zip pin 27",
+      "Zip pin 28",
+      "Zip pin 29",
+      "Zip pin 30",
+      "Zip pin 31",
+      "Zip pin 32",
+      "Zip pin 33",
+      "Zip pin 34",
+      "Zip pin 35",
+      "Zip pin 36",
+      "Zip pin 37",
+      "Zip pin 38",
+      "Zip pin 39",
+      "Zip pin 40",
+      "Zip pin 41",
+      "Zip pin 55",
+      "Zip pin 56",
+      "Zip pin 57",
+      "Zip pin 58",
+      "Zip pin 59",
+      "Zip pin 60",
+      "Zip pin 61",
+      "Zip pin 62",
+      "Zip pin 63",
+      "Zip pin 64",
+      "Zip pin 65",
+      "Zip pin 66",
+      "Zip pin 67",
+      "Zip pull",
+      "Zip tape",
+      "Zip tape.001"
+    ],
+    "bones": 78
+  }
+]

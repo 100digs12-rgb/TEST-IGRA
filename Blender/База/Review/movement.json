@@ -1,0 +1,224 @@
+{
+  "seed": 927,
+  "steps": 229127,
+  "horizontal_m": 6596.472,
+  "seconds": 1909.392,
+  "trials": [
+    {
+      "start": "Старт",
+      "boosted": false,
+      "steps": 6255,
+      "horizontal_m": 143.41574
+    },
+    {
+      "start": "Старт",
+      "boosted": true,
+      "steps": 6184,
+      "horizontal_m": 225.25014
+    },
+    {
+      "start": "Камин",
+      "boosted": false,
+      "steps": 6295,
+      "horizontal_m": 128.90046
+    },
+    {
+      "start": "Камин",
+      "boosted": true,
+      "steps": 6388,
+      "horizontal_m": 193.19649
+    },
+    {
+      "start": "Диван",
+      "boosted": false,
+      "steps": 6306,
+      "horizontal_m": 150.58354
+    },
+    {
+      "start": "Диван",
+      "boosted": true,
+      "steps": 6265,
+      "horizontal_m": 227.56684
+    },
+    {
+      "start": "Кресло",
+      "boosted": false,
+      "steps": 6463,
+      "horizontal_m": 141.60705
+    },
+    {
+      "start": "Кресло",
+      "boosted": true,
+      "steps": 6254,
+      "horizontal_m": 221.97512
+    },
+    {
+      "start": "Шкаф",
+      "boosted": false,
+      "steps": 6510,
+      "horizontal_m": 145.47982
+    },
+    {
+      "start": "Шкаф",
+      "boosted": true,
+      "steps": 6253,
+      "horizontal_m": 204.49921
+    },
+    {
+      "start": "Кабина",
+      "boosted": false,
+      "steps": 6670,
+      "horizontal_m": 126.03491
+    },
+    {
+      "start": "Кабина",
+      "boosted": true,
+      "steps": 6050,
+      "horizontal_m": 190.26403
+    },
+    {
+      "start": "Аппарат",
+      "boosted": false,
+      "steps": 6325,
+      "horizontal_m": 140.15095
+    },
+    {
+      "start": "Аппарат",
+      "boosted": true,
+      "steps": 6674,
+      "horizontal_m": 220.55437
+    },
+    {
+      "start": "Лавка",
+      "boosted": false,
+      "steps": 6423,
+      "horizontal_m": 140.22231
+    },
+    {
+      "start": "Лавка",
+      "boosted": true,
+      "steps": 6470,
+      "horizontal_m": 288.01737
+    },
+    {
+      "start": "Зелья",
+      "boosted": false,
+      "steps": 6663,
+      "horizontal_m": 158.73894
+    },
+    {
+      "start": "Зелья",
+      "boosted": true,
+      "steps": 6100,
+      "horizontal_m": 212.21305
+    },
+    {
+      "start": "Лестница",
+      "boosted": false,
+      "steps": 6443,
+      "horizontal_m": 142.92695
+    },
+    {
+      "start": "Лестница",
+      "boosted": true,
+      "steps": 6322,
+      "horizontal_m": 222.29917
+    },
+    {
+      "start": "Подвал",
+      "boosted": false,
+      "steps": 6580,
+      "horizontal_m": 142.89473
+    },
+    {
+      "start": "Подвал",
+      "boosted": true,
+      "steps": 6367,
+      "horizontal_m": 220.03122
+    },
+    {
+      "start": "Малый пресс",
+      "boosted": false,
+      "steps": 6244,
+      "horizontal_m": 125.99757
+    },
+    {
+      "start": "Малый пресс",
+      "boosted": true,
+      "steps": 6544,
+      "horizontal_m": 221.56081
+    },
+    {
+      "start": "Большой пресс",
+      "boosted": false,
+      "steps": 6447,
+      "horizontal_m": 129.86734
+    },
+    {
+      "start": "Большой пресс",
+      "boosted": true,
+      "steps": 6279,
+      "horizontal_m": 238.40143
+    },
+    {
+      "start": "Ковка",
+      "boosted": false,
+      "steps": 6618,
+      "horizontal_m": 142.61825
+    },
+    {
+      "start": "Ковка",
+      "boosted": true,
+      "steps": 6628,
+      "horizontal_m": 228.64938
+    },
+    {
+      "start": "Реликвии",
+      "boosted": false,
+      "steps": 6185,
+      "horizontal_m": 125.38623
+    },
+    {
+      "start": "Реликвии",
+      "boosted": true,
+      "steps": 6285,
+      "horizontal_m": 234.83815
+    },
+    {
+      "start": "Сундук",
+      "boosted": false,
+      "steps": 6138,
+      "horizontal_m": 131.88565
+    },
+    {
+      "start": "Сундук",
+      "boosted": true,
+      "steps": 6322,
+      "horizontal_m": 224.27461
+    },
+    {
+      "start": "Припасы",
+      "boosted": false,
+      "steps": 6020,
+      "horizontal_m": 144.76161
+    },
+    {
+      "start": "Припасы",
+      "boosted": true,
+      "steps": 6421,
+      "horizontal_m": 264.44584
+    },
+    {
+      "start": "Стрельбище",
+      "boosted": false,
+      "steps": 6370,
+      "horizontal_m": 131.3472
+    },
+    {
+      "start": "Стрельбище",
+      "boosted": true,
+      "steps": 6366,
+      "horizontal_m": 265.61505
+    }
+  ]
+}

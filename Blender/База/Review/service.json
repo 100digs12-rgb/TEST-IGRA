@@ -1,0 +1,134 @@
+{
+  "idle": {
+    "frames": 203,
+    "grip": [
+      0.0,
+      0.0,
+      ""
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "greet": {
+    "frames": 215,
+    "grip": [
+      0.0,
+      0.0,
+      ""
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve0_to_row0": {
+    "frames": 224,
+    "grip": [
+      0.0009730055294630882,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve0_to_row1": {
+    "frames": 224,
+    "grip": [
+      0.001037468701147753,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve0_to_row2": {
+    "frames": 224,
+    "grip": [
+      0.0011051763043209253,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve1_to_row0": {
+    "frames": 224,
+    "grip": [
+      0.0009215960463730765,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve1_to_row1": {
+    "frames": 224,
+    "grip": [
+      0.0010009089737413527,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve1_to_row2": {
+    "frames": 224,
+    "grip": [
+      0.001083915688213952,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve2_to_row0": {
+    "frames": 224,
+    "grip": [
+      0.0008660995366524789,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve2_to_row1": {
+    "frames": 224,
+    "grip": [
+      0.0009606706244332283,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  },
+  "serve2_to_row2": {
+    "frames": 224,
+    "grip": [
+      0.0010617449105597323,
+      0.7673542600896861,
+      "L"
+    ],
+    "below_floor_m": 0.0,
+    "behind_lip_m": 0.0,
+    "violations": 0,
+    "parts": {}
+  }
+}

@@ -1,0 +1,938 @@
+{
+  "Dusk": {
+    "color": "241429",
+    "kind": "plain",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Void": {
+    "color": "0e0a1a",
+    "kind": "plain",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Joint": {
+    "color": "130f21",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Wall": {
+    "color": "9c533c",
+    "kind": "plaster",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Plank": {
+    "color": "91512f",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Plank2": {
+    "color": "864025",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Plank3": {
+    "color": "a15b36",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Elm": {
+    "color": "7b3821",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Oak": {
+    "color": "a65228",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Honey": {
+    "color": "c37935",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Beam": {
+    "color": "63301e",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Bark": {
+    "color": "472234",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Pitch": {
+    "color": "391b2e",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Board": {
+    "color": "863524",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Ash": {
+    "color": "9a5c4d",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Cellar": {
+    "color": "52557a",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Cellar2": {
+    "color": "484865",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Cellar3": {
+    "color": "63617d",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Flag": {
+    "color": "616382",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Flag2": {
+    "color": "575975",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Slate": {
+    "color": "4a405a",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Stone": {
+    "color": "645268",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Arch": {
+    "color": "9991a1",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Arch2": {
+    "color": "827f97",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Sand": {
+    "color": "bc805a",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Gilt": {
+    "color": "eba136",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.68,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Edge": {
+    "color": "ffcf65",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.59,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Burnish": {
+    "color": "b26021",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.58,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Bronze": {
+    "color": "91512d",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.55,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Brassy": {
+    "color": "cb7c2d",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.64,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Iron": {
+    "color": "433244",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.56,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Gunmetal": {
+    "color": "574d68",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.53,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "SteelBlue": {
+    "color": "797694",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.57,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Silver": {
+    "color": "a2a3b2",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.44,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Chain": {
+    "color": "241d36",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0.41,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Velour": {
+    "color": "93243a",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Velvet": {
+    "color": "ae273b",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "VelvetD": {
+    "color": "621727",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Cord": {
+    "color": "da5a41",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Seam": {
+    "color": "591428",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Fabric": {
+    "color": "e4c9a1",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Crimson": {
+    "color": "c52730",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "RedD": {
+    "color": "831824",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Linen": {
+    "color": "fff1d2",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "BlueCoat": {
+    "color": "126575",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "CoatD": {
+    "color": "133b51",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Jade": {
+    "color": "178382",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Belt": {
+    "color": "572738",
+    "kind": "leather",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Hide": {
+    "color": "783321",
+    "kind": "leather",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Ivory": {
+    "color": "ffe3ac",
+    "kind": "bone",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "pixels_per_m": 72
+  },
+  "Skull": {
+    "color": "ecd2a2",
+    "kind": "bone",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "pixels_per_m": 72
+  },
+  "Tooth": {
+    "color": "fff0d6",
+    "kind": "bone",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "pixels_per_m": 72
+  },
+  "Moustache": {
+    "color": "42182a",
+    "kind": "hair",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "VioletWood": {
+    "color": "54205f",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Purple": {
+    "color": "7b2c82",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Lilac": {
+    "color": "aa448f",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "BlueWood": {
+    "color": "134258",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Teal": {
+    "color": "12606d",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Pine": {
+    "color": "197983",
+    "kind": "wood",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "pixels_per_m": 72
+  },
+  "Azule": {
+    "color": "137fa5",
+    "kind": "metal",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "pixels_per_m": 72
+  },
+  "Gums": {
+    "color": "c71861",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "TonguePink": {
+    "color": "f33c85",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Night": {
+    "color": "190d34",
+    "kind": "plain",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Blood": {
+    "color": "99152a",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Ruby": {
+    "color": "d92435",
+    "kind": "rock",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Brew": {
+    "color": "e46015",
+    "kind": "liquid",
+    "emission": 0.35,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  },
+  "Squash": {
+    "color": "ffac24",
+    "kind": "bone",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "pixels_per_m": 72
+  },
+  "Pea": {
+    "color": "409136",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Herb": {
+    "color": "6fd039",
+    "kind": "cloth",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "pixels_per_m": 72
+  },
+  "Wax": {
+    "color": "ffbd70",
+    "kind": "bone",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "pixels_per_m": 72
+  },
+  "Glow": {
+    "color": "ffbc37",
+    "kind": "lamp",
+    "emission": 3.3,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Hot": {
+    "color": "fff594",
+    "kind": "lamp",
+    "emission": 4.3,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Flame": {
+    "color": "ff610c",
+    "kind": "lamp",
+    "emission": 3.5,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Ember": {
+    "color": "ff3d09",
+    "kind": "lamp",
+    "emission": 1.3,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Sky": {
+    "color": "17e1ff",
+    "kind": "lamp",
+    "emission": 2,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Cobalt": {
+    "color": "095eff",
+    "kind": "lamp",
+    "emission": 1.7,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Pink": {
+    "color": "ff1ba4",
+    "kind": "lamp",
+    "emission": 1.75,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Magic": {
+    "color": "ab42ff",
+    "kind": "lamp",
+    "emission": 2.25,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Star": {
+    "color": "ddfaff",
+    "kind": "lamp",
+    "emission": 2.2,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Leaf": {
+    "color": "87ff24",
+    "kind": "lamp",
+    "emission": 1.35,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "LED": {
+    "color": "ff343d",
+    "kind": "lamp",
+    "emission": 1.65,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Label": {
+    "color": "ffe499",
+    "kind": "lamp",
+    "emission": 0.83,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "CyanText": {
+    "color": "86e3ff",
+    "kind": "lamp",
+    "emission": 0.8,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "GreenText": {
+    "color": "72ff92",
+    "kind": "lamp",
+    "emission": 0.78,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "RedText": {
+    "color": "ff5143",
+    "kind": "lamp",
+    "emission": 0.89,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Glass": {
+    "color": "70c9ff",
+    "kind": "glass",
+    "emission": 0.24,
+    "metallic": 0.13,
+    "opacity": 0.18,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "Phantom": {
+    "color": "5aeaff",
+    "kind": "glass",
+    "emission": 1.55,
+    "metallic": 0,
+    "opacity": 0.53,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "Mist": {
+    "color": "ffd3db",
+    "kind": "glass",
+    "emission": 0.55,
+    "metallic": 0,
+    "opacity": 0.45,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "Smoke": {
+    "color": "86627b",
+    "kind": "glass",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 0.19,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "SoulGlass": {
+    "color": "1268ff",
+    "kind": "glass",
+    "emission": 0.8,
+    "metallic": 0.1,
+    "opacity": 0.32,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "Frost": {
+    "color": "c6f7ff",
+    "kind": "glass",
+    "emission": 1,
+    "metallic": 0,
+    "opacity": 0.64,
+    "smoothness": 0.81,
+    "pixels_per_m": 72
+  },
+  "Gem0": {
+    "color": "137bff",
+    "kind": "crystal",
+    "emission": 0.94,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "pixels_per_m": 72
+  },
+  "Rim0": {
+    "color": "137bff",
+    "kind": "lamp",
+    "emission": 2.55,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Gem1": {
+    "color": "17eb5a",
+    "kind": "crystal",
+    "emission": 0.94,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "pixels_per_m": 72
+  },
+  "Rim1": {
+    "color": "17eb5a",
+    "kind": "lamp",
+    "emission": 2.55,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Gem2": {
+    "color": "bd32fa",
+    "kind": "crystal",
+    "emission": 0.94,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "pixels_per_m": 72
+  },
+  "Rim2": {
+    "color": "bd32fa",
+    "kind": "lamp",
+    "emission": 2.55,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Gem3": {
+    "color": "ff8a0d",
+    "kind": "crystal",
+    "emission": 0.94,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "pixels_per_m": 72
+  },
+  "Rim3": {
+    "color": "ff8a0d",
+    "kind": "lamp",
+    "emission": 2.55,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "pixels_per_m": 72
+  },
+  "Liquid0": {
+    "color": "ffa61c",
+    "kind": "liquid",
+    "emission": 0.92,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  },
+  "Liquid1": {
+    "color": "ed093d",
+    "kind": "liquid",
+    "emission": 0.92,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  },
+  "Liquid2": {
+    "color": "133dff",
+    "kind": "liquid",
+    "emission": 0.92,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  },
+  "Liquid3": {
+    "color": "26ceff",
+    "kind": "liquid",
+    "emission": 0.92,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  },
+  "Liquid4": {
+    "color": "ffef89",
+    "kind": "liquid",
+    "emission": 0.92,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.79,
+    "pixels_per_m": 72
+  }
+}

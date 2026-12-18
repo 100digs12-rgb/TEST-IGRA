@@ -1,0 +1,131 @@
+{
+  "amount": 0.78,
+  "samples": 12,
+  "key": [
+    -0.45,
+    0.74,
+    -0.55
+  ],
+  "tones": [
+    [
+      0,
+      [
+        0.72,
+        0.6,
+        0.82
+      ]
+    ],
+    [
+      0.44,
+      [
+        0.97,
+        0.97,
+        0.99
+      ]
+    ],
+    [
+      0.9,
+      [
+        1.12,
+        1.14,
+        1.12
+      ]
+    ]
+  ],
+  "left": [
+    0.49,
+    0.004,
+    0.145
+  ],
+  "right": [
+    0.001,
+    0.31,
+    0.44
+  ],
+  "edge_power": 2.1,
+  "shine": [
+    -0.41,
+    0.42,
+    -0.81
+  ],
+  "gloss_power": 24,
+  "default": [
+    0.45,
+    0.006
+  ],
+  "rules": [
+    {
+      "names": [
+        "Steel",
+        "Pewter",
+        "Brass"
+      ],
+      "value": [
+        0.43,
+        0.34
+      ]
+    },
+    {
+      "names": [
+        "Team",
+        "Tint",
+        "Aqua",
+        "Deep",
+        "Snow",
+        "Petrol"
+      ],
+      "value": [
+        0.23,
+        0.155
+      ]
+    },
+    {
+      "names": [
+        "Complexion",
+        "Skin",
+        "WarmShadow",
+        "Nose",
+        "Lip",
+        "Under",
+        "Freckle",
+        "Tongue"
+      ],
+      "value": [
+        0.1,
+        0
+      ]
+    },
+    {
+      "names": [
+        "Raven",
+        "Iris",
+        "Pearl",
+        "Smile",
+        "Ink"
+      ],
+      "value": [
+        0.025,
+        0
+      ]
+    },
+    {
+      "names": [
+        "Trim",
+        "Plum",
+        "Strap",
+        "Leather",
+        "Violet",
+        "Boot",
+        "Sole",
+        "Hair",
+        "Lock",
+        "Curl",
+        "Wine"
+      ],
+      "value": [
+        0.26,
+        0.019
+      ]
+    }
+  ]
+}

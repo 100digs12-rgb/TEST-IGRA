@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="383" height="287" viewBox="0 0 383 287">
+  <title>Эскиз кольца заряда ультимейта и комбо</title>
+  <rect width="383" height="287" fill="#222"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#8b8b55" stroke-width="5">
+      <ellipse cx="141" cy="136" rx="102.5" ry="97.5"/>
+      <ellipse cx="141" cy="135" rx="91.5" ry="86"/>
+    </g>
+    <path stroke="#f59d0a" stroke-width="7" d="M72 200 Q56 189 47 164 Q36 140 44 117 Q51 91 73 70 L101 54 M86 63 L69 81 Q48 102 47 134 Q44 164 72 196"/>
+    <path stroke="#fff" stroke-width="5.5" d="M227 189 Q243 210 244 234 M253 187 Q245 190 212 246 L217 247 M270 183 L292 170 L278 189 L264 235 M294 198 Q303 174 313 184 Q325 200 306 231 L290 244 Q301 224 318 234 L343 237"/>
+  </g>
+</svg>

@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Closet_Blink",
+    "marker": 1,
+    "end": 194,
+    "checked": 145
+  },
+  {
+    "name": "Closet_Change",
+    "marker": 207,
+    "end": 387,
+    "checked": 241
+  },
+  {
+    "name": "Lift_Watch",
+    "marker": 400,
+    "end": 663,
+    "checked": 538
+  },
+  {
+    "name": "Chest_Open",
+    "marker": 676,
+    "end": 726,
+    "checked": 720
+  },
+  {
+    "name": "Chest_Close",
+    "marker": 739,
+    "end": 766,
+    "checked": 757
+  },
+  {
+    "name": "Arcade_Insert",
+    "marker": 779,
+    "end": 816,
+    "checked": 810
+  },
+  {
+    "name": "Arcade_Revive",
+    "marker": 829,
+    "end": 972,
+    "checked": 889
+  },
+  {
+    "name": "Arcade_Recall",
+    "marker": 985,
+    "end": 1152,
+    "checked": 1047
+  },
+  {
+    "name": "Forge_Upgrade",
+    "marker": 1165,
+    "end": 1414,
+    "checked": 1332
+  },
+  {
+    "name": "Small_Reels",
+    "marker": 1427,
+    "end": 1463,
+    "checked": 1446
+  },
+  {
+    "name": "Small_Press",
+    "marker": 1476,
+    "end": 1587,
+    "checked": 1528
+  },
+  {
+    "name": "Large_Reels",
+    "marker": 1600,
+    "end": 1636,
+    "checked": 1619
+  },
+  {
+    "name": "Large_Press",
+    "marker": 1649,
+    "end": 1820,
+    "checked": 1760
+  },
+  {
+    "name": "Hearth_Burn",
+    "marker": 1833,
+    "end": 1977,
+    "checked": 1908
+  },
+  {
+    "name": "Pot_Serve",
+    "marker": 1990,
+    "end": 2213,
+    "checked": 2107
+  },
+  {
+    "name": "Chef_Idle",
+    "marker": 2226,
+    "end": 2428,
+    "checked": 2332
+  },
+  {
+    "name": "Chef_Hello",
+    "marker": 2441,
+    "end": 2539,
+    "checked": 2492
+  },
+  {
+    "name": "Chef_Approve",
+    "marker": 2552,
+    "end": 2623,
+    "checked": 2589
+  },
+  {
+    "name": "Chef_Refuse",
+    "marker": 2636,
+    "end": 2684,
+    "checked": 2661
+  },
+  {
+    "name": "Chef_Walk",
+    "marker": 2697,
+    "end": 2911,
+    "checked": 2809
+  },
+  {
+    "name": "Chef_Serve0",
+    "marker": 2924,
+    "end": 3147,
+    "checked": 2984
+  },
+  {
+    "name": "Chef_Serve1",
+    "marker": 3160,
+    "end": 3383,
+    "checked": 3286
+  },
+  {
+    "name": "Chef_Serve2",
+    "marker": 3396,
+    "end": 3619,
+    "checked": 3578
+  },
+  {
+    "name": "Seeker_Idle",
+    "marker": 3632,
+    "end": 3782,
+    "checked": 3710
+  },
+  {
+    "name": "Seeker_Walk",
+    "marker": 3795,
+    "end": 3823,
+    "checked": 3810
+  },
+  {
+    "name": "Seeker_Run",
+    "marker": 3836,
+    "end": 3861,
+    "checked": 3849
+  },
+  {
+    "name": "Seeker_Crouch",
+    "marker": 3874,
+    "end": 3912,
+    "checked": 3894
+  },
+  {
+    "name": "Seeker_Jump",
+    "marker": 3925,
+    "end": 3990,
+    "checked": 3954
+  },
+  {
+    "name": "Seeker_Sit",
+    "marker": 4003,
+    "end": 4038,
+    "checked": 4021
+  },
+  {
+    "name": "Seeker_Seated",
+    "marker": 4051,
+    "end": 4213,
+    "checked": 4136
+  },
+  {
+    "name": "Seeker_Stand",
+    "marker": 4226,
+    "end": 4258,
+    "checked": 4252
+  },
+  {
+    "name": "Seeker_Carry",
+    "marker": 4271,
+    "end": 4380,
+    "checked": 4328
+  }
+]

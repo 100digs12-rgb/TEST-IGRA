@@ -1,0 +1,2760 @@
+{
+  "Amber": {
+    "textures": [
+      "Textures/Refit3/Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Amber.001": {
+    "textures": [
+      "Textures/Refit3/Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Base.Arch": {
+    "textures": [
+      "Textures/Albedo/Arch.png"
+    ],
+    "swatch": "Arch",
+    "rgba": [
+      0.31854677200317383,
+      0.28314873576164246,
+      0.35640013217926025,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Arch2": {
+    "textures": [
+      "Textures/Albedo/Arch2.png"
+    ],
+    "swatch": "Arch2",
+    "rgba": [
+      0.22322796285152435,
+      0.21223075687885284,
+      0.30946892499923706,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Azule": {
+    "textures": [
+      "Textures/Albedo/Azule.png"
+    ],
+    "swatch": "Azule",
+    "rgba": [
+      0.006512090563774109,
+      0.21223075687885284,
+      0.3762621283531189,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Bark": {
+    "textures": [
+      "Textures/Albedo/Bark.png"
+    ],
+    "swatch": "Bark",
+    "rgba": [
+      0.06301001459360123,
+      0.01599629409611225,
+      0.03433980792760849,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Beam": {
+    "textures": [
+      "Textures/Albedo/Beam.png"
+    ],
+    "swatch": "Beam",
+    "rgba": [
+      0.12477181851863861,
+      0.02955683507025242,
+      0.012983032502233982,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Belt": {
+    "textures": [
+      "Textures/Albedo/Belt.png"
+    ],
+    "swatch": "Belt",
+    "rgba": [
+      0.09530746936798096,
+      0.020288562402129173,
+      0.039546236395835876,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Blood": {
+    "textures": [
+      "Textures/Albedo/Blood.png"
+    ],
+    "swatch": "Blood",
+    "rgba": [
+      0.31854677200317383,
+      0.007499032188206911,
+      0.023153366521000862,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.BlueCoat": {
+    "textures": [
+      "Textures/Albedo/BlueCoat.png"
+    ],
+    "swatch": "BlueCoat",
+    "rgba": [
+      0.006048833020031452,
+      0.13013647496700287,
+      0.177888423204422,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.BlueWood": {
+    "textures": [
+      "Textures/Albedo/BlueWood.png"
+    ],
+    "swatch": "BlueWood",
+    "rgba": [
+      0.006512090563774109,
+      0.05448027700185776,
+      0.09758734703063965,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Board": {
+    "textures": [
+      "Textures/Albedo/Board.png"
+    ],
+    "swatch": "Board",
+    "rgba": [
+      0.23839756846427917,
+      0.03560131415724754,
+      0.017641954123973846,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Brassy": {
+    "textures": [
+      "Textures/Albedo/Brassy.png"
+    ],
+    "swatch": "Brassy",
+    "rgba": [
+      0.5972017645835876,
+      0.2015562504529953,
+      0.026241222396492958,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Brew": {
+    "textures": [
+      "Textures/Albedo/Brew.png"
+    ],
+    "swatch": "Brew",
+    "rgba": [
+      0.7758222222328186,
+      0.11697066575288773,
+      0.007499032188206911,
+      1.0
+    ],
+    "emission": 0.35,
+    "opacity": 1
+  },
+  "Base.Bronze": {
+    "textures": [
+      "Textures/Albedo/Bronze.png"
+    ],
+    "swatch": "Bronze",
+    "rgba": [
+      0.28314873576164246,
+      0.08228270709514618,
+      0.026241222396492958,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Burnish": {
+    "textures": [
+      "Textures/Albedo/Burnish.png"
+    ],
+    "swatch": "Burnish",
+    "rgba": [
+      0.44520118832588196,
+      0.11697066575288773,
+      0.015208514407277107,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Cellar": {
+    "textures": [
+      "Textures/Albedo/Cellar.png"
+    ],
+    "swatch": "Cellar",
+    "rgba": [
+      0.08437620848417282,
+      0.09084171056747437,
+      0.1946178376674652,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Cellar2": {
+    "textures": [
+      "Textures/Albedo/Cellar2.png"
+    ],
+    "swatch": "Cellar2",
+    "rgba": [
+      0.06480326503515244,
+      0.06480326503515244,
+      0.13013647496700287,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Cellar3": {
+    "textures": [
+      "Textures/Albedo/Cellar3.png"
+    ],
+    "swatch": "Cellar3",
+    "rgba": [
+      0.12477181851863861,
+      0.11953842639923096,
+      0.20507873594760895,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Chain": {
+    "textures": [
+      "Textures/Albedo/Chain.png"
+    ],
+    "swatch": "Chain",
+    "rgba": [
+      0.017641954123973846,
+      0.012286487966775894,
+      0.03688944876194,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.CoatD": {
+    "textures": [
+      "Textures/Albedo/CoatD.png"
+    ],
+    "swatch": "CoatD",
+    "rgba": [
+      0.006512090563774109,
+      0.04373503103852272,
+      0.08228270709514618,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Cobalt": {
+    "textures": [
+      "Textures/Albedo/Cobalt.png"
+    ],
+    "swatch": "Cobalt",
+    "rgba": [
+      0.0027317428030073643,
+      0.1119324266910553,
+      1.0,
+      1.0
+    ],
+    "emission": 1.7,
+    "opacity": 1
+  },
+  "Base.Cord": {
+    "textures": [
+      "Textures/Albedo/Cord.png"
+    ],
+    "swatch": "Cord",
+    "rgba": [
+      0.7011018991470337,
+      0.10224173218011856,
+      0.052860647439956665,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Crimson": {
+    "textures": [
+      "Textures/Albedo/Crimson.png"
+    ],
+    "swatch": "Crimson",
+    "rgba": [
+      0.5583403706550598,
+      0.020288562402129173,
+      0.02955683507025242,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.CyanText": {
+    "textures": [
+      "Textures/Albedo/CyanText.png"
+    ],
+    "swatch": "CyanText",
+    "rgba": [
+      0.23839756846427917,
+      0.7681511640548706,
+      1.0,
+      1.0
+    ],
+    "emission": 0.8,
+    "opacity": 1
+  },
+  "Base.Edge": {
+    "textures": [
+      "Textures/Albedo/Edge.png"
+    ],
+    "swatch": "Edge",
+    "rgba": [
+      1.0,
+      0.6239603757858276,
+      0.13013647496700287,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Elm": {
+    "textures": [
+      "Textures/Albedo/Elm.png"
+    ],
+    "swatch": "Elm",
+    "rgba": [
+      0.19806931912899017,
+      0.039546236395835876,
+      0.015208514407277107,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Ember": {
+    "textures": [
+      "Textures/Albedo/Ember.png"
+    ],
+    "swatch": "Ember",
+    "rgba": [
+      1.0,
+      0.04666508734226227,
+      0.0027317428030073643,
+      1.0
+    ],
+    "emission": 1.3,
+    "opacity": 1
+  },
+  "Base.Fabric": {
+    "textures": [
+      "Textures/Albedo/Fabric.png"
+    ],
+    "swatch": "Fabric",
+    "rgba": [
+      0.7758222222328186,
+      0.5840784311294556,
+      0.35640013217926025,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Flag": {
+    "textures": [
+      "Textures/Albedo/Flag.png"
+    ],
+    "swatch": "Flag",
+    "rgba": [
+      0.11953842639923096,
+      0.12477181851863861,
+      0.22322796285152435,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Flag2": {
+    "textures": [
+      "Textures/Albedo/Flag2.png"
+    ],
+    "swatch": "Flag2",
+    "rgba": [
+      0.09530746936798096,
+      0.09989872574806213,
+      0.177888423204422,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Flame": {
+    "textures": [
+      "Textures/Albedo/Flame.png"
+    ],
+    "swatch": "Flame",
+    "rgba": [
+      1.0,
+      0.11953842639923096,
+      0.0036765073891729116,
+      1.0
+    ],
+    "emission": 3.5,
+    "opacity": 1
+  },
+  "Base.Frost": {
+    "textures": [
+      "Textures/Albedo/Frost.png"
+    ],
+    "swatch": "Frost",
+    "rgba": [
+      0.5647115111351013,
+      0.9301108717918396,
+      1.0,
+      0.6399999856948853
+    ],
+    "emission": 1,
+    "opacity": 0.64
+  },
+  "Base.Gem0": {
+    "textures": [
+      "Textures/Albedo/Gem0.png"
+    ],
+    "swatch": "Gem0",
+    "rgba": [
+      0.006512090563774109,
+      0.19806931912899017,
+      1.0,
+      1.0
+    ],
+    "emission": 0.94,
+    "opacity": 1
+  },
+  "Base.Gem1": {
+    "textures": [
+      "Textures/Albedo/Gem1.png"
+    ],
+    "swatch": "Gem1",
+    "rgba": [
+      0.008568125776946545,
+      0.8307698965072632,
+      0.10224173218011856,
+      1.0
+    ],
+    "emission": 0.94,
+    "opacity": 1
+  },
+  "Base.Gem2": {
+    "textures": [
+      "Textures/Albedo/Gem2.png"
+    ],
+    "swatch": "Gem2",
+    "rgba": [
+      0.5088813304901123,
+      0.03189603239297867,
+      0.9559733271598816,
+      1.0
+    ],
+    "emission": 0.94,
+    "opacity": 1
+  },
+  "Base.Gem3": {
+    "textures": [
+      "Textures/Albedo/Gem3.png"
+    ],
+    "swatch": "Gem3",
+    "rgba": [
+      1.0,
+      0.2541520893573761,
+      0.004024717025458813,
+      1.0
+    ],
+    "emission": 0.94,
+    "opacity": 1
+  },
+  "Base.Gilt": {
+    "textures": [
+      "Textures/Albedo/Gilt.png"
+    ],
+    "swatch": "Gilt",
+    "rgba": [
+      0.8307698965072632,
+      0.35640013217926025,
+      0.03688944876194,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Glass": {
+    "textures": [
+      "Textures/Albedo/Glass.png"
+    ],
+    "swatch": "Glass",
+    "rgba": [
+      0.16202937066555023,
+      0.5840784311294556,
+      1.0,
+      0.18000000715255737
+    ],
+    "emission": 0.24,
+    "opacity": 0.18
+  },
+  "Base.Glow": {
+    "textures": [
+      "Textures/Albedo/Glow.png"
+    ],
+    "swatch": "Glow",
+    "rgba": [
+      1.0,
+      0.5028864741325378,
+      0.0382043719291687,
+      1.0
+    ],
+    "emission": 3.3,
+    "opacity": 1
+  },
+  "Base.GreenText": {
+    "textures": [
+      "Textures/Albedo/GreenText.png"
+    ],
+    "swatch": "GreenText",
+    "rgba": [
+      0.16826939582824707,
+      1.0,
+      0.28744083642959595,
+      1.0
+    ],
+    "emission": 0.78,
+    "opacity": 1
+  },
+  "Base.Gums": {
+    "textures": [
+      "Textures/Albedo/Gums.png"
+    ],
+    "swatch": "Gums",
+    "rgba": [
+      0.5711248517036438,
+      0.009134058840572834,
+      0.11953842639923096,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Gunmetal": {
+    "textures": [
+      "Textures/Albedo/Gunmetal.png"
+    ],
+    "swatch": "Gunmetal",
+    "rgba": [
+      0.09530746936798096,
+      0.07421357184648514,
+      0.1384316086769104,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Herb": {
+    "textures": [
+      "Textures/Albedo/Herb.png"
+    ],
+    "swatch": "Herb",
+    "rgba": [
+      0.15896083414554596,
+      0.6307571530342102,
+      0.040915198624134064,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Hide": {
+    "textures": [
+      "Textures/Albedo/Hide.png"
+    ],
+    "swatch": "Hide",
+    "rgba": [
+      0.18782077729701996,
+      0.03310476616024971,
+      0.015208514407277107,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Honey": {
+    "textures": [
+      "Textures/Albedo/Honey.png"
+    ],
+    "swatch": "Honey",
+    "rgba": [
+      0.5457244515419006,
+      0.19120168685913086,
+      0.03560131415724754,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Hot": {
+    "textures": [
+      "Textures/Albedo/Hot.png"
+    ],
+    "swatch": "Hot",
+    "rgba": [
+      1.0,
+      0.9130986332893372,
+      0.2961382567882538,
+      1.0
+    ],
+    "emission": 4.3,
+    "opacity": 1
+  },
+  "Base.Iron": {
+    "textures": [
+      "Textures/Albedo/Iron.png"
+    ],
+    "swatch": "Iron",
+    "rgba": [
+      0.05612849071621895,
+      0.03189603239297867,
+      0.05780543014407158,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Ivory": {
+    "textures": [
+      "Textures/Albedo/Ivory.png"
+    ],
+    "swatch": "Ivory",
+    "rgba": [
+      1.0,
+      0.7681511640548706,
+      0.4125426113605499,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Jade": {
+    "textures": [
+      "Textures/Albedo/Jade.png"
+    ],
+    "swatch": "Jade",
+    "rgba": [
+      0.008568125776946545,
+      0.22696587443351746,
+      0.22322796285152435,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Joint": {
+    "textures": [
+      "Textures/Albedo/Joint.png"
+    ],
+    "swatch": "Joint",
+    "rgba": [
+      0.006512090563774109,
+      0.004776953253895044,
+      0.015208514407277107,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Label": {
+    "textures": [
+      "Textures/Albedo/Label.png"
+    ],
+    "swatch": "Label",
+    "rgba": [
+      1.0,
+      0.7758222222328186,
+      0.31854677200317383,
+      1.0
+    ],
+    "emission": 0.83,
+    "opacity": 1
+  },
+  "Base.Leaf": {
+    "textures": [
+      "Textures/Albedo/Leaf.png"
+    ],
+    "swatch": "Leaf",
+    "rgba": [
+      0.24228112399578094,
+      1.0,
+      0.017641954123973846,
+      1.0
+    ],
+    "emission": 1.35,
+    "opacity": 1
+  },
+  "Base.LED": {
+    "textures": [
+      "Textures/Albedo/LED.png"
+    ],
+    "swatch": "LED",
+    "rgba": [
+      1.0,
+      0.03433980792760849,
+      0.04666508734226227,
+      1.0
+    ],
+    "emission": 1.65,
+    "opacity": 1
+  },
+  "Base.Lilac": {
+    "textures": [
+      "Textures/Albedo/Lilac.png"
+    ],
+    "swatch": "Lilac",
+    "rgba": [
+      0.4019777774810791,
+      0.05780543014407158,
+      0.2746773064136505,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Linen": {
+    "textures": [
+      "Textures/Albedo/Linen.png"
+    ],
+    "swatch": "Linen",
+    "rgba": [
+      1.0,
+      0.8796223998069763,
+      0.6444796919822693,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Liquid0": {
+    "textures": [
+      "Textures/Albedo/Liquid0.png"
+    ],
+    "swatch": "Liquid0",
+    "rgba": [
+      1.0,
+      0.38132601976394653,
+      0.011612244881689548,
+      1.0
+    ],
+    "emission": 0.92,
+    "opacity": 1
+  },
+  "Base.Liquid1": {
+    "textures": [
+      "Textures/Albedo/Liquid1.png"
+    ],
+    "swatch": "Liquid1",
+    "rgba": [
+      0.8468732237815857,
+      0.0027317428030073643,
+      0.04666508734226227,
+      1.0
+    ],
+    "emission": 0.92,
+    "opacity": 1
+  },
+  "Base.Liquid2": {
+    "textures": [
+      "Textures/Albedo/Liquid2.png"
+    ],
+    "swatch": "Liquid2",
+    "rgba": [
+      0.006512090563774109,
+      0.04666508734226227,
+      1.0,
+      1.0
+    ],
+    "emission": 0.92,
+    "opacity": 1
+  },
+  "Base.Liquid3": {
+    "textures": [
+      "Textures/Albedo/Liquid3.png"
+    ],
+    "swatch": "Liquid3",
+    "rgba": [
+      0.019382361322641373,
+      0.6172065734863281,
+      1.0,
+      1.0
+    ],
+    "emission": 0.92,
+    "opacity": 1
+  },
+  "Base.Liquid4": {
+    "textures": [
+      "Textures/Albedo/Liquid4.png"
+    ],
+    "swatch": "Liquid4",
+    "rgba": [
+      1.0,
+      0.8631572127342224,
+      0.25015828013420105,
+      1.0
+    ],
+    "emission": 0.92,
+    "opacity": 1
+  },
+  "Base.Magic": {
+    "textures": [
+      "Textures/Albedo/Magic.png"
+    ],
+    "swatch": "Magic",
+    "rgba": [
+      0.40724021196365356,
+      0.05448027700185776,
+      1.0,
+      1.0
+    ],
+    "emission": 2.25,
+    "opacity": 1
+  },
+  "Base.Mist": {
+    "textures": [
+      "Textures/Albedo/Mist.png"
+    ],
+    "swatch": "Mist",
+    "rgba": [
+      1.0,
+      0.6514056324958801,
+      0.7083757519721985,
+      0.44999998807907104
+    ],
+    "emission": 0.55,
+    "opacity": 0.45
+  },
+  "Base.Moustache": {
+    "textures": [
+      "Textures/Albedo/Moustache.png"
+    ],
+    "swatch": "Moustache",
+    "rgba": [
+      0.05448027700185776,
+      0.009134058840572834,
+      0.023153366521000862,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Night": {
+    "textures": [
+      "Textures/Albedo/Night.png"
+    ],
+    "swatch": "Night",
+    "rgba": [
+      0.009721217676997185,
+      0.004024717025458813,
+      0.03433980792760849,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Oak": {
+    "textures": [
+      "Textures/Albedo/Oak.png"
+    ],
+    "swatch": "Oak",
+    "rgba": [
+      0.38132601976394653,
+      0.08437620848417282,
+      0.021219009533524513,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Pea": {
+    "textures": [
+      "Textures/Albedo/Pea.png"
+    ],
+    "swatch": "Pea",
+    "rgba": [
+      0.05126945674419403,
+      0.28314873576164246,
+      0.03688944876194,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Phantom": {
+    "textures": [
+      "Textures/Albedo/Phantom.png"
+    ],
+    "swatch": "Phantom",
+    "rgba": [
+      0.10224173218011856,
+      0.8227857351303101,
+      1.0,
+      0.5299999713897705
+    ],
+    "emission": 1.55,
+    "opacity": 0.53
+  },
+  "Base.Pine": {
+    "textures": [
+      "Textures/Albedo/Pine.png"
+    ],
+    "swatch": "Pine",
+    "rgba": [
+      0.009721217676997185,
+      0.19120168685913086,
+      0.22696587443351746,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Pink": {
+    "textures": [
+      "Textures/Albedo/Pink.png"
+    ],
+    "swatch": "Pink",
+    "rgba": [
+      1.0,
+      0.010960093699395657,
+      0.37123769521713257,
+      1.0
+    ],
+    "emission": 1.75,
+    "opacity": 1
+  },
+  "Base.Pitch": {
+    "textures": [
+      "Textures/Albedo/Pitch.png"
+    ],
+    "swatch": "Pitch",
+    "rgba": [
+      0.040915198624134064,
+      0.010960093699395657,
+      0.027320891618728638,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Plank": {
+    "textures": [
+      "Textures/Albedo/Plank.png"
+    ],
+    "swatch": "Plank",
+    "rgba": [
+      0.28314873576164246,
+      0.08228270709514618,
+      0.028426039963960648,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Plank2": {
+    "textures": [
+      "Textures/Albedo/Plank2.png"
+    ],
+    "swatch": "Plank2",
+    "rgba": [
+      0.23839756846427917,
+      0.05126945674419403,
+      0.01850022003054619,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Plank3": {
+    "textures": [
+      "Textures/Albedo/Plank3.png"
+    ],
+    "swatch": "Plank3",
+    "rgba": [
+      0.35640013217926025,
+      0.10461648553609848,
+      0.03688944876194,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Purple": {
+    "textures": [
+      "Textures/Albedo/Purple.png"
+    ],
+    "swatch": "Purple",
+    "rgba": [
+      0.19806931912899017,
+      0.02518685907125473,
+      0.22322796285152435,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.RedD": {
+    "textures": [
+      "Textures/Albedo/RedD.png"
+    ],
+    "swatch": "RedD",
+    "rgba": [
+      0.22696587443351746,
+      0.009134058840572834,
+      0.017641954123973846,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.RedText": {
+    "textures": [
+      "Textures/Albedo/RedText.png"
+    ],
+    "swatch": "RedText",
+    "rgba": [
+      1.0,
+      0.08228270709514618,
+      0.05612849071621895,
+      1.0
+    ],
+    "emission": 0.89,
+    "opacity": 1
+  },
+  "Base.Rim0": {
+    "textures": [
+      "Textures/Albedo/Rim0.png"
+    ],
+    "swatch": "Rim0",
+    "rgba": [
+      0.006512090563774109,
+      0.19806931912899017,
+      1.0,
+      1.0
+    ],
+    "emission": 2.55,
+    "opacity": 1
+  },
+  "Base.Rim1": {
+    "textures": [
+      "Textures/Albedo/Rim1.png"
+    ],
+    "swatch": "Rim1",
+    "rgba": [
+      0.008568125776946545,
+      0.8307698965072632,
+      0.10224173218011856,
+      1.0
+    ],
+    "emission": 2.55,
+    "opacity": 1
+  },
+  "Base.Rim2": {
+    "textures": [
+      "Textures/Albedo/Rim2.png"
+    ],
+    "swatch": "Rim2",
+    "rgba": [
+      0.5088813304901123,
+      0.03189603239297867,
+      0.9559733271598816,
+      1.0
+    ],
+    "emission": 2.55,
+    "opacity": 1
+  },
+  "Base.Rim3": {
+    "textures": [
+      "Textures/Albedo/Rim3.png"
+    ],
+    "swatch": "Rim3",
+    "rgba": [
+      1.0,
+      0.2541520893573761,
+      0.004024717025458813,
+      1.0
+    ],
+    "emission": 2.55,
+    "opacity": 1
+  },
+  "Base.Ruby": {
+    "textures": [
+      "Textures/Albedo/Ruby.png"
+    ],
+    "swatch": "Ruby",
+    "rgba": [
+      0.6938717365264893,
+      0.017641954123973846,
+      0.03560131415724754,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Sand": {
+    "textures": [
+      "Textures/Albedo/Sand.png"
+    ],
+    "swatch": "Sand",
+    "rgba": [
+      0.5028864741325378,
+      0.2158605009317398,
+      0.10224173218011856,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Seam": {
+    "textures": [
+      "Textures/Albedo/Seam.png"
+    ],
+    "swatch": "Seam",
+    "rgba": [
+      0.09989872574806213,
+      0.006995410192757845,
+      0.021219009533524513,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Silver": {
+    "textures": [
+      "Textures/Albedo/Silver.png"
+    ],
+    "swatch": "Silver",
+    "rgba": [
+      0.3613067865371704,
+      0.366252601146698,
+      0.44520118832588196,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Skull": {
+    "textures": [
+      "Textures/Albedo/Skull.png"
+    ],
+    "swatch": "Skull",
+    "rgba": [
+      0.838798999786377,
+      0.6444796919822693,
+      0.3613067865371704,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Sky": {
+    "textures": [
+      "Textures/Albedo/Sky.png"
+    ],
+    "swatch": "Sky",
+    "rgba": [
+      0.008568125776946545,
+      0.7529422044754028,
+      1.0,
+      1.0
+    ],
+    "emission": 2,
+    "opacity": 1
+  },
+  "Base.Slate": {
+    "textures": [
+      "Textures/Albedo/Slate.png"
+    ],
+    "swatch": "Slate",
+    "rgba": [
+      0.06847816705703735,
+      0.05126945674419403,
+      0.10224173218011856,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.SoulGlass": {
+    "textures": [
+      "Textures/Albedo/SoulGlass.png"
+    ],
+    "swatch": "SoulGlass",
+    "rgba": [
+      0.006048833020031452,
+      0.1384316086769104,
+      1.0,
+      0.3199999928474426
+    ],
+    "emission": 0.8,
+    "opacity": 0.32
+  },
+  "Base.Squash": {
+    "textures": [
+      "Textures/Albedo/Squash.png"
+    ],
+    "swatch": "Squash",
+    "rgba": [
+      1.0,
+      0.4125426113605499,
+      0.017641954123973846,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Star": {
+    "textures": [
+      "Textures/Albedo/Star.png"
+    ],
+    "swatch": "Star",
+    "rgba": [
+      0.7230551242828369,
+      0.9559733271598816,
+      1.0,
+      1.0
+    ],
+    "emission": 2.2,
+    "opacity": 1
+  },
+  "Base.SteelBlue": {
+    "textures": [
+      "Textures/Albedo/SteelBlue.png"
+    ],
+    "swatch": "SteelBlue",
+    "rgba": [
+      0.19120168685913086,
+      0.18116424977779388,
+      0.2961382567882538,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Stone": {
+    "textures": [
+      "Textures/Albedo/Stone.png"
+    ],
+    "swatch": "Stone",
+    "rgba": [
+      0.12743768095970154,
+      0.08437620848417282,
+      0.1384316086769104,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Teal": {
+    "textures": [
+      "Textures/Albedo/Teal.png"
+    ],
+    "swatch": "Teal",
+    "rgba": [
+      0.006048833020031452,
+      0.11697066575288773,
+      0.15292614698410034,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.TonguePink": {
+    "textures": [
+      "Textures/Albedo/TonguePink.png"
+    ],
+    "swatch": "TonguePink",
+    "rgba": [
+      0.8962693810462952,
+      0.045186202973127365,
+      0.2345505803823471,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Tooth": {
+    "textures": [
+      "Textures/Albedo/Tooth.png"
+    ],
+    "swatch": "Tooth",
+    "rgba": [
+      1.0,
+      0.8713670969009399,
+      0.672443151473999,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Velour": {
+    "textures": [
+      "Textures/Albedo/Velour.png"
+    ],
+    "swatch": "Velour",
+    "rgba": [
+      0.2917706370353699,
+      0.017641954123973846,
+      0.0423114113509655,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Velvet": {
+    "textures": [
+      "Textures/Albedo/Velvet.png"
+    ],
+    "swatch": "Velvet",
+    "rgba": [
+      0.423267662525177,
+      0.020288562402129173,
+      0.04373503103852272,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.VelvetD": {
+    "textures": [
+      "Textures/Albedo/VelvetD.png"
+    ],
+    "swatch": "VelvetD",
+    "rgba": [
+      0.12213877588510513,
+      0.008568125776946545,
+      0.020288562402129173,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.VioletWood": {
+    "textures": [
+      "Textures/Albedo/VioletWood.png"
+    ],
+    "swatch": "VioletWood",
+    "rgba": [
+      0.08865558356046677,
+      0.014443843625485897,
+      0.11443537473678589,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Void": {
+    "textures": [
+      "Textures/Albedo/Void.png"
+    ],
+    "swatch": "Void",
+    "rgba": [
+      0.0043914420530200005,
+      0.0030352699104696512,
+      0.01032982300966978,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Wall": {
+    "textures": [
+      "Textures/Albedo/Wall.png"
+    ],
+    "swatch": "Wall",
+    "rgba": [
+      0.3324515223503113,
+      0.08650045841932297,
+      0.045186202973127365,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Base.Wax": {
+    "textures": [
+      "Textures/Albedo/Wax.png"
+    ],
+    "swatch": "Wax",
+    "rgba": [
+      1.0,
+      0.5088813304901123,
+      0.16202937066555023,
+      1.0
+    ],
+    "emission": 0,
+    "opacity": 1
+  },
+  "Boot": {
+    "textures": [
+      "Textures/Refit3/Boot.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.03561437129974365,
+      0.016988052055239677,
+      0.04298701137304306,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Brass": {
+    "textures": [
+      "Textures/Refit3/Brass.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.744530200958252,
+      0.3250369727611542,
+      0.08021926134824753,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Burnt": {
+    "textures": [
+      "Textures/Refit3/Burnt.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.23099812865257263,
+      0.0477757528424263,
+      0.00902149174362421,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Canvas": {
+    "textures": [
+      "Textures/Refit3/Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Canvas.001": {
+    "textures": [
+      "Textures/Refit3/Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Complexion": {
+    "textures": [
+      "Textures/Refit3/Complexion.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.7592995762825012,
+      0.2508402466773987,
+      0.08464150875806808,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Curl": {
+    "textures": [
+      "Textures/Refit3/Curl.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.054592277854681015,
+      0.012663720175623894,
+      0.014310519210994244,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Freckle": {
+    "textures": [
+      "Textures/Refit3/Freckle.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.4936161935329437,
+      0.037028513848781586,
+      0.015175238251686096,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Gold": {
+    "textures": [
+      "Textures/Refit3/Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Gold.001": {
+    "textures": [
+      "Textures/Refit3/Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Hair": {
+    "textures": [
+      "Textures/Refit3/Hair.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.025371277704834938,
+      0.005028203595429659,
+      0.011881334707140923,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Ink": {
+    "textures": [
+      "Textures/Refit3/Ink.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.006040593609213829,
+      0.001963416114449501,
+      0.010397802107036114,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Ink.001": {
+    "textures": [
+      "Textures/Refit3/Ink.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.006040593609213829,
+      0.001963416114449501,
+      0.010397802107036114,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Iris": {
+    "textures": [
+      "Textures/Refit3/Iris.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.07382776588201523,
+      0.012663720175623894,
+      0.015175238251686096,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Leather": {
+    "textures": [
+      "Textures/Refit3/Leather.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.03423020616173744,
+      0.011126082390546799,
+      0.05112205073237419,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Leather.001": {
+    "textures": [
+      "Textures/Refit3/Leather.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.03423020616173744,
+      0.011126082390546799,
+      0.05112205073237419,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Lip": {
+    "textures": [
+      "Textures/Refit3/Lip.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.058187179267406464,
+      0.006040593609213829,
+      0.011881334707140923,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Lock": {
+    "textures": [
+      "Textures/Refit3/Lock.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.10615606606006622,
+      0.025371277704834938,
+      0.014310519210994244,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Nose": {
+    "textures": [
+      "Textures/Refit3/Nose.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.6730490922927856,
+      0.08021926134824753,
+      0.022012995555996895,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Ochre": {
+    "textures": [
+      "Textures/Refit3/Ochre.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.7226724624633789,
+      0.2271365225315094,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Pearl": {
+    "textures": [
+      "Textures/Refit3/Pearl.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.8831797242164612,
+      0.6253446936607361,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Pewter": {
+    "textures": [
+      "Textures/Refit3/Pewter.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.13035227358341217,
+      0.1668722778558731,
+      0.26317471265792847,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Piping": {
+    "textures": [
+      "Textures/Refit3/Piping.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.3157627582550049,
+      0.07805658876895905,
+      0.0045597548596560955,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Plum": {
+    "textures": [
+      "Textures/Refit3/Plum.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.1332085132598877,
+      0.02775527909398079,
+      0.0915183499455452,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Plum.001": {
+    "textures": [
+      "Textures/Refit3/Plum.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.1332085132598877,
+      0.02775527909398079,
+      0.0915183499455452,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Raven": {
+    "textures": [
+      "Textures/Refit3/Raven.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.011126082390546799,
+      0.003302703145891428,
+      0.00902149174362421,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Rose": {
+    "textures": [
+      "Textures/Refit3/Rose.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.2233104109764099,
+      0.08464150875806808,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Skin": {
+    "textures": [
+      "Textures/Refit3/Skin.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.7893137335777283,
+      0.23882798850536346,
+      0.07805658876895905,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Smile": {
+    "textures": [
+      "Textures/Refit3/Smile.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.010397802107036114,
+      0.0025858255103230476,
+      0.007155037019401789,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Snow": {
+    "textures": [
+      "Textures/Refit3/Snow.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9913928508758545,
+      1.0,
+      0.97430020570755,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Sole": {
+    "textures": [
+      "Textures/Refit3/Sole.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.010397802107036114,
+      0.006040593609213829,
+      0.022012995555996895,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Steel": {
+    "textures": [
+      "Textures/Refit3/Steel.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.5234431624412537,
+      0.3889102637767792,
+      0.2758328318595886,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Strap": {
+    "textures": [
+      "Textures/Refit3/Strap.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.05284162610769272,
+      0.011881334707140923,
+      0.044552627950906754,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Strap.001": {
+    "textures": [
+      "Textures/Refit3/Strap.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.05284162610769272,
+      0.011881334707140923,
+      0.044552627950906754,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Sun": {
+    "textures": [
+      "Textures/Refit3/Sun.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.5542271137237549,
+      0.054592277854681015,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Tongue": {
+    "textures": [
+      "Textures/Refit3/Tongue.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8045591115951538,
+      0.09626612067222595,
+      0.0915183499455452,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Trim": {
+    "textures": [
+      "Textures/Refit3/Trim.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.08464150875806808,
+      0.026548683643341064,
+      0.07592611759901047,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Trim.001": {
+    "textures": [
+      "Textures/Refit3/Trim.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.08464150875806808,
+      0.026548683643341064,
+      0.07592611759901047,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Under": {
+    "textures": [
+      "Textures/Refit3/Under.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.535641610622406,
+      0.10871115326881409,
+      0.038472745567560196,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "WarmShadow": {
+    "textures": [
+      "Textures/Refit3/WarmShadow.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.2233104109764099,
+      0.037028513848781586,
+      0.015175238251686096,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Back_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Back_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Back_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Back_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Back_Ochre": {
+    "textures": [
+      "Textures/Refit3/Wear_Back_Ochre.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.7226724624633789,
+      0.2271365225315094,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Back_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Back_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Amber.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Canvas.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Gold.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.L_Worn.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.L_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Amber.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Canvas.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Gold.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Cuff.R_Worn.001": {
+    "textures": [
+      "Textures/Refit3/Wear_Cuff.R_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Flap_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Flap_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.L_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.L_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.L_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.L_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.L_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.L_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.L_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.L_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.R_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.R_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.R_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.R_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.R_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.R_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Heel.R_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Heel.R_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.L_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.L_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.L_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.L_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.L_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.L_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.L_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.L_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.R_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.R_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.R_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.R_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.R_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.R_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Knee.R_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Knee.R_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Nape_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Nape_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.L_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.L_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.L_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.L_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.L_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.L_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.L_Sun": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.L_Sun.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.5542271137237549,
+      0.054592277854681015,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.R_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.R_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.R_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.R_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.R_Gold": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.R_Gold.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.48776519298553467,
+      0.008373118005692959,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Temple.R_Sun": {
+    "textures": [
+      "Textures/Refit3/Wear_Temple.R_Sun.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.5542271137237549,
+      0.054592277854681015,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Waist_Amber": {
+    "textures": [
+      "Textures/Refit3/Wear_Waist_Amber.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.8671355247497559,
+      0.3488648235797882,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Waist_Canvas": {
+    "textures": [
+      "Textures/Refit3/Wear_Waist_Canvas.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      1.0,
+      0.45907989144325256,
+      0.006584957242012024,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Waist_Ochre": {
+    "textures": [
+      "Textures/Refit3/Wear_Waist_Ochre.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.7226724624633789,
+      0.2271365225315094,
+      0.0022629532031714916,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wear_Waist_Worn": {
+    "textures": [
+      "Textures/Refit3/Wear_Waist_Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wine": {
+    "textures": [
+      "Textures/Refit3/Wine.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.03155139088630676,
+      0.0045597548596560955,
+      0.030256519094109535,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Wine.001": {
+    "textures": [
+      "Textures/Refit3/Wine.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.03155139088630676,
+      0.0045597548596560955,
+      0.030256519094109535,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Worn": {
+    "textures": [
+      "Textures/Refit3/Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  },
+  "Worn.001": {
+    "textures": [
+      "Textures/Refit3/Worn.png"
+    ],
+    "swatch": null,
+    "rgba": [
+      0.9157501459121704,
+      0.37867626547813416,
+      0.0041161770932376385,
+      1.0
+    ],
+    "emission": 0.0,
+    "opacity": 1.0
+  }
+}

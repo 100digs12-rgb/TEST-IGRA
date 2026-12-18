@@ -1,0 +1,68 @@
+{
+  "Small": {
+    "samples": 223,
+    "grip_error_m": 9.932917280242315e-08,
+    "guide_overlap_min_m": 0.04450000262260434,
+    "plate_clearance_m": 0.0060000033080577705
+  },
+  "Large": {
+    "samples": 343,
+    "grip_error_m": 1.3157954805883135e-07,
+    "guide_overlap_min_m": 0.04449999308586117,
+    "plate_clearance_m": 0.00699999579787252
+  },
+  "Arcade": {
+    "samples": 121,
+    "drawer_rail_min_m": 0.24400000238418584,
+    "needle_capture_min_m": 0.0279999796152115
+  },
+  "Forge": {
+    "seconds": [
+      2.78,
+      3.38,
+      3.98
+    ],
+    "head_gap_m": [
+      1.2450297237620589e-08,
+      1.2450297237620589e-08,
+      1.2450297237620589e-08
+    ],
+    "anvil_gap_m": -3.0398368933148845e-08
+  },
+  "Chest": {
+    "samples": 121,
+    "rear_clearance_m": 0.16944860121395
+  },
+  "Closet": {
+    "samples": 361,
+    "moving_parts": 7,
+    "duration_s": 3
+  },
+  "Seats": [
+    {
+      "id": 0,
+      "frames": 150,
+      "clearance_min_m": 0.038508057832717824
+    },
+    {
+      "id": 1,
+      "frames": 150,
+      "clearance_min_m": 0.038508057832717935
+    },
+    {
+      "id": 2,
+      "frames": 150,
+      "clearance_min_m": 0.038508057832717824
+    },
+    {
+      "id": 3,
+      "frames": 150,
+      "clearance_min_m": 0.038508057832717824
+    },
+    {
+      "id": 4,
+      "frames": 150,
+      "clearance_min_m": 0.038508057832717824
+    }
+  ]
+}

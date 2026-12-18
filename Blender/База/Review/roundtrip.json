@@ -1,0 +1,936 @@
+{
+  "version": "5.3.1",
+  "models": {
+    "Hall": {
+      "objects": 8,
+      "meshes": 4,
+      "bones": 0,
+      "dimensions_m": [
+        21.00550079345703,
+        14.565500259399414,
+        5.048999786376953
+      ]
+    },
+    "ChairL": {
+      "objects": 4,
+      "meshes": 2,
+      "bones": 0,
+      "dimensions_m": [
+        1.4299999475479126,
+        1.309999942779541,
+        1.284999966621399
+      ]
+    },
+    "ChairR": {
+      "objects": 4,
+      "meshes": 2,
+      "bones": 0,
+      "dimensions_m": [
+        1.4299999475479126,
+        1.309999942779541,
+        1.284999966621399
+      ]
+    },
+    "Sofa": {
+      "objects": 8,
+      "meshes": 4,
+      "bones": 0,
+      "dimensions_m": [
+        2.9600000381469727,
+        1.309999942779541,
+        1.3098000288009644
+      ]
+    },
+    "Table": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.3842999935150146,
+        1.3842999935150146,
+        0.5325999855995178
+      ]
+    },
+    "Carpet": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        5.380000114440918,
+        4.28000020980835,
+        0.025299999862909317
+      ]
+    },
+    "Hearth": {
+      "objects": 28,
+      "meshes": 14,
+      "bones": 0,
+      "dimensions_m": [
+        4.692399978637695,
+        1.485200047492981,
+        4.754499912261963
+      ]
+    },
+    "Closet": {
+      "objects": 23,
+      "meshes": 11,
+      "bones": 0,
+      "dimensions_m": [
+        2.2067999839782715,
+        1.3969999551773071,
+        3.123300075531006
+      ]
+    },
+    "Arcade": {
+      "objects": 8,
+      "meshes": 5,
+      "bones": 0,
+      "dimensions_m": [
+        1.6401000022888184,
+        1.3619999885559082,
+        2.4844000339508057
+      ]
+    },
+    "Lift": {
+      "objects": 24,
+      "meshes": 12,
+      "bones": 0,
+      "dimensions_m": [
+        4.957099914550781,
+        6.016499996185303,
+        4.468400001525879
+      ]
+    },
+    "Soup": {
+      "objects": 20,
+      "meshes": 16,
+      "bones": 0,
+      "dimensions_m": [
+        2.5899999141693115,
+        1.3111000061035156,
+        1.4941999912261963
+      ]
+    },
+    "Vials": {
+      "objects": 45,
+      "meshes": 33,
+      "bones": 0,
+      "dimensions_m": [
+        5.670000076293945,
+        1.3066999912261963,
+        1.8377000093460083
+      ]
+    },
+    "Pot": {
+      "objects": 4,
+      "meshes": 2,
+      "bones": 0,
+      "dimensions_m": [
+        1.4536999464035034,
+        1.1786999702453613,
+        1.770400047302246
+      ]
+    },
+    "Chef": {
+      "objects": 3,
+      "meshes": 1,
+      "bones": 52,
+      "dimensions_m": [
+        1.3897000551223755,
+        0.7487999796867371,
+        2.2383999824523926
+      ]
+    },
+    "Stairs": {
+      "objects": 4,
+      "meshes": 2,
+      "bones": 0,
+      "dimensions_m": [
+        7.248600006103516,
+        4.383699893951416,
+        5.850399971008301
+      ]
+    },
+    "Vault": {
+      "objects": 11,
+      "meshes": 5,
+      "bones": 0,
+      "dimensions_m": [
+        19.555999755859375,
+        24.256000518798828,
+        4.541999816894531
+      ]
+    },
+    "Chest": {
+      "objects": 10,
+      "meshes": 5,
+      "bones": 0,
+      "dimensions_m": [
+        2.9386000633239746,
+        1.61080002784729,
+        1.11899995803833
+      ]
+    },
+    "Stores": {
+      "objects": 32,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        5.36299991607666,
+        1.218500018119812,
+        2.2699999809265137
+      ]
+    },
+    "Relics": {
+      "objects": 12,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        2.7829999923706055,
+        0.7680000066757202,
+        1.2655999660491943
+      ]
+    },
+    "Target0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.2280000448226929,
+        0.7785000205039978,
+        1.9515000581741333
+      ]
+    },
+    "Target1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.2280000448226929,
+        0.7785000205039978,
+        1.9515000581741333
+      ]
+    },
+    "Bench": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        5.0,
+        1.6615999937057495,
+        0.6825000047683716
+      ]
+    },
+    "Small": {
+      "objects": 20,
+      "meshes": 12,
+      "bones": 0,
+      "dimensions_m": [
+        1.514799952507019,
+        1.2635999917984009,
+        1.7074999809265137
+      ]
+    },
+    "Large": {
+      "objects": 20,
+      "meshes": 12,
+      "bones": 0,
+      "dimensions_m": [
+        2.4553000926971436,
+        1.2635999917984009,
+        1.7704999446868896
+      ]
+    },
+    "Forge": {
+      "objects": 14,
+      "meshes": 10,
+      "bones": 0,
+      "dimensions_m": [
+        4.7795000076293945,
+        1.5401999950408936,
+        2.9089999198913574
+      ]
+    },
+    "soup0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.27000001072883606,
+        0.27469998598098755,
+        0.12890000641345978
+      ]
+    },
+    "soup1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3319999873638153,
+        0.337799996137619,
+        0.15850000083446503
+      ]
+    },
+    "soup2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.4000000059604645,
+        0.40700000524520874,
+        0.19099999964237213
+      ]
+    },
+    "bowl0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.27000001072883606,
+        0.27469998598098755,
+        0.12460000067949295
+      ]
+    },
+    "bowl1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3319999873638153,
+        0.337799996137619,
+        0.15320000052452087
+      ]
+    },
+    "bowl2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.4000000059604645,
+        0.40700000524520874,
+        0.18459999561309814
+      ]
+    },
+    "potion0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.4230000078678131
+      ]
+    },
+    "potion1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.4230000078678131
+      ]
+    },
+    "potion2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.4230000078678131
+      ]
+    },
+    "potion3": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.4230000078678131
+      ]
+    },
+    "potion4": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.4230000078678131
+      ]
+    },
+    "relic0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3720000088214874,
+        0.3312999904155731,
+        0.4106999933719635
+      ]
+    },
+    "relic1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3792000114917755,
+        0.3312999904155731,
+        0.4659999907016754
+      ]
+    },
+    "relic2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3499999940395355,
+        0.3312999904155731,
+        0.4749999940395355
+      ]
+    },
+    "blank0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.1799999475479126,
+        0.20999999344348907,
+        0.14300000667572021
+      ]
+    },
+    "blank1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.1799999475479126,
+        0.20999999344348907,
+        0.14300000667572021
+      ]
+    },
+    "blank2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.1799999475479126,
+        0.20999999344348907,
+        0.14300000667572021
+      ]
+    },
+    "blank3": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        1.1799999475479126,
+        0.20999999344348907,
+        0.14300000667572021
+      ]
+    },
+    "gem0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23720000684261322,
+        0.2370000034570694,
+        0.23720000684261322
+      ]
+    },
+    "gem1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23720000684261322,
+        0.2370000034570694,
+        0.23720000684261322
+      ]
+    },
+    "gem2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23720000684261322,
+        0.2370000034570694,
+        0.23720000684261322
+      ]
+    },
+    "gem3": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23720000684261322,
+        0.2370000034570694,
+        0.23720000684261322
+      ]
+    },
+    "soul0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.28600001335144043,
+        0.2816999852657318,
+        0.28600001335144043
+      ]
+    },
+    "coin0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.0869000032544136,
+        0.0869000032544136,
+        0.017000000923871994
+      ]
+    },
+    "empty0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2540000081062317,
+        0.2476000040769577,
+        0.3930000066757202
+      ]
+    },
+    "cork0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.07199999690055847,
+        0.06849999725818634,
+        0.05999999865889549
+      ]
+    },
+    "spirit0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.21330000460147858,
+        0.08209999650716782,
+        0.20659999549388885
+      ]
+    },
+    "hand0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3709999918937683,
+        0.2651999890804291,
+        0.8306000232696533
+      ]
+    },
+    "hand1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3709999918937683,
+        0.2651999890804291,
+        0.8306000232696533
+      ]
+    },
+    "juice0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23000000417232513,
+        0.22589999437332153,
+        0.16850000619888306
+      ]
+    },
+    "juice1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23000000417232513,
+        0.22589999437332153,
+        0.16850000619888306
+      ]
+    },
+    "juice2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23000000417232513,
+        0.22589999437332153,
+        0.16850000619888306
+      ]
+    },
+    "juice3": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23000000417232513,
+        0.22589999437332153,
+        0.16850000619888306
+      ]
+    },
+    "juice4": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.23000000417232513,
+        0.22589999437332153,
+        0.16850000619888306
+      ]
+    },
+    "meal0": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.21649999916553497,
+        0.21649999916553497,
+        0.02630000002682209
+      ]
+    },
+    "meal1": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.2662999927997589,
+        0.2662999927997589,
+        0.03240000084042549
+      ]
+    },
+    "meal2": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 0,
+      "dimensions_m": [
+        0.3208000063896179,
+        0.3208000063896179,
+        0.039000000804662704
+      ]
+    },
+    "Seeker": {
+      "objects": 516,
+      "meshes": 515,
+      "bones": 78,
+      "dimensions_m": [
+        0.9074000120162964,
+        0.5752000212669373,
+        1.847599983215332
+      ]
+    },
+    "Colliders": {
+      "objects": 103,
+      "meshes": 103,
+      "bones": 0,
+      "dimensions_m": [
+        19.920000076293945,
+        24.540000915527344,
+        9.229999542236328
+      ]
+    }
+  },
+  "clips": {
+    "Closet_Blink": {
+      "objects": 6,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 194,
+      "length": 193.0,
+      "curves": 54,
+      "varying": 8
+    },
+    "Closet_Change": {
+      "objects": 12,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 181,
+      "length": 180.0,
+      "curves": 108,
+      "varying": 18
+    },
+    "Lift_Watch": {
+      "objects": 8,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 264,
+      "length": 263.0,
+      "curves": 72,
+      "varying": 10
+    },
+    "Chest_Open": {
+      "objects": 5,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 51,
+      "length": 50.0,
+      "curves": 45,
+      "varying": 6
+    },
+    "Chest_Close": {
+      "objects": 5,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 28,
+      "length": 27.0,
+      "curves": 45,
+      "varying": 6
+    },
+    "Arcade_Insert": {
+      "objects": 3,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 38,
+      "length": 37.0,
+      "curves": 27,
+      "varying": 1
+    },
+    "Arcade_Revive": {
+      "objects": 3,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 144,
+      "length": 143.0,
+      "curves": 27,
+      "varying": 2
+    },
+    "Arcade_Recall": {
+      "objects": 3,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 168,
+      "length": 167.0,
+      "curves": 27,
+      "varying": 1
+    },
+    "Forge_Upgrade": {
+      "objects": 3,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 250,
+      "length": 249.0,
+      "curves": 27,
+      "varying": 7
+    },
+    "Small_Reels": {
+      "objects": 8,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 37,
+      "length": 36.0,
+      "curves": 72,
+      "varying": 4
+    },
+    "Small_Press": {
+      "objects": 8,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 112,
+      "length": 111.0,
+      "curves": 72,
+      "varying": 2
+    },
+    "Large_Reels": {
+      "objects": 8,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 37,
+      "length": 36.0,
+      "curves": 72,
+      "varying": 4
+    },
+    "Large_Press": {
+      "objects": 8,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 172,
+      "length": 171.0,
+      "curves": 72,
+      "varying": 2
+    },
+    "Hearth_Burn": {
+      "objects": 14,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 145,
+      "length": 144.0,
+      "curves": 126,
+      "varying": 48
+    },
+    "Pot_Serve": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 0,
+      "samples": 224,
+      "length": 223.0,
+      "curves": 18,
+      "varying": 3
+    },
+    "Chef_Idle": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 203,
+      "length": 202.0,
+      "curves": 538,
+      "varying": 143
+    },
+    "Chef_Hello": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 99,
+      "length": 98.0,
+      "curves": 538,
+      "varying": 150
+    },
+    "Chef_Approve": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 72,
+      "length": 71.0,
+      "curves": 538,
+      "varying": 150
+    },
+    "Chef_Refuse": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 49,
+      "length": 48.0,
+      "curves": 538,
+      "varying": 149
+    },
+    "Chef_Walk": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 215,
+      "length": 214.0,
+      "curves": 538,
+      "varying": 181
+    },
+    "Chef_Serve0": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 224,
+      "length": 223.0,
+      "curves": 538,
+      "varying": 203
+    },
+    "Chef_Serve1": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 224,
+      "length": 223.0,
+      "curves": 538,
+      "varying": 203
+    },
+    "Chef_Serve2": {
+      "objects": 2,
+      "meshes": 0,
+      "bones": 52,
+      "samples": 224,
+      "length": 223.0,
+      "curves": 538,
+      "varying": 203
+    },
+    "Seeker_Idle": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 151,
+      "length": 150.0,
+      "curves": 789,
+      "varying": 89
+    },
+    "Seeker_Walk": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 29,
+      "length": 28.0,
+      "curves": 789,
+      "varying": 122
+    },
+    "Seeker_Run": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 26,
+      "length": 25.0,
+      "curves": 789,
+      "varying": 132
+    },
+    "Seeker_Crouch": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 39,
+      "length": 38.0,
+      "curves": 789,
+      "varying": 130
+    },
+    "Seeker_Jump": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 66,
+      "length": 65.0,
+      "curves": 789,
+      "varying": 164
+    },
+    "Seeker_Sit": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 36,
+      "length": 35.0,
+      "curves": 789,
+      "varying": 125
+    },
+    "Seeker_Seated": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 163,
+      "length": 162.0,
+      "curves": 789,
+      "varying": 103
+    },
+    "Seeker_Stand": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 33,
+      "length": 32.0,
+      "curves": 789,
+      "varying": 105
+    },
+    "Seeker_Carry": {
+      "objects": 1,
+      "meshes": 0,
+      "bones": 78,
+      "samples": 110,
+      "length": 109.0,
+      "curves": 789,
+      "varying": 56
+    }
+  },
+  "failed": []
+}

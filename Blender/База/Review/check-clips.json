@@ -1,0 +1,140 @@
+{
+  "objects": 1063,
+  "modules": 62,
+  "lights": 66,
+  "packed": 205,
+  "missing": [],
+  "metres": 1.0,
+  "scene": "База • Анимации",
+  "engine": "BLENDER_WORKBENCH",
+  "actions": {
+    "Base.Closet_Blink": {
+      "curves": 40,
+      "frames": 194
+    },
+    "Base.Closet_Change": {
+      "curves": 110,
+      "frames": 181
+    },
+    "Base.Lift_Watch": {
+      "curves": 60,
+      "frames": 264
+    },
+    "Base.Chest_Open": {
+      "curves": 40,
+      "frames": 51
+    },
+    "Base.Chest_Close": {
+      "curves": 40,
+      "frames": 28
+    },
+    "Base.Arcade_Insert": {
+      "curves": 20,
+      "frames": 38
+    },
+    "Base.Arcade_Revive": {
+      "curves": 20,
+      "frames": 144
+    },
+    "Base.Arcade_Recall": {
+      "curves": 20,
+      "frames": 168
+    },
+    "Base.Forge_Upgrade": {
+      "curves": 20,
+      "frames": 250
+    },
+    "Base.Small_Reels": {
+      "curves": 60,
+      "frames": 37
+    },
+    "Base.Small_Press": {
+      "curves": 60,
+      "frames": 112
+    },
+    "Base.Large_Reels": {
+      "curves": 60,
+      "frames": 37
+    },
+    "Base.Large_Press": {
+      "curves": 60,
+      "frames": 172
+    },
+    "Base.Hearth_Burn": {
+      "curves": 130,
+      "frames": 145
+    },
+    "Base.Pot_Serve": {
+      "curves": 10,
+      "frames": 224
+    },
+    "Base.Chef_Idle": {
+      "curves": 530,
+      "frames": 203
+    },
+    "Base.Chef_Hello": {
+      "curves": 530,
+      "frames": 99
+    },
+    "Base.Chef_Approve": {
+      "curves": 530,
+      "frames": 72
+    },
+    "Base.Chef_Refuse": {
+      "curves": 530,
+      "frames": 49
+    },
+    "Base.Chef_Walk": {
+      "curves": 530,
+      "frames": 215
+    },
+    "Base.Chef_Serve0": {
+      "curves": 530,
+      "frames": 224
+    },
+    "Base.Chef_Serve1": {
+      "curves": 530,
+      "frames": 224
+    },
+    "Base.Chef_Serve2": {
+      "curves": 530,
+      "frames": 224
+    },
+    "Base.Seeker_Idle": {
+      "curves": 780,
+      "frames": 151
+    },
+    "Base.Seeker_Walk": {
+      "curves": 780,
+      "frames": 29
+    },
+    "Base.Seeker_Run": {
+      "curves": 780,
+      "frames": 26
+    },
+    "Base.Seeker_Crouch": {
+      "curves": 780,
+      "frames": 39
+    },
+    "Base.Seeker_Jump": {
+      "curves": 780,
+      "frames": 66
+    },
+    "Base.Seeker_Sit": {
+      "curves": 780,
+      "frames": 36
+    },
+    "Base.Seeker_Seated": {
+      "curves": 780,
+      "frames": 163
+    },
+    "Base.Seeker_Stand": {
+      "curves": 780,
+      "frames": 33
+    },
+    "Base.Seeker_Carry": {
+      "curves": 780,
+      "frames": 110
+    }
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "Hall.Floor": [
+    "Hall",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Hall.Roof": [
+    "Hall",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Hall.Sconces": [
+    "Hall",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Stairs.WallLights": [
+    "Stairs",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Vault.Flags": [
+    "Vault",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Vault.Walls": [
+    "Vault",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Vault.Arch": [
+    "Vault",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Vault.Trusses": [
+    "Vault",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Vault.Sconces": [
+    "Vault",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "ChairL.Seat3": [
+    "ChairL",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "ChairR.Seat4": [
+    "ChairR",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Sofa.Seat0": [
+    "Sofa",
+    [
+      -0.8,
+      0,
+      0
+    ],
+    0
+  ],
+  "Sofa.Seat1": [
+    "Sofa",
+    [
+      0.0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Sofa.Seat2": [
+    "Sofa",
+    [
+      0.8,
+      0,
+      0
+    ],
+    0
+  ],
+  "Hearth.Wick-1": [
+    "Hearth",
+    [
+      -1.592,
+      -0.35,
+      2.629
+    ],
+    0
+  ],
+  "Hearth.Wick1": [
+    "Hearth",
+    [
+      1.592,
+      -0.35,
+      2.629
+    ],
+    0
+  ],
+  "Hearth.Fire0": [
+    "Hearth",
+    [
+      -0.745,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire1": [
+    "Hearth",
+    [
+      -0.44699999999999995,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire2": [
+    "Hearth",
+    [
+      -0.149,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire3": [
+    "Hearth",
+    [
+      0.149,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire4": [
+    "Hearth",
+    [
+      0.44699999999999995,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire5": [
+    "Hearth",
+    [
+      0.745,
+      -0.143,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire6": [
+    "Hearth",
+    [
+      -0.524,
+      -0.41,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire7": [
+    "Hearth",
+    [
+      -0.262,
+      -0.41,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire8": [
+    "Hearth",
+    [
+      0.0,
+      -0.41,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire9": [
+    "Hearth",
+    [
+      0.262,
+      -0.41,
+      0.35
+    ],
+    0
+  ],
+  "Hearth.Fire10": [
+    "Hearth",
+    [
+      0.524,
+      -0.41,
+      0.35
+    ],
+    0
+  ],
+  "Closet.Carcass": [
+    "Closet",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Closet.Carcass.EyeL": [
+    "Closet.Carcass",
+    [
+      -0.395,
+      -0.642,
+      2.56
+    ],
+    0
+  ],
+  "Closet.Carcass.EyeL.Iris": [
+    "Closet.Carcass.EyeL",
+    [
+      0,
+      -0.115,
+      0
+    ],
+    0
+  ],
+  "Closet.Carcass.DoorL": [
+    "Closet.Carcass",
+    [
+      -0.755,
+      -0.532,
+      0.346
+    ],
+    0
+  ],
+  "Closet.Carcass.DoorL.Ring": [
+    "Closet.Carcass.DoorL",
+    [
+      0.565,
+      -0.193,
+      0.74
+    ],
+    0
+  ],
+  "Closet.Carcass.EyeR": [
+    "Closet.Carcass",
+    [
+      0.395,
+      -0.642,
+      2.56
+    ],
+    0
+  ],
+  "Closet.Carcass.EyeR.Iris": [
+    "Closet.Carcass.EyeR",
+    [
+      0,
+      -0.115,
+      0
+    ],
+    0
+  ],
+  "Closet.Carcass.DoorR": [
+    "Closet.Carcass",
+    [
+      0.755,
+      -0.532,
+      0.346
+    ],
+    0
+  ],
+  "Closet.Carcass.DoorR.Ring": [
+    "Closet.Carcass.DoorR",
+    [
+      -0.565,
+      -0.193,
+      0.74
+    ],
+    0
+  ],
+  "Closet.Carcass.Funnel": [
+    "Closet.Carcass",
+    [
+      0,
+      0.112,
+      1.319
+    ],
+    0
+  ],
+  "Closet.Carcass.Tongue": [
+    "Closet.Carcass",
+    [
+      0,
+      -0.14,
+      0.696
+    ],
+    0
+  ],
+  "Arcade.Needle": [
+    "Arcade",
+    [
+      -0.25,
+      -0.467,
+      1.135
+    ],
+    0
+  ],
+  "Arcade.Drawer": [
+    "Arcade",
+    [
+      0.232,
+      -0.406,
+      1.101
+    ],
+    0
+  ],
+  "Lift.Entrance": [
+    "Lift",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Lift.Entrance.GearL": [
+    "Lift.Entrance",
+    [
+      -1.54,
+      -0.381,
+      3.466
+    ],
+    0
+  ],
+  "Lift.Entrance.EyeL": [
+    "Lift.Entrance",
+    [
+      -1.54,
+      -0.522,
+      3.47
+    ],
+    0
+  ],
+  "Lift.Entrance.EyeL.Iris": [
+    "Lift.Entrance.EyeL",
+    [
+      0,
+      -0.16,
+      0
+    ],
+    0
+  ],
+  "Lift.Entrance.GateL": [
+    "Lift.Entrance",
+    [
+      -1.53,
+      -0.201,
+      0
+    ],
+    0
+  ],
+  "Lift.Entrance.GearR": [
+    "Lift.Entrance",
+    [
+      1.54,
+      -0.381,
+      3.466
+    ],
+    0
+  ],
+  "Lift.Entrance.EyeR": [
+    "Lift.Entrance",
+    [
+      1.54,
+      -0.522,
+      3.47
+    ],
+    0
+  ],
+  "Lift.Entrance.EyeR.Iris": [
+    "Lift.Entrance.EyeR",
+    [
+      0,
+      -0.16,
+      0
+    ],
+    0
+  ],
+  "Lift.Entrance.GateR": [
+    "Lift.Entrance",
+    [
+      1.53,
+      -0.201,
+      0
+    ],
+    0
+  ],
+  "Lift.Entrance.Button": [
+    "Lift.Entrance",
+    [
+      1.493,
+      0.35,
+      1.281
+    ],
+    3.141592653589793
+  ],
+  "Lift.Cabin": [
+    "Lift",
+    [
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "Soup.Tag0": [
+    "Soup",
+    [
+      -0.8,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Soup.Tag1": [
+    "Soup",
+    [
+      0,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Soup.Tag2": [
+    "Soup",
+    [
+      0.8,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag0": [
+    "Vials",
+    [
+      -2.46,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag1": [
+    "Vials",
+    [
+      -2,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag2": [
+    "Vials",
+    [
+      -1.54,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag3": [
+    "Vials",
+    [
+      -1.08,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag4": [
+    "Vials",
+    [
+      -0.62,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag5": [
+    "Vials",
+    [
+      -0.04,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag6": [
+    "Vials",
+    [
+      0.42,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag7": [
+    "Vials",
+    [
+      0.88,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag8": [
+    "Vials",
+    [
+      1.34,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag9": [
+    "Vials",
+    [
+      1.8,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Vials.Tag10": [
+    "Vials",
+    [
+      2.4,
+      -0.577,
+      0.869
+    ],
+    0
+  ],
+  "Pot.Ladle": [
+    "Pot",
+    [
+      0.238,
+      0.101,
+      1.104
+    ],
+    0
+  ],
+  "Chest.Lid": [
+    "Chest",
+    [
+      0,
+      0.648,
+      0.854
+    ],
+    0
+  ],
+  "Chest.Lid.Clasp-1": [
+    "Chest.Lid",
+    [
+      -0.902,
+      -1.37,
+      0.102
+    ],
+    0
+  ],
+  "Chest.Lid.Clasp1": [
+    "Chest.Lid",
+    [
+      0.902,
+      -1.37,
+      0.102
+    ],
+    0
+  ],
+  "Chest.Core": [
+    "Chest",
+    [
+      0,
+      0,
+      0.245
+    ],
+    0
+  ],
+  "Small.Piston": [
+    "Small",
+    [
+      0,
+      0,
+      0.9
+    ],
+    0
+  ],
+  "Small.Lever": [
+    "Small",
+    [
+      0.7,
+      -0.159,
+      0.68
+    ],
+    0
+  ],
+  "Small.Board": [
+    "Small",
+    [
+      0.472,
+      -0.504,
+      0.211
+    ],
+    0
+  ],
+  "Small.Board.Reel0": [
+    "Small.Board",
+    [
+      -0.061,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Small.Board.Reel1": [
+    "Small.Board",
+    [
+      0.010999999999999996,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Small.Board.Reel2": [
+    "Small.Board",
+    [
+      0.08299999999999999,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Small.Board.Reel3": [
+    "Small.Board",
+    [
+      0.15499999999999997,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Large.Piston": [
+    "Large",
+    [
+      0,
+      0,
+      0.91
+    ],
+    0
+  ],
+  "Large.Lever": [
+    "Large",
+    [
+      1.19,
+      -0.159,
+      0.71
+    ],
+    0
+  ],
+  "Large.Board": [
+    "Large",
+    [
+      0.63,
+      -0.504,
+      0.211
+    ],
+    0
+  ],
+  "Large.Board.Reel0": [
+    "Large.Board",
+    [
+      -0.061,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Large.Board.Reel1": [
+    "Large.Board",
+    [
+      0.010999999999999996,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Large.Board.Reel2": [
+    "Large.Board",
+    [
+      0.08299999999999999,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Large.Board.Reel3": [
+    "Large.Board",
+    [
+      0.15499999999999997,
+      -0.092,
+      0
+    ],
+    0
+  ],
+  "Forge.Bath": [
+    "Forge",
+    [
+      -0.952,
+      0,
+      0.852
+    ],
+    0
+  ],
+  "Forge.Hammer": [
+    "Forge",
+    [
+      1.821,
+      -0.276,
+      1.139
+    ],
+    0
+  ],
+  "Forge.Odds": [
+    "Forge",
+    [
+      1.5,
+      0.374,
+      2.185
+    ],
+    0
+  ]
+}
