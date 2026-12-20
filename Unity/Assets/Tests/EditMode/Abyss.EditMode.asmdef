@@ -1,0 +1,8 @@
+{
+  "name": "Abyss.EditMode",
+  "rootNamespace": "Abyss.Tests",
+  "references": ["Abyss.Core", "Abyss.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

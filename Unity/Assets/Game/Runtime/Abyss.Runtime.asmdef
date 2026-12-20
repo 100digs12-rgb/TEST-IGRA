@@ -1,0 +1,16 @@
+{
+  "name": "Abyss.Runtime",
+  "rootNamespace": "Abyss",
+  "references": [
+    "Abyss.Core",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.Netcode.Runtime",
+    "Unity.Networking.Transport",
+    "Unity.Collections",
+    "Unity.Mathematics",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": false
+}

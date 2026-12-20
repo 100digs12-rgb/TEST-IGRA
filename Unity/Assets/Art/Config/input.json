@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "forward": "W",
+    "back": "S",
+    "left": "A",
+    "right": "D",
+    "interact": "E",
+    "jump": "SPACE",
+    "sprint": "SHIFT",
+    "duck": "CTRL",
+    "camera": "V",
+    "home": "R",
+    "slot0": "ONE",
+    "slot1": "TWO",
+    "slot2": "THREE",
+    "gem0": "FOUR",
+    "gem1": "FIVE",
+    "gem2": "SIX",
+    "gem3": "SEVEN",
+    "attack": "LEFTMOUSE",
+    "use": "RIGHTMOUSE",
+    "drop": "G",
+    "panel": "F1",
+    "save": "F5",
+    "load": "F9",
+    "close": "ESC"
+  },
+  "sensitivity": 0.0028,
+  "sprint_toggle": false,
+  "duck_toggle": false,
+  "volume": [0.43, 0.76, 0.56]
+}

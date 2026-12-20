@@ -1,0 +1,719 @@
+{
+  "models": [
+    {
+      "key": "Mouse",
+      "title": "Щёлка",
+      "ref": "Фабрика-игрушек/Монстры/Щёлка",
+      "description": "Стёганый корпус, шов по спинке, латки по бокам, два зуба, пружинки и отдельные чашечки ушей. Высота 45 см до верха ключа.",
+      "motion": "Ключ заводится и делает два щелчка перед укусом. В прыжке лапы распрямлены, при промахе тело переворачивается.",
+      "test": "Проверить уши на звук, распрямление четырёх пружин, переворот и возвращение на опоры.",
+      "bounds": [
+        [
+          -0.2362,
+          -0.327,
+          -0.0
+        ],
+        [
+          0.2608,
+          0.3373,
+          0.4489
+        ]
+      ],
+      "triangles": 8604,
+      "pivots": [
+        "Mouse",
+        "Mouse.Back",
+        "Mouse.Back.Key",
+        "Mouse.Back.Ear0",
+        "Mouse.Back.Leg0",
+        "Mouse.Back.Leg0.Foot",
+        "Mouse.Back.Leg2",
+        "Mouse.Back.Leg2.Foot",
+        "Mouse.Back.Ear1",
+        "Mouse.Back.Leg1",
+        "Mouse.Back.Leg1.Foot",
+        "Mouse.Back.Leg3",
+        "Mouse.Back.Leg3.Foot",
+        "Mouse.Back.Tail"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Back",
+        "J.Back.Key",
+        "J.Back.Ear0",
+        "J.Back.Leg0",
+        "J.Back.Leg0.Foot",
+        "J.Back.Leg2",
+        "J.Back.Leg2.Foot",
+        "J.Back.Ear1",
+        "J.Back.Leg1",
+        "J.Back.Leg1.Foot",
+        "J.Back.Leg3",
+        "J.Back.Leg3.Foot",
+        "J.Back.Tail"
+      ]
+    },
+    {
+      "key": "Drummer",
+      "title": "Грохотун",
+      "ref": "Фабрика-игрушек/Монстры/Грохотун",
+      "description": "Игрушечный солдатик с кивером, жестяным барабаном, латунными обручами и зигзагом из ткани. Пружина видна через прямоугольное окно.",
+      "motion": "Марш на шарнирных ботинках, наклон, работа нижней челюсти и обеих палочек в ритме тревоги. Высота 1,45 м.",
+      "test": "Проверить синхронный взмах, касание пола и попадание в пружину сзади.",
+      "bounds": [
+        [
+          -0.503,
+          -0.5135,
+          0.0
+        ],
+        [
+          0.503,
+          0.3602,
+          1.4474
+        ]
+      ],
+      "triangles": 12114,
+      "pivots": [
+        "Drummer",
+        "Drummer.Boot0",
+        "Drummer.Boot1",
+        "Drummer.Kettle",
+        "Drummer.Kettle.Arm0",
+        "Drummer.Kettle.Arm0.Elbow",
+        "Drummer.Kettle.Arm0.Elbow.Stick",
+        "Drummer.Kettle.Arm1",
+        "Drummer.Kettle.Arm1.Elbow",
+        "Drummer.Kettle.Arm1.Elbow.Stick",
+        "Drummer.Kettle.Head",
+        "Drummer.Kettle.Head.Jaw"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Boot0",
+        "J.Boot1",
+        "J.Kettle",
+        "J.Kettle.Arm0",
+        "J.Kettle.Arm0.Elbow",
+        "J.Kettle.Arm0.Elbow.Stick",
+        "J.Kettle.Arm1",
+        "J.Kettle.Arm1.Elbow",
+        "J.Kettle.Arm1.Elbow.Stick",
+        "J.Kettle.Head",
+        "J.Kettle.Head.Jaw"
+      ]
+    },
+    {
+      "key": "Jester",
+      "title": "Сюрпризник",
+      "ref": "Фабрика-игрушек/Монстры/Сюрпризник",
+      "description": "Потёртая музыкальная шкатулка с тремя ромбами. Клоун с полотняным воротником, рукавами на выдвижных стержнях и бубенцами на колпаке.",
+      "motion": "Два состояния роста. Закрытая крышка на уровне 90 см. Раскрытый клоун достигает 2,6 м. Есть раздельное управление зацепом и хлопком.",
+      "test": "Проверить крышку, вращение рукоятки, обхват, длину захвата, доступ к пружине и погружение при гибели.",
+      "bounds": [
+        [
+          -0.8503,
+          -0.4601,
+          -0.0
+        ],
+        [
+          0.8503,
+          0.7041,
+          2.5949
+        ]
+      ],
+      "triangles": 14924,
+      "pivots": [
+        "Jester",
+        "Jester.Wheel0",
+        "Jester.Wheel1",
+        "Jester.Wheel2",
+        "Jester.Wheel3",
+        "Jester.Crank",
+        "Jester.Cover",
+        "Jester.Spring",
+        "Jester.Upper0",
+        "Jester.Lower0",
+        "Jester.Palm0",
+        "Jester.Palm0.Digit0",
+        "Jester.Palm0.Digit1",
+        "Jester.Palm0.Digit2",
+        "Jester.Palm0.Thumb",
+        "Jester.Upper1",
+        "Jester.Lower1",
+        "Jester.Palm1",
+        "Jester.Palm1.Digit0",
+        "Jester.Palm1.Digit1",
+        "Jester.Palm1.Digit2",
+        "Jester.Palm1.Thumb",
+        "Jester.Torso",
+        "Jester.Torso.Face",
+        "Jester.Torso.Face.Chin",
+        "Jester.Torso.Face.Cap0",
+        "Jester.Torso.Face.Cap0.Bell",
+        "Jester.Torso.Face.Cap1",
+        "Jester.Torso.Face.Cap1.Bell"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Wheel0",
+        "J.Wheel1",
+        "J.Wheel2",
+        "J.Wheel3",
+        "J.Crank",
+        "J.Cover",
+        "J.Spring",
+        "J.Upper0",
+        "J.Lower0",
+        "J.Palm0",
+        "J.Palm0.Digit0",
+        "J.Palm0.Digit1",
+        "J.Palm0.Digit2",
+        "J.Palm0.Thumb",
+        "J.Upper1",
+        "J.Lower1",
+        "J.Palm1",
+        "J.Palm1.Digit0",
+        "J.Palm1.Digit1",
+        "J.Palm1.Digit2",
+        "J.Palm1.Thumb",
+        "J.Torso",
+        "J.Torso.Face",
+        "J.Torso.Face.Chin",
+        "J.Torso.Face.Cap0",
+        "J.Torso.Face.Cap0.Bell",
+        "J.Torso.Face.Cap1",
+        "J.Torso.Face.Cap1.Bell"
+      ]
+    },
+    {
+      "key": "Prize",
+      "title": "Сундук с призраком",
+      "ref": "Сундуки-вариант-4",
+      "description": "Четвёртый вариант. Изогнутые стенки, золотые завитки, резной череп, два клыка и голубой призрак. Редкость меняет огни глазниц, щель и замочную скважину.",
+      "motion": "Отдельные оси крышки, замка и свечения. Подскок, раскрытие и две версии исчезновения.",
+      "test": "Проверить видимость ключа, положение индикатора и подсветку предмета при открытии.",
+      "bounds": [
+        [
+          -0.7116,
+          -0.5884,
+          0.0
+        ],
+        [
+          0.7116,
+          0.5227,
+          1.2719
+        ]
+      ],
+      "triangles": 9788,
+      "pivots": [
+        "Prize",
+        "Prize.Clasp",
+        "Prize.Cover",
+        "Prize.Shine"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Clasp",
+        "J.Cover",
+        "J.Shine"
+      ]
+    }
+  ],
+  "pivots": {
+    "Mouse.Back": [
+      "Mouse",
+      [
+        0,
+        0,
+        0.174
+      ],
+      0
+    ],
+    "Mouse.Back.Key": [
+      "Mouse.Back",
+      [
+        0,
+        0.042,
+        0.176
+      ],
+      0
+    ],
+    "Mouse.Back.Ear0": [
+      "Mouse.Back",
+      [
+        -0.114,
+        -0.115,
+        0.091
+      ],
+      0
+    ],
+    "Mouse.Back.Leg0": [
+      "Mouse.Back",
+      [
+        -0.093,
+        -0.137,
+        -0.079
+      ],
+      0
+    ],
+    "Mouse.Back.Leg0.Foot": [
+      "Mouse.Back.Leg0",
+      [
+        -0.014,
+        -0.009,
+        -0.061
+      ],
+      0
+    ],
+    "Mouse.Back.Leg2": [
+      "Mouse.Back",
+      [
+        -0.115,
+        0.109,
+        -0.079
+      ],
+      0
+    ],
+    "Mouse.Back.Leg2.Foot": [
+      "Mouse.Back.Leg2",
+      [
+        -0.014,
+        -0.009,
+        -0.061
+      ],
+      0
+    ],
+    "Mouse.Back.Ear1": [
+      "Mouse.Back",
+      [
+        0.114,
+        -0.115,
+        0.091
+      ],
+      0
+    ],
+    "Mouse.Back.Leg1": [
+      "Mouse.Back",
+      [
+        0.093,
+        -0.137,
+        -0.079
+      ],
+      0
+    ],
+    "Mouse.Back.Leg1.Foot": [
+      "Mouse.Back.Leg1",
+      [
+        0.014,
+        -0.009,
+        -0.061
+      ],
+      0
+    ],
+    "Mouse.Back.Leg3": [
+      "Mouse.Back",
+      [
+        0.115,
+        0.109,
+        -0.079
+      ],
+      0
+    ],
+    "Mouse.Back.Leg3.Foot": [
+      "Mouse.Back.Leg3",
+      [
+        0.014,
+        -0.009,
+        -0.061
+      ],
+      0
+    ],
+    "Mouse.Back.Tail": [
+      "Mouse.Back",
+      [
+        0,
+        0.229,
+        -0.031
+      ],
+      0
+    ],
+    "Drummer.Boot0": [
+      "Drummer",
+      [
+        -0.124,
+        0,
+        0.311
+      ],
+      0
+    ],
+    "Drummer.Boot1": [
+      "Drummer",
+      [
+        0.124,
+        0,
+        0.311
+      ],
+      0
+    ],
+    "Drummer.Kettle": [
+      "Drummer",
+      [
+        0,
+        0,
+        0.541
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm0": [
+      "Drummer.Kettle",
+      [
+        -0.298,
+        0.002,
+        0.091
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm0.Elbow": [
+      "Drummer.Kettle.Arm0",
+      [
+        -0.119,
+        -0.042,
+        -0.144
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm0.Elbow.Stick": [
+      "Drummer.Kettle.Arm0.Elbow",
+      [
+        -0.018,
+        -0.071,
+        -0.154
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm1": [
+      "Drummer.Kettle",
+      [
+        0.298,
+        0.002,
+        0.091
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm1.Elbow": [
+      "Drummer.Kettle.Arm1",
+      [
+        0.119,
+        -0.042,
+        -0.144
+      ],
+      0
+    ],
+    "Drummer.Kettle.Arm1.Elbow.Stick": [
+      "Drummer.Kettle.Arm1.Elbow",
+      [
+        0.018,
+        -0.071,
+        -0.154
+      ],
+      0
+    ],
+    "Drummer.Kettle.Head": [
+      "Drummer.Kettle",
+      [
+        0,
+        0.031,
+        0.318
+      ],
+      0
+    ],
+    "Drummer.Kettle.Head.Jaw": [
+      "Drummer.Kettle.Head",
+      [
+        0,
+        -0.011,
+        0.052
+      ],
+      0
+    ],
+    "Jester.Wheel0": [
+      "Jester",
+      [
+        -0.283,
+        0.337,
+        0.1216
+      ],
+      0
+    ],
+    "Jester.Wheel1": [
+      "Jester",
+      [
+        0.283,
+        0.337,
+        0.1216
+      ],
+      0
+    ],
+    "Jester.Wheel2": [
+      "Jester",
+      [
+        -0.283,
+        -0.337,
+        0.1216
+      ],
+      0
+    ],
+    "Jester.Wheel3": [
+      "Jester",
+      [
+        0.283,
+        -0.337,
+        0.1216
+      ],
+      0
+    ],
+    "Jester.Crank": [
+      "Jester",
+      [
+        0.446,
+        0.069,
+        0.616
+      ],
+      0
+    ],
+    "Jester.Cover": [
+      "Jester",
+      [
+        0,
+        0.369,
+        0.833
+      ],
+      0
+    ],
+    "Jester.Spring": [
+      "Jester",
+      [
+        0,
+        0,
+        0.792
+      ],
+      0
+    ],
+    "Jester.Upper0": [
+      "Jester",
+      [
+        -0.324,
+        0,
+        1.731
+      ],
+      0
+    ],
+    "Jester.Lower0": [
+      "Jester",
+      [
+        -0.701,
+        0,
+        1.731
+      ],
+      0
+    ],
+    "Jester.Palm0": [
+      "Jester",
+      [
+        -0.701,
+        0,
+        1.37
+      ],
+      0
+    ],
+    "Jester.Palm0.Digit0": [
+      "Jester.Palm0",
+      [
+        0.088,
+        -0.062,
+        -0.222
+      ],
+      0
+    ],
+    "Jester.Palm0.Digit1": [
+      "Jester.Palm0",
+      [
+        0.0,
+        -0.062,
+        -0.247
+      ],
+      0
+    ],
+    "Jester.Palm0.Digit2": [
+      "Jester.Palm0",
+      [
+        -0.088,
+        -0.062,
+        -0.222
+      ],
+      0
+    ],
+    "Jester.Palm0.Thumb": [
+      "Jester.Palm0",
+      [
+        0.109,
+        -0.054,
+        -0.138
+      ],
+      0
+    ],
+    "Jester.Upper1": [
+      "Jester",
+      [
+        0.324,
+        0,
+        1.731
+      ],
+      0
+    ],
+    "Jester.Lower1": [
+      "Jester",
+      [
+        0.701,
+        0,
+        1.731
+      ],
+      0
+    ],
+    "Jester.Palm1": [
+      "Jester",
+      [
+        0.701,
+        0,
+        1.37
+      ],
+      0
+    ],
+    "Jester.Palm1.Digit0": [
+      "Jester.Palm1",
+      [
+        -0.088,
+        -0.062,
+        -0.222
+      ],
+      0
+    ],
+    "Jester.Palm1.Digit1": [
+      "Jester.Palm1",
+      [
+        0.0,
+        -0.062,
+        -0.247
+      ],
+      0
+    ],
+    "Jester.Palm1.Digit2": [
+      "Jester.Palm1",
+      [
+        0.088,
+        -0.062,
+        -0.222
+      ],
+      0
+    ],
+    "Jester.Palm1.Thumb": [
+      "Jester.Palm1",
+      [
+        -0.109,
+        -0.054,
+        -0.138
+      ],
+      0
+    ],
+    "Jester.Torso": [
+      "Jester",
+      [
+        0,
+        0,
+        1.566
+      ],
+      0
+    ],
+    "Jester.Torso.Face": [
+      "Jester.Torso",
+      [
+        0,
+        -0.04,
+        0.532
+      ],
+      0
+    ],
+    "Jester.Torso.Face.Chin": [
+      "Jester.Torso.Face",
+      [
+        0,
+        -0.002,
+        -0.109
+      ],
+      0
+    ],
+    "Jester.Torso.Face.Cap0": [
+      "Jester.Torso.Face",
+      [
+        -0.125,
+        0.023,
+        0.187
+      ],
+      0
+    ],
+    "Jester.Torso.Face.Cap0.Bell": [
+      "Jester.Torso.Face.Cap0",
+      [
+        -0.45,
+        -0.048,
+        -0.097
+      ],
+      0
+    ],
+    "Jester.Torso.Face.Cap1": [
+      "Jester.Torso.Face",
+      [
+        0.125,
+        0.023,
+        0.187
+      ],
+      0
+    ],
+    "Jester.Torso.Face.Cap1.Bell": [
+      "Jester.Torso.Face.Cap1",
+      [
+        0.45,
+        -0.048,
+        -0.097
+      ],
+      0
+    ],
+    "Prize.Clasp": [
+      "Prize",
+      [
+        0,
+        -0.483,
+        0.69
+      ],
+      0
+    ],
+    "Prize.Cover": [
+      "Prize",
+      [
+        0,
+        0.421,
+        0.714
+      ],
+      0
+    ],
+    "Prize.Shine": [
+      "Prize",
+      [
+        0,
+        0,
+        0.421
+      ],
+      0
+    ]
+  }
+}

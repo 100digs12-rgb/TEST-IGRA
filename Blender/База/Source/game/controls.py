@@ -188,6 +188,7 @@ class Controller:
             elif code in ('save','load') and self.menu=='panel':self.checkpoint(code)
             return
         if code is None:return
+        if self.game.practice and code=='attack':self.keys.add(code)
         if code in ('save','load'):
             self.checkpoint(code)
             return

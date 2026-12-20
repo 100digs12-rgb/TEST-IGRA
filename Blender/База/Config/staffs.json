@@ -1,0 +1,24 @@
+{
+  "rarities": ["Обычный", "Редкий", "Эпический", "Легендарный"],
+  "power": [20, 30, 45, 80],
+  "interval_s": [1.2, 1, 0.8, 0.6],
+  "growth": 0.02,
+  "levels": [1, 10, 20, 30],
+  "windup_fraction": 0.25,
+  "ultimate_s": 0.5,
+  "starter": {"damage": 12, "interval_s": 1.2, "range_m": 14},
+  "schools": {
+    "fire": {"name": "Огонь", "ultimate": "Пекло", "direct": 1, "burst": 4,
+      "radius_m": 3, "wave_m": 6, "wave": 0.4, "push_m": {"light": 3, "medium": 1.5, "heavy": 0.3},
+      "tick": [0.2, 0.3], "ticks": 3},
+    "frost": {"name": "Заморозка", "ultimate": "Ледяной круг", "direct": 1, "burst": 2,
+      "radius_m": 4, "slow": 0.35, "slow_s": 2, "freeze_s": 5, "immune_s": 10, "hits": 3, "boss_slow": 0.15},
+    "poison": {"name": "Яд", "ultimate": "Чёрная спора", "direct": 1, "burst": 3,
+      "radius_m": 4, "tick": [0.15, 0.25], "ticks": 5, "cap": 3},
+    "rage": {"name": "Ярость", "ultimate": "Разлом", "direct": 1.6, "trained": 1.75, "master": 1.9, "burst": 8, "radius_m": 0},
+    "heal": {"name": "Лечение", "ultimate": "Духи исцеления", "direct": [0.3, 0.4, 0.5, 0.6],
+      "flat": [3, 5, 7, 10], "percent": [0.02, 0.03, 0.04, 0.05], "drain": [0.1, 0.15, 0.2, 0.3],
+      "extra": [2, 4, 6, 8], "radius_m": [10, 15, 20, 30], "spirit": [0.05, 0.07, 0.09, 0.12],
+      "bonus_m": [2, 4], "channel_s": 2, "speed_m_s": [5, 25], "accel_s": 0.5, "brake_m": 1}
+  }
+}

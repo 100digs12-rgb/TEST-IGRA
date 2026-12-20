@@ -22,3 +22,25 @@ Desktop.ini
 .env.*
 *.pem
 *.key
+
+# Самостоятельная версия для Windows
+/Unity/[Ll]ibrary/
+/Unity/[Tt]emp/
+/Unity/[Oo]bj/
+/Unity/[Ll]ogs/
+/Unity/UserSettings/
+/Unity/.vs/
+/Unity/*.csproj
+/Unity/*.sln*
+/Unity/MemoryCaptures/
+/Unity/Recordings/
+/Builds/*
+!/Builds/Windows/
+/Builds/Windows/*
+!/Builds/Windows/Test-1.0/
+/Builds/Windows/Test-1.0/*DoNotShip*/
+/Builds/Windows/Test-1.0/*DontShip*/
+/Builds/Windows/Test-1.0/*.pdb
+/QA/Work/
+/QA/**/bin/
+/QA/**/obj/

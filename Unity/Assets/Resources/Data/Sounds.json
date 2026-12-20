@@ -1,0 +1,352 @@
+{
+  "sample_rate": 48000,
+  "buses": [
+    "Окружение",
+    "Эффекты",
+    "Интерфейс"
+  ],
+  "reference_m": 1.75,
+  "loops": {
+    "fire": [
+      "Hearth",
+      0,
+      -0.418,
+      0.541
+    ],
+    "pot": [
+      "Pot",
+      0,
+      0,
+      1.05
+    ],
+    "room": null,
+    "lift": [
+      "Lift",
+      0,
+      0,
+      3.52
+    ]
+  },
+  "events": {
+    "closet": {
+      "wav": "Approved/Живой-гардероб-v2.wav",
+      "bus": 1,
+      "gain": 0.82,
+      "radius_m": 14,
+      "pitch_variation": 0,
+      "approved": true
+    },
+    "refuse": {
+      "wav": "Approved/Нехватка-дублонов.wav",
+      "bus": 2,
+      "gain": 0.78,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": true
+    },
+    "crushBlank": {
+      "wav": "Approved/10-Оружие.wav",
+      "bus": 1,
+      "gain": 0.85,
+      "radius_m": 13,
+      "pitch_variation": 0,
+      "approved": true
+    },
+    "fire": {
+      "wav": "Test/fire.wav",
+      "bus": 0,
+      "gain": 0.76,
+      "radius_m": 12,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "pot": {
+      "wav": "Test/pot.wav",
+      "bus": 0,
+      "gain": 0.7,
+      "radius_m": 7,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "room": {
+      "wav": "Test/room.wav",
+      "bus": 0,
+      "gain": 0.37,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "lift": {
+      "wav": "Test/lift.wav",
+      "bus": 0,
+      "gain": 0.5,
+      "radius_m": 7,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "stepWood": {
+      "wav": "Test/stepWood.wav",
+      "bus": 1,
+      "gain": 0.49,
+      "radius_m": 0,
+      "pitch_variation": 0.091,
+      "approved": false
+    },
+    "stepStone": {
+      "wav": "Test/stepStone.wav",
+      "bus": 1,
+      "gain": 0.52,
+      "radius_m": 0,
+      "pitch_variation": 0.088,
+      "approved": false
+    },
+    "seat": {
+      "wav": "Test/seat.wav",
+      "bus": 1,
+      "gain": 0.66,
+      "radius_m": 7,
+      "pitch_variation": 0.038,
+      "approved": false
+    },
+    "pickup": {
+      "wav": "Test/pickup.wav",
+      "bus": 1,
+      "gain": 0.51,
+      "radius_m": 0,
+      "pitch_variation": 0.064,
+      "approved": false
+    },
+    "land_item": {
+      "wav": "Test/land_item.wav",
+      "bus": 1,
+      "gain": 0.61,
+      "radius_m": 6,
+      "pitch_variation": 0.116,
+      "approved": false
+    },
+    "place": {
+      "wav": "Test/place.wav",
+      "bus": 1,
+      "gain": 0.63,
+      "radius_m": 7,
+      "pitch_variation": 0.05,
+      "approved": false
+    },
+    "release": {
+      "wav": "Test/release.wav",
+      "bus": 1,
+      "gain": 0.48,
+      "radius_m": 8,
+      "pitch_variation": 0.043,
+      "approved": false
+    },
+    "latch": {
+      "wav": "Test/latch.wav",
+      "bus": 1,
+      "gain": 0.64,
+      "radius_m": 8,
+      "pitch_variation": 0.07,
+      "approved": false
+    },
+    "chest": {
+      "wav": "Test/chest.wav",
+      "bus": 1,
+      "gain": 0.71,
+      "radius_m": 9,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "tray": {
+      "wav": "Test/tray.wav",
+      "bus": 1,
+      "gain": 0.612,
+      "radius_m": 7,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "switch": {
+      "wav": "Test/switch.wav",
+      "bus": 1,
+      "gain": 0.69,
+      "radius_m": 8,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "resurrect": {
+      "wav": "Test/resurrect.wav",
+      "bus": 1,
+      "gain": 0.748,
+      "radius_m": 15,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "swing": {
+      "wav": "Test/swing.wav",
+      "bus": 1,
+      "gain": 0.453,
+      "radius_m": 0,
+      "pitch_variation": 0.13,
+      "approved": false
+    },
+    "strike": {
+      "wav": "Test/strike.wav",
+      "bus": 1,
+      "gain": 0.85,
+      "radius_m": 23,
+      "pitch_variation": 0.082,
+      "approved": false
+    },
+    "leverLarge": {
+      "wav": "Test/leverLarge.wav",
+      "bus": 1,
+      "gain": 0.657,
+      "radius_m": 11,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "reel": {
+      "wav": "Test/reel.wav",
+      "bus": 1,
+      "gain": 0.56,
+      "radius_m": 6,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "coins": {
+      "wav": "Test/coins.wav",
+      "bus": 1,
+      "gain": 0.64,
+      "radius_m": 9,
+      "pitch_variation": 0.01,
+      "approved": false
+    },
+    "hammer": {
+      "wav": "Test/hammer.wav",
+      "bus": 1,
+      "gain": 0.78,
+      "radius_m": 11,
+      "pitch_variation": 0.026,
+      "approved": false
+    },
+    "break": {
+      "wav": "Test/break.wav",
+      "bus": 1,
+      "gain": 0.78,
+      "radius_m": 8,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "success": {
+      "wav": "Test/success.wav",
+      "bus": 1,
+      "gain": 0.78,
+      "radius_m": 12,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "steady": {
+      "wav": "Test/steady.wav",
+      "bus": 1,
+      "gain": 0.56,
+      "radius_m": 7,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "bowl": {
+      "wav": "Test/bowl.wav",
+      "bus": 1,
+      "gain": 0.51,
+      "radius_m": 6,
+      "pitch_variation": 0.044,
+      "approved": false
+    },
+    "ladle": {
+      "wav": "Test/ladle.wav",
+      "bus": 1,
+      "gain": 0.596,
+      "radius_m": 6,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "slurp": {
+      "wav": "Test/slurp.wav",
+      "bus": 1,
+      "gain": 0.572,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "gulp": {
+      "wav": "Test/gulp.wav",
+      "bus": 1,
+      "gain": 0.58,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "cork": {
+      "wav": "Test/cork.wav",
+      "bus": 1,
+      "gain": 0.58,
+      "radius_m": 0,
+      "pitch_variation": 0.054,
+      "approved": false
+    },
+    "splash": {
+      "wav": "Test/splash.wav",
+      "bus": 1,
+      "gain": 0.67,
+      "radius_m": 0,
+      "pitch_variation": 0.082,
+      "approved": false
+    },
+    "glass": {
+      "wav": "Test/glass.wav",
+      "bus": 1,
+      "gain": 0.66,
+      "radius_m": 7,
+      "pitch_variation": 0.07,
+      "approved": false
+    },
+    "menu": {
+      "wav": "Test/menu.wav",
+      "bus": 2,
+      "gain": 0.427,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "hover": {
+      "wav": "Test/hover.wav",
+      "bus": 2,
+      "gain": 0.215,
+      "radius_m": 0,
+      "pitch_variation": 0.026,
+      "approved": false
+    },
+    "select": {
+      "wav": "Test/select.wav",
+      "bus": 2,
+      "gain": 0.45,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "purchase": {
+      "wav": "Test/purchase.wav",
+      "bus": 2,
+      "gain": 0.591,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "full": {
+      "wav": "Test/full.wav",
+      "bus": 2,
+      "gain": 0.48,
+      "radius_m": 0,
+      "pitch_variation": 0,
+      "approved": false
+    }
+  }
+}

@@ -1,0 +1,1432 @@
+{
+  "models": [
+    {
+      "key": "Skin1",
+      "title": "Монстрик",
+      "ref": "Скины/Монстрик",
+      "description": "Бирюзовая кожа, большие фиолетовые уши, рога и клыки, оранжевый шарф и завитый хвост.",
+      "motion": "Сборка в Т-позе, раздельные опоры рук, ног и лица. В игре используется общий скелет Искателя с процедурным хватом. Личные цвета на манжетах и дополнительных деталях, рация крепится отдельно.",
+      "test": "Хвост не должен исчезать при повороте. Уши, шарф и рога окружают лицо, не закрывая глаза.",
+      "bounds": [
+        [
+          -0.7306,
+          -0.3354,
+          0.002
+        ],
+        [
+          0.7306,
+          0.3074,
+          2.0183
+        ]
+      ],
+      "triangles": 12450,
+      "pivots": [
+        "Skin1",
+        "Skin1.Hip",
+        "Skin1.Hip.Pouch",
+        "Skin1.Hip.Tail",
+        "Skin1.Chest",
+        "Skin1.Chest.Tie",
+        "Skin1.Chest.ShoulderR",
+        "Skin1.Chest.ShoulderL",
+        "Skin1.Head",
+        "Skin1.Head.Smile",
+        "Skin1.Head.EyeR",
+        "Skin1.Head.EyeL",
+        "Skin1.ArmR",
+        "Skin1.SleeveR",
+        "Skin1.HandR",
+        "Skin1.HandR.Digit0",
+        "Skin1.HandR.Digit1",
+        "Skin1.HandR.Digit2",
+        "Skin1.HandR.Digit3",
+        "Skin1.HandR.Digit4",
+        "Skin1.ThighR",
+        "Skin1.ShinR",
+        "Skin1.BootR",
+        "Skin1.ArmL",
+        "Skin1.SleeveL",
+        "Skin1.HandL",
+        "Skin1.HandL.Digit0",
+        "Skin1.HandL.Digit1",
+        "Skin1.HandL.Digit2",
+        "Skin1.HandL.Digit3",
+        "Skin1.HandL.Digit4",
+        "Skin1.ThighL",
+        "Skin1.ShinL",
+        "Skin1.BootL",
+        "Skin1.Sole"
+      ]
+    },
+    {
+      "key": "Skin2",
+      "title": "Робот",
+      "ref": "Скины/Робот",
+      "description": "Оранжевые закруглённые панели, экран вместо лица, короткая антенна, рёбра шарниров, петли и накладки.",
+      "motion": "Сборка в Т-позе, раздельные опоры рук, ног и лица. В игре используется общий скелет Искателя с процедурным хватом. Личные цвета на манжетах и дополнительных деталях, рация крепится отдельно.",
+      "test": "Проверить сочленения у плеч, амортизаторы, взгляд и моргание на экране.",
+      "bounds": [
+        [
+          -0.7306,
+          -0.3371,
+          0.002
+        ],
+        [
+          0.7306,
+          0.2055,
+          1.961
+        ]
+      ],
+      "triangles": 16540,
+      "pivots": [
+        "Skin2",
+        "Skin2.Hip",
+        "Skin2.Hip.Pouch",
+        "Skin2.Chest",
+        "Skin2.Chest.ShoulderR",
+        "Skin2.Chest.ShoulderL",
+        "Skin2.Head",
+        "Skin2.Head.Whip",
+        "Skin2.Head.Smile",
+        "Skin2.Head.EyeR",
+        "Skin2.Head.EyeL",
+        "Skin2.ArmR",
+        "Skin2.SleeveR",
+        "Skin2.HandR",
+        "Skin2.HandR.Digit0",
+        "Skin2.HandR.Digit1",
+        "Skin2.HandR.Digit2",
+        "Skin2.HandR.Digit3",
+        "Skin2.HandR.Digit4",
+        "Skin2.ThighR",
+        "Skin2.ShinR",
+        "Skin2.BootR",
+        "Skin2.ArmL",
+        "Skin2.SleeveL",
+        "Skin2.HandL",
+        "Skin2.HandL.Digit0",
+        "Skin2.HandL.Digit1",
+        "Skin2.HandL.Digit2",
+        "Skin2.HandL.Digit3",
+        "Skin2.HandL.Digit4",
+        "Skin2.ThighL",
+        "Skin2.ShinL",
+        "Skin2.BootL",
+        "Skin2.Sole"
+      ]
+    },
+    {
+      "key": "Skin3",
+      "title": "Мистическое существо",
+      "ref": "Скины/Мистическое-существо",
+      "description": "Тёмный капюшон с завитком, звёзды и месяцы, светящиеся глаза и кисти. Подкладка замыкает просвет вокруг лица.",
+      "motion": "Сборка в Т-позе, раздельные опоры рук, ног и лица. В игре используется общий скелет Искателя с процедурным хватом. Личные цвета на манжетах и дополнительных деталях, рация крепится отдельно.",
+      "test": "В наклоне видны оба глаза и край капюшона. Проверить подол и движение рукавов.",
+      "bounds": [
+        [
+          -0.7306,
+          -0.319,
+          0.002
+        ],
+        [
+          0.7306,
+          0.2134,
+          2.066
+        ]
+      ],
+      "triangles": 11774,
+      "pivots": [
+        "Skin3",
+        "Skin3.Hip",
+        "Skin3.Hip.Pouch",
+        "Skin3.Chest",
+        "Skin3.Chest.ShoulderR",
+        "Skin3.Chest.ShoulderL",
+        "Skin3.Head",
+        "Skin3.Head.Curl",
+        "Skin3.Head.Smile",
+        "Skin3.Head.EyeR",
+        "Skin3.Head.EyeL",
+        "Skin3.ArmR",
+        "Skin3.SleeveR",
+        "Skin3.HandR",
+        "Skin3.HandR.Digit0",
+        "Skin3.HandR.Digit1",
+        "Skin3.HandR.Digit2",
+        "Skin3.HandR.Digit3",
+        "Skin3.HandR.Digit4",
+        "Skin3.ThighR",
+        "Skin3.ShinR",
+        "Skin3.BootR",
+        "Skin3.ArmL",
+        "Skin3.SleeveL",
+        "Skin3.HandL",
+        "Skin3.HandL.Digit0",
+        "Skin3.HandL.Digit1",
+        "Skin3.HandL.Digit2",
+        "Skin3.HandL.Digit3",
+        "Skin3.HandL.Digit4",
+        "Skin3.ThighL",
+        "Skin3.ShinL",
+        "Skin3.BootL",
+        "Skin3.Sole"
+      ]
+    },
+    {
+      "key": "Skin4",
+      "title": "Король джекпотов",
+      "ref": "Скины/Король-джекпотов",
+      "description": "Золотой череп с изумрудными огнями, ажурный скелет, корона, красная мантия с мехом, пояс и кошель.",
+      "motion": "Сборка в Т-позе, раздельные опоры рук, ног и лица. В игре используется общий скелет Искателя с процедурным хватом. Личные цвета на манжетах и дополнительных деталях, рация крепится отдельно.",
+      "test": "В движении проверить свечение глаз, челюсть, корону, меховой край и призрачные дублоны у кошеля.",
+      "bounds": [
+        [
+          -0.7306,
+          -0.3409,
+          0.002
+        ],
+        [
+          0.7306,
+          0.2551,
+          1.9807
+        ]
+      ],
+      "triangles": 16784,
+      "pivots": [
+        "Skin4",
+        "Skin4.Hip",
+        "Skin4.Hip.Pouch",
+        "Skin4.Chest",
+        "Skin4.Chest.Cape",
+        "Skin4.Chest.ShoulderR",
+        "Skin4.Chest.ShoulderL",
+        "Skin4.Head",
+        "Skin4.Head.Smile",
+        "Skin4.Head.EyeR",
+        "Skin4.Head.EyeL",
+        "Skin4.ArmR",
+        "Skin4.SleeveR",
+        "Skin4.HandR",
+        "Skin4.HandR.Digit0",
+        "Skin4.HandR.Digit1",
+        "Skin4.HandR.Digit2",
+        "Skin4.HandR.Digit3",
+        "Skin4.HandR.Digit4",
+        "Skin4.ThighR",
+        "Skin4.ShinR",
+        "Skin4.BootR",
+        "Skin4.ArmL",
+        "Skin4.SleeveL",
+        "Skin4.HandL",
+        "Skin4.HandL.Digit0",
+        "Skin4.HandL.Digit1",
+        "Skin4.HandL.Digit2",
+        "Skin4.HandL.Digit3",
+        "Skin4.HandL.Digit4",
+        "Skin4.ThighL",
+        "Skin4.ShinL",
+        "Skin4.BootL",
+        "Skin4.Sole"
+      ]
+    }
+  ],
+  "pivots": {
+    "Skin1.Hip": [
+      "Skin1",
+      [
+        0,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin1.Hip.Pouch": [
+      "Skin1.Hip",
+      [
+        0.192,
+        -0.108,
+        0.091
+      ],
+      0
+    ],
+    "Skin1.Hip.Tail": [
+      "Skin1.Hip",
+      [
+        0,
+        0.126,
+        0.039
+      ],
+      0
+    ],
+    "Skin1.Chest": [
+      "Skin1",
+      [
+        0,
+        0,
+        0.94
+      ],
+      0
+    ],
+    "Skin1.Chest.Tie": [
+      "Skin1.Chest",
+      [
+        -0.057,
+        0.144,
+        0.346
+      ],
+      0
+    ],
+    "Skin1.Chest.ShoulderR": [
+      "Skin1.Chest",
+      [
+        -0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin1.Chest.ShoulderL": [
+      "Skin1.Chest",
+      [
+        0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin1.Head": [
+      "Skin1",
+      [
+        0,
+        -0.036,
+        1.32
+      ],
+      0
+    ],
+    "Skin1.Head.Smile": [
+      "Skin1.Head",
+      [
+        0,
+        -0.184,
+        0.091
+      ],
+      0
+    ],
+    "Skin1.Head.EyeR": [
+      "Skin1.Head",
+      [
+        -0.116,
+        -0.252,
+        0.292
+      ],
+      0
+    ],
+    "Skin1.Head.EyeL": [
+      "Skin1.Head",
+      [
+        0.116,
+        -0.252,
+        0.292
+      ],
+      0
+    ],
+    "Skin1.ArmR": [
+      "Skin1",
+      [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.SleeveR": [
+      "Skin1",
+      [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.HandR": [
+      "Skin1",
+      [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.HandR.Digit0": [
+      "Skin1.HandR",
+      [
+        -0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandR.Digit1": [
+      "Skin1.HandR",
+      [
+        -0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandR.Digit2": [
+      "Skin1.HandR",
+      [
+        -0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandR.Digit3": [
+      "Skin1.HandR",
+      [
+        -0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandR.Digit4": [
+      "Skin1.HandR",
+      [
+        -0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin1.ThighR": [
+      "Skin1",
+      [
+        -0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin1.ShinR": [
+      "Skin1",
+      [
+        -0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin1.BootR": [
+      "Skin1",
+      [
+        -0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin1.ArmL": [
+      "Skin1",
+      [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.SleeveL": [
+      "Skin1",
+      [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.HandL": [
+      "Skin1",
+      [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin1.HandL.Digit0": [
+      "Skin1.HandL",
+      [
+        0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandL.Digit1": [
+      "Skin1.HandL",
+      [
+        0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandL.Digit2": [
+      "Skin1.HandL",
+      [
+        0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandL.Digit3": [
+      "Skin1.HandL",
+      [
+        0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin1.HandL.Digit4": [
+      "Skin1.HandL",
+      [
+        0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin1.ThighL": [
+      "Skin1",
+      [
+        0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin1.ShinL": [
+      "Skin1",
+      [
+        0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin1.BootL": [
+      "Skin1",
+      [
+        0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin1.Sole": [
+      "Skin1",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Skin2.Hip": [
+      "Skin2",
+      [
+        0,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin2.Hip.Pouch": [
+      "Skin2.Hip",
+      [
+        0.192,
+        -0.108,
+        0.091
+      ],
+      0
+    ],
+    "Skin2.Chest": [
+      "Skin2",
+      [
+        0,
+        0,
+        0.94
+      ],
+      0
+    ],
+    "Skin2.Chest.ShoulderR": [
+      "Skin2.Chest",
+      [
+        -0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin2.Chest.ShoulderL": [
+      "Skin2.Chest",
+      [
+        0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin2.Head": [
+      "Skin2",
+      [
+        0,
+        -0.036,
+        1.32
+      ],
+      0
+    ],
+    "Skin2.Head.Whip": [
+      "Skin2.Head",
+      [
+        0.079,
+        0,
+        0.436
+      ],
+      0
+    ],
+    "Skin2.Head.Smile": [
+      "Skin2.Head",
+      [
+        0,
+        -0.276,
+        0.179
+      ],
+      0
+    ],
+    "Skin2.Head.EyeR": [
+      "Skin2.Head",
+      [
+        -0.074,
+        -0.279,
+        0.252
+      ],
+      0
+    ],
+    "Skin2.Head.EyeL": [
+      "Skin2.Head",
+      [
+        0.074,
+        -0.279,
+        0.252
+      ],
+      0
+    ],
+    "Skin2.ArmR": [
+      "Skin2",
+      [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.SleeveR": [
+      "Skin2",
+      [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.HandR": [
+      "Skin2",
+      [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.HandR.Digit0": [
+      "Skin2.HandR",
+      [
+        -0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandR.Digit1": [
+      "Skin2.HandR",
+      [
+        -0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandR.Digit2": [
+      "Skin2.HandR",
+      [
+        -0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandR.Digit3": [
+      "Skin2.HandR",
+      [
+        -0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandR.Digit4": [
+      "Skin2.HandR",
+      [
+        -0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin2.ThighR": [
+      "Skin2",
+      [
+        -0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin2.ShinR": [
+      "Skin2",
+      [
+        -0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin2.BootR": [
+      "Skin2",
+      [
+        -0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin2.ArmL": [
+      "Skin2",
+      [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.SleeveL": [
+      "Skin2",
+      [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.HandL": [
+      "Skin2",
+      [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin2.HandL.Digit0": [
+      "Skin2.HandL",
+      [
+        0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandL.Digit1": [
+      "Skin2.HandL",
+      [
+        0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandL.Digit2": [
+      "Skin2.HandL",
+      [
+        0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandL.Digit3": [
+      "Skin2.HandL",
+      [
+        0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin2.HandL.Digit4": [
+      "Skin2.HandL",
+      [
+        0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin2.ThighL": [
+      "Skin2",
+      [
+        0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin2.ShinL": [
+      "Skin2",
+      [
+        0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin2.BootL": [
+      "Skin2",
+      [
+        0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin2.Sole": [
+      "Skin2",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Skin3.Hip": [
+      "Skin3",
+      [
+        0,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin3.Hip.Pouch": [
+      "Skin3.Hip",
+      [
+        0.192,
+        -0.108,
+        0.091
+      ],
+      0
+    ],
+    "Skin3.Chest": [
+      "Skin3",
+      [
+        0,
+        0,
+        0.94
+      ],
+      0
+    ],
+    "Skin3.Chest.ShoulderR": [
+      "Skin3.Chest",
+      [
+        -0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin3.Chest.ShoulderL": [
+      "Skin3.Chest",
+      [
+        0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin3.Head": [
+      "Skin3",
+      [
+        0,
+        -0.036,
+        1.32
+      ],
+      0
+    ],
+    "Skin3.Head.Curl": [
+      "Skin3.Head",
+      [
+        0.092,
+        0.092,
+        0.606
+      ],
+      0
+    ],
+    "Skin3.Head.Smile": [
+      "Skin3.Head",
+      [
+        0,
+        -0.268,
+        0.13
+      ],
+      0
+    ],
+    "Skin3.Head.EyeR": [
+      "Skin3.Head",
+      [
+        -0.078,
+        -0.257,
+        0.242
+      ],
+      0
+    ],
+    "Skin3.Head.EyeL": [
+      "Skin3.Head",
+      [
+        0.078,
+        -0.257,
+        0.242
+      ],
+      0
+    ],
+    "Skin3.ArmR": [
+      "Skin3",
+      [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.SleeveR": [
+      "Skin3",
+      [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.HandR": [
+      "Skin3",
+      [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.HandR.Digit0": [
+      "Skin3.HandR",
+      [
+        -0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandR.Digit1": [
+      "Skin3.HandR",
+      [
+        -0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandR.Digit2": [
+      "Skin3.HandR",
+      [
+        -0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandR.Digit3": [
+      "Skin3.HandR",
+      [
+        -0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandR.Digit4": [
+      "Skin3.HandR",
+      [
+        -0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin3.ThighR": [
+      "Skin3",
+      [
+        -0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin3.ShinR": [
+      "Skin3",
+      [
+        -0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin3.BootR": [
+      "Skin3",
+      [
+        -0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin3.ArmL": [
+      "Skin3",
+      [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.SleeveL": [
+      "Skin3",
+      [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.HandL": [
+      "Skin3",
+      [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin3.HandL.Digit0": [
+      "Skin3.HandL",
+      [
+        0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandL.Digit1": [
+      "Skin3.HandL",
+      [
+        0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandL.Digit2": [
+      "Skin3.HandL",
+      [
+        0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandL.Digit3": [
+      "Skin3.HandL",
+      [
+        0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin3.HandL.Digit4": [
+      "Skin3.HandL",
+      [
+        0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin3.ThighL": [
+      "Skin3",
+      [
+        0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin3.ShinL": [
+      "Skin3",
+      [
+        0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin3.BootL": [
+      "Skin3",
+      [
+        0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin3.Sole": [
+      "Skin3",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Skin4.Hip": [
+      "Skin4",
+      [
+        0,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin4.Hip.Pouch": [
+      "Skin4.Hip",
+      [
+        -0.19,
+        -0.108,
+        0.091
+      ],
+      0
+    ],
+    "Skin4.Chest": [
+      "Skin4",
+      [
+        0,
+        0,
+        0.94
+      ],
+      0
+    ],
+    "Skin4.Chest.Cape": [
+      "Skin4.Chest",
+      [
+        0,
+        0.138,
+        0.324
+      ],
+      0
+    ],
+    "Skin4.Chest.ShoulderR": [
+      "Skin4.Chest",
+      [
+        -0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin4.Chest.ShoulderL": [
+      "Skin4.Chest",
+      [
+        0.14,
+        -0.169,
+        0.277
+      ],
+      0
+    ],
+    "Skin4.Head": [
+      "Skin4",
+      [
+        0,
+        -0.036,
+        1.32
+      ],
+      0
+    ],
+    "Skin4.Head.Smile": [
+      "Skin4.Head",
+      [
+        0,
+        -0.113,
+        0.036
+      ],
+      0
+    ],
+    "Skin4.Head.EyeR": [
+      "Skin4.Head",
+      [
+        -0.106,
+        -0.256,
+        0.246
+      ],
+      0
+    ],
+    "Skin4.Head.EyeL": [
+      "Skin4.Head",
+      [
+        0.106,
+        -0.256,
+        0.246
+      ],
+      0
+    ],
+    "Skin4.ArmR": [
+      "Skin4",
+      [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.SleeveR": [
+      "Skin4",
+      [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.HandR": [
+      "Skin4",
+      [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.HandR.Digit0": [
+      "Skin4.HandR",
+      [
+        -0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandR.Digit1": [
+      "Skin4.HandR",
+      [
+        -0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandR.Digit2": [
+      "Skin4.HandR",
+      [
+        -0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandR.Digit3": [
+      "Skin4.HandR",
+      [
+        -0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandR.Digit4": [
+      "Skin4.HandR",
+      [
+        -0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin4.ThighR": [
+      "Skin4",
+      [
+        -0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin4.ShinR": [
+      "Skin4",
+      [
+        -0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin4.BootR": [
+      "Skin4",
+      [
+        -0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin4.ArmL": [
+      "Skin4",
+      [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.SleeveL": [
+      "Skin4",
+      [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.HandL": [
+      "Skin4",
+      [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      0
+    ],
+    "Skin4.HandL.Digit0": [
+      "Skin4.HandL",
+      [
+        0.091,
+        -0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandL.Digit1": [
+      "Skin4.HandL",
+      [
+        0.091,
+        -0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandL.Digit2": [
+      "Skin4.HandL",
+      [
+        0.091,
+        0.0145,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandL.Digit3": [
+      "Skin4.HandL",
+      [
+        0.091,
+        0.043500000000000004,
+        0
+      ],
+      0
+    ],
+    "Skin4.HandL.Digit4": [
+      "Skin4.HandL",
+      [
+        0.039,
+        -0.039,
+        -0.007
+      ],
+      0
+    ],
+    "Skin4.ThighL": [
+      "Skin4",
+      [
+        0.129,
+        0,
+        0.802
+      ],
+      0
+    ],
+    "Skin4.ShinL": [
+      "Skin4",
+      [
+        0.133,
+        0,
+        0.452
+      ],
+      0
+    ],
+    "Skin4.BootL": [
+      "Skin4",
+      [
+        0.14,
+        0,
+        0.099
+      ],
+      0
+    ],
+    "Skin4.Sole": [
+      "Skin4",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ]
+  }
+}

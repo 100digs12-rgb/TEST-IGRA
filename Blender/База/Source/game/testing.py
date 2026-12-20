@@ -4,17 +4,19 @@ from game.economy import machine
 from game.session import Game
 from game.space import barrier
 from game import physics
+from game.practice import Practice
 
 def scenario(g,cmd,k=None):
     if g.menu not in ('panel','tour','controls'):return False
     if cmd=='fresh':
         g.__init__()
         return True
-    if cmd=='warp':
+    if cmd in ('warp','staffs'):
         if g.action or g.seated is not None:return g.notify('Сначала завершите действие или встаньте')
-        goal=L['stations'][k]
+        goal=L['stations']['Стрельбище' if cmd=='staffs' else k]
         if barrier(*goal[:3],R['body_m'][0]):return g.notify('Точка недоступна')
         g.p.warp(goal)
+        g.practice=Practice(g) if cmd=='staffs' else None
         g.close_menu()
         return True
     if cmd=='seat':

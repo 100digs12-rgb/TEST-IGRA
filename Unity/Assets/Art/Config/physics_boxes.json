@@ -1,0 +1,2159 @@
+[
+  {
+    "name": "Wall",
+    "center": [
+      -9.78,
+      0,
+      0.125
+    ],
+    "size": [
+      0.36,
+      13.0,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.000.Wall"
+  },
+  {
+    "name": "Gallery",
+    "center": [
+      -4.69,
+      11.95,
+      -2.3000000000000003
+    ],
+    "size": [
+      0.38,
+      11.019999999999998,
+      4.2
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.001.Gallery"
+  },
+  {
+    "name": "Arch",
+    "center": [
+      -6.05,
+      6.5,
+      -2.29
+    ],
+    "size": [
+      7.1,
+      0.5199999999999996,
+      4.220000000000001
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.002.Arch"
+  },
+  {
+    "name": "Wall",
+    "center": [
+      9.78,
+      0,
+      0.125
+    ],
+    "size": [
+      0.36,
+      13.0,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.003.Wall"
+  },
+  {
+    "name": "Gallery",
+    "center": [
+      4.69,
+      11.95,
+      -2.3000000000000003
+    ],
+    "size": [
+      0.38,
+      11.019999999999998,
+      4.2
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.004.Gallery"
+  },
+  {
+    "name": "Arch",
+    "center": [
+      6.05,
+      6.5,
+      -2.29
+    ],
+    "size": [
+      7.1,
+      0.5199999999999996,
+      4.220000000000001
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.005.Arch"
+  },
+  {
+    "name": "Wall",
+    "center": [
+      0,
+      -6.68,
+      0.125
+    ],
+    "size": [
+      19.599999999999998,
+      0.36,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.006.Wall"
+  },
+  {
+    "name": "Gallery",
+    "center": [
+      0,
+      17.54,
+      -2.29
+    ],
+    "size": [
+      9.3,
+      0.28,
+      4.220000000000001
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.007.Gallery"
+  },
+  {
+    "name": "Lintel",
+    "center": [
+      0.0,
+      6.5,
+      -0.5000000000000002
+    ],
+    "size": [
+      5.0,
+      0.5199999999999996,
+      0.7000000000000005
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.008.Lintel"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -0.20833333333333331,
+      6.5,
+      -0.5024695726998342
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.7049391453996684
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.009.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -0.625,
+      6.5,
+      -0.5225454560481837
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.7450909120963675
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.010.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -1.0416666666666667,
+      6.5,
+      -0.5645678665507204
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.829135733101441
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.011.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -1.4583333333333335,
+      6.5,
+      -0.6333146679321365
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.9666293358642731
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.012.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -1.875,
+      6.5,
+      -0.7403791422860353
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      1.1807582845720708
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.013.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      -2.2916666666666665,
+      6.5,
+      -0.9262466348706642
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      1.5524932697413285
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.014.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      0.20833333333333331,
+      6.5,
+      -0.5024695726998342
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.7049391453996684
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.015.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      0.625,
+      6.5,
+      -0.5225454560481837
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.7450909120963675
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.016.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      1.0416666666666667,
+      6.5,
+      -0.5645678665507204
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.829135733101441
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.017.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      1.4583333333333335,
+      6.5,
+      -0.6333146679321365
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      0.9666293358642731
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.018.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      1.875,
+      6.5,
+      -0.7403791422860353
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      1.1807582845720708
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.019.Arch_curve"
+  },
+  {
+    "name": "Arch curve",
+    "center": [
+      2.2916666666666665,
+      6.5,
+      -0.9262466348706642
+    ],
+    "size": [
+      0.4166666666666667,
+      0.5,
+      1.5524932697413285
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.020.Arch_curve"
+  },
+  {
+    "name": "Wall",
+    "center": [
+      -5.0,
+      6.59,
+      2.325
+    ],
+    "size": [
+      9.2,
+      0.45999999999999996,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.021.Wall"
+  },
+  {
+    "name": "Wall",
+    "center": [
+      6.25,
+      6.59,
+      2.325
+    ],
+    "size": [
+      6.699999999999999,
+      0.45999999999999996,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.022.Wall"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      -0.8300000000000001,
+      8.6,
+      2.325
+    ],
+    "size": [
+      0.32,
+      4.5,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.023.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      -0.72,
+      6.25,
+      2.0
+    ],
+    "size": [
+      0.76,
+      0.83,
+      4
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.024.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      -0.51,
+      6.93,
+      1.6
+    ],
+    "size": [
+      0.59,
+      0.65,
+      3.2
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.025.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      -0.51,
+      10.28,
+      1.6
+    ],
+    "size": [
+      0.59,
+      0.65,
+      3.2
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.026.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      3.33,
+      8.6,
+      2.325
+    ],
+    "size": [
+      0.32,
+      4.5,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.027.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      3.2199999999999998,
+      6.25,
+      2.0
+    ],
+    "size": [
+      0.76,
+      0.83,
+      4
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.028.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      3.01,
+      6.93,
+      1.6
+    ],
+    "size": [
+      0.59,
+      0.65,
+      3.2
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.029.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      3.01,
+      10.28,
+      1.6
+    ],
+    "size": [
+      0.59,
+      0.65,
+      3.2
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.030.Lift"
+  },
+  {
+    "name": "Lift",
+    "center": [
+      1.25,
+      10.76,
+      2.325
+    ],
+    "size": [
+      4.44,
+      0.32,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.031.Lift"
+  },
+  {
+    "name": "Lift roof",
+    "center": [
+      1.25,
+      8.6,
+      3.3550000000000004
+    ],
+    "size": [
+      4.04,
+      4.2,
+      0.22999999999999998
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.032.Lift_roof"
+  },
+  {
+    "name": "Ceiling",
+    "center": [
+      0.0,
+      0.0,
+      4.5
+    ],
+    "size": [
+      19.2,
+      13.0,
+      0.2999999999999998
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.033.Ceiling"
+  },
+  {
+    "name": "Range roof",
+    "center": [
+      0.0,
+      11.95,
+      -0.24
+    ],
+    "size": [
+      9.0,
+      10.899999999999999,
+      0.37
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.034.Range_roof"
+  },
+  {
+    "name": "Slab",
+    "center": [
+      0.0,
+      1.0999999999999996,
+      -0.15
+    ],
+    "size": [
+      19.2,
+      10.8,
+      0.3
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.035.Slab"
+  },
+  {
+    "name": "Slab",
+    "center": [
+      -8.575,
+      -5.4,
+      -0.15
+    ],
+    "size": [
+      2.05,
+      2.1999999999999993,
+      0.3
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.036.Slab"
+  },
+  {
+    "name": "Slab",
+    "center": [
+      4.525,
+      -5.4,
+      -0.15
+    ],
+    "size": [
+      10.149999999999999,
+      2.1999999999999993,
+      0.3
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.037.Slab"
+  },
+  {
+    "name": "Guardrail",
+    "center": [
+      -4.005,
+      -4.300000000000001,
+      0.56
+    ],
+    "size": [
+      7.050000000000001,
+      0.1379999999999999,
+      1.12
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.038.Guardrail"
+  },
+  {
+    "name": "Guardrail",
+    "center": [
+      -0.5499999999999998,
+      -5.4,
+      0.56
+    ],
+    "size": [
+      0.13799999999999996,
+      2.1999999999999993,
+      1.12
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.039.Guardrail"
+  },
+  {
+    "name": "Stringer",
+    "center": [
+      -5.185,
+      -4.3500000000000005,
+      -2.21
+    ],
+    "size": [
+      4.73,
+      0.16000000000000014,
+      4.380000000000001
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.040.Stringer"
+  },
+  {
+    "name": "Stringer",
+    "center": [
+      -0.6024999999999998,
+      -4.44,
+      -2.21
+    ],
+    "size": [
+      0.15500000000000003,
+      4.119999999999999,
+      4.380000000000001
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.041.Stringer"
+  },
+  {
+    "name": "Stringer",
+    "center": [
+      -2.75,
+      -3.3400000000000007,
+      -3.3100000000000005
+    ],
+    "size": [
+      0.1719999999999997,
+      1.92,
+      2.18
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.042.Stringer"
+  },
+  {
+    "name": "Stringer",
+    "center": [
+      -7.654999999999999,
+      -5.4,
+      -2.3400000000000003
+    ],
+    "size": [
+      0.20999999999999996,
+      2.1999999999999993,
+      4.12
+    ],
+    "degrees": 0,
+    "surface": "stone",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.043.Stringer"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.46,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.044.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -4.47,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.045.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -1.12,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.046.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      3.67,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.047.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      6.42,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.048.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.46,
+      6.37,
+      2.325
+    ],
+    "size": [
+      0.34,
+      0.36,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.049.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.475,
+      -6.25,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.050.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.475,
+      -3.15,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.051.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.475,
+      0.62,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.052.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.475,
+      4.6,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.053.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -9.475,
+      6.23,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.054.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -4.4,
+      8.6,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.055.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -4.4,
+      12.6,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.056.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      -4.4,
+      16.9,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.057.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.475,
+      -6.25,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.058.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.475,
+      -3.15,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.059.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.475,
+      0.62,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.060.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.475,
+      4.6,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.061.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      9.475,
+      6.23,
+      0.125
+    ],
+    "size": [
+      0.31,
+      0.34,
+      9.05
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.062.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      4.4,
+      8.6,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.063.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      4.4,
+      12.6,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.064.Column"
+  },
+  {
+    "name": "Column",
+    "center": [
+      4.4,
+      16.9,
+      -2.2750000000000004
+    ],
+    "size": [
+      0.3,
+      0.34,
+      4.25
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.065.Column"
+  },
+  {
+    "name": "Hearth",
+    "center": [
+      -6.48,
+      5.86,
+      2.325
+    ],
+    "size": [
+      4.04,
+      1.28,
+      4.65
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.066.Hearth"
+  },
+  {
+    "name": "Sofa",
+    "center": [
+      -6.2,
+      0.0,
+      0.255
+    ],
+    "size": [
+      2.89,
+      1.12,
+      0.51
+    ],
+    "degrees": 180,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      180
+    ],
+    "id": "COL.067.Sofa"
+  },
+  {
+    "name": "Sofa",
+    "center": [
+      -6.2,
+      -0.372,
+      0.84
+    ],
+    "size": [
+      2.89,
+      0.34,
+      0.6799999999999999
+    ],
+    "degrees": 180,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      180
+    ],
+    "id": "COL.068.Sofa"
+  },
+  {
+    "name": "Sofa",
+    "center": [
+      -4.895,
+      -1.5981640728872962e-16,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": 180,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      180
+    ],
+    "id": "COL.069.Sofa"
+  },
+  {
+    "name": "Sofa",
+    "center": [
+      -7.505000000000001,
+      1.5981640728872962e-16,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": 180,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      180
+    ],
+    "id": "COL.070.Sofa"
+  },
+  {
+    "name": "ChairL",
+    "center": [
+      -8.28,
+      2.86,
+      0.255
+    ],
+    "size": [
+      1.36,
+      1.12,
+      0.51
+    ],
+    "degrees": 45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      45
+    ],
+    "id": "COL.071.ChairL"
+  },
+  {
+    "name": "ChairL",
+    "center": [
+      -8.543043722601395,
+      3.1230437226013956,
+      0.84
+    ],
+    "size": [
+      1.36,
+      0.34,
+      0.6799999999999999
+    ],
+    "degrees": 45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      45
+    ],
+    "id": "COL.072.ChairL"
+  },
+  {
+    "name": "ChairL",
+    "center": [
+      -8.661837661840735,
+      2.4781623381592643,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": 45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      45
+    ],
+    "id": "COL.073.ChairL"
+  },
+  {
+    "name": "ChairL",
+    "center": [
+      -7.898162338159263,
+      3.2418376618407354,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": 45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      45
+    ],
+    "id": "COL.074.ChairL"
+  },
+  {
+    "name": "ChairR",
+    "center": [
+      -4.12,
+      2.86,
+      0.255
+    ],
+    "size": [
+      1.36,
+      1.12,
+      0.51
+    ],
+    "degrees": -45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -45
+    ],
+    "id": "COL.075.ChairR"
+  },
+  {
+    "name": "ChairR",
+    "center": [
+      -3.8569562773986044,
+      3.1230437226013956,
+      0.84
+    ],
+    "size": [
+      1.36,
+      0.34,
+      0.6799999999999999
+    ],
+    "degrees": -45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -45
+    ],
+    "id": "COL.076.ChairR"
+  },
+  {
+    "name": "ChairR",
+    "center": [
+      -4.501837661840736,
+      3.2418376618407354,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": -45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -45
+    ],
+    "id": "COL.077.ChairR"
+  },
+  {
+    "name": "ChairR",
+    "center": [
+      -3.7381623381592646,
+      2.4781623381592643,
+      0.72
+    ],
+    "size": [
+      0.28,
+      1.12,
+      0.41999999999999993
+    ],
+    "degrees": -45,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -45
+    ],
+    "id": "COL.078.ChairR"
+  },
+  {
+    "name": "Table",
+    "center": [
+      -6.2,
+      2.28,
+      0.265
+    ],
+    "size": [
+      1.32,
+      1.32,
+      0.53
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.079.Table"
+  },
+  {
+    "name": "Closet",
+    "center": [
+      -2.97,
+      5.85,
+      1.59
+    ],
+    "size": [
+      1.97,
+      1.15,
+      3.18
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.080.Closet"
+  },
+  {
+    "name": "Arcade",
+    "center": [
+      5.07,
+      5.86,
+      1.225
+    ],
+    "size": [
+      1.34,
+      1.15,
+      2.45
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.081.Arcade"
+  },
+  {
+    "name": "Pot",
+    "center": [
+      7.13,
+      3.98,
+      0.555
+    ],
+    "size": [
+      1.23,
+      1.23,
+      1.11
+    ],
+    "degrees": -90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -90
+    ],
+    "id": "COL.082.Pot"
+  },
+  {
+    "name": "Soup",
+    "center": [
+      7.13,
+      1.98,
+      0.51
+    ],
+    "size": [
+      2.6,
+      1.13,
+      1.02
+    ],
+    "degrees": -90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -90
+    ],
+    "id": "COL.083.Soup"
+  },
+  {
+    "name": "Vials",
+    "center": [
+      7.13,
+      -2.16,
+      0.51
+    ],
+    "size": [
+      5.68,
+      1.13,
+      1.02
+    ],
+    "degrees": -90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -90
+    ],
+    "id": "COL.084.Vials"
+  },
+  {
+    "name": "Bench",
+    "center": [
+      -8.54,
+      0.15,
+      -4.0600000000000005
+    ],
+    "size": [
+      5.0,
+      1.55,
+      0.6799999999999997
+    ],
+    "degrees": 90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      90
+    ],
+    "id": "COL.085.Bench"
+  },
+  {
+    "name": "Small",
+    "center": [
+      -8.54,
+      -1.22,
+      -2.8800000000000003
+    ],
+    "size": [
+      1.43,
+      0.92,
+      1.6799999999999997
+    ],
+    "degrees": 90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      90
+    ],
+    "id": "COL.086.Small"
+  },
+  {
+    "name": "Large",
+    "center": [
+      -8.54,
+      0.99,
+      -2.8400000000000003
+    ],
+    "size": [
+      2.37,
+      0.92,
+      1.7599999999999998
+    ],
+    "degrees": 90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      90
+    ],
+    "id": "COL.087.Large"
+  },
+  {
+    "name": "Forge",
+    "center": [
+      -5.77,
+      5.78,
+      -3.8800000000000003
+    ],
+    "size": [
+      4.68,
+      1.38,
+      1.04
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.088.Forge"
+  },
+  {
+    "name": "Relics",
+    "center": [
+      -6.61,
+      6.12,
+      -2.23
+    ],
+    "size": [
+      2.61,
+      0.62,
+      1.2999999999999998
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.089.Relics"
+  },
+  {
+    "name": "Chest",
+    "center": [
+      5.65,
+      5.43,
+      -3.8600000000000003
+    ],
+    "size": [
+      2.85,
+      1.42,
+      1.08
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.090.Chest"
+  },
+  {
+    "name": "Stores",
+    "center": [
+      9.02,
+      0.77,
+      -3.2950000000000004
+    ],
+    "size": [
+      5.34,
+      1.04,
+      2.21
+    ],
+    "degrees": -90,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      -90
+    ],
+    "id": "COL.091.Stores"
+  },
+  {
+    "name": "Target0",
+    "center": [
+      -1.42,
+      10.66,
+      -3.4250000000000003
+    ],
+    "size": [
+      0.72,
+      0.72,
+      1.9500000000000002
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.092.Target0"
+  },
+  {
+    "name": "Target1",
+    "center": [
+      1.47,
+      15.17,
+      -3.4250000000000003
+    ],
+    "size": [
+      0.72,
+      0.72,
+      1.9500000000000002
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.093.Target1"
+  },
+  {
+    "name": "Hearth",
+    "center": [
+      -8.790000000000001,
+      5.840000000000001,
+      0.34
+    ],
+    "size": [
+      0.7,
+      1.13,
+      0.68
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.094.Hearth"
+  },
+  {
+    "name": "Service",
+    "center": [
+      8.35,
+      4.65,
+      0.61
+    ],
+    "size": [
+      2.52,
+      0.38,
+      1.22
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.095.Service"
+  },
+  {
+    "name": "Service",
+    "center": [
+      8.35,
+      -5.1,
+      0.61
+    ],
+    "size": [
+      2.52,
+      0.38,
+      1.22
+    ],
+    "degrees": 0,
+    "surface": "wood",
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "id": "COL.096.Service"
+  },
+  {
+    "name": "Floor.Vault",
+    "center": [
+      0,
+      0,
+      -4.49
+    ],
+    "size": [
+      19.2,
+      13.0,
+      0.18
+    ],
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "surface": "stone",
+    "id": "COL.097.Floor.Vault"
+  },
+  {
+    "name": "Floor.Range",
+    "center": [
+      0,
+      11.95,
+      -4.49
+    ],
+    "size": [
+      9.0,
+      10.899999999999999,
+      0.18
+    ],
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "surface": "stone",
+    "id": "COL.098.Floor.Range"
+  },
+  {
+    "name": "Floor.Cabin",
+    "center": [
+      1.25,
+      8.6,
+      -0.09
+    ],
+    "size": [
+      4.04,
+      4.2,
+      0.18
+    ],
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "surface": "wood",
+    "id": "COL.099.Floor.Cabin"
+  },
+  {
+    "name": "Landing",
+    "center": [
+      -1.65,
+      -5.4,
+      -3.2800000000000002
+    ],
+    "size": [
+      2.2,
+      2.2,
+      0.16
+    ],
+    "rotationXYZ": [
+      0,
+      0,
+      0
+    ],
+    "surface": "wood",
+    "id": "COL.100.Landing"
+  },
+  {
+    "name": "Ramp.Long",
+    "center": [
+      -5.177735328674316,
+      -5.400000095367432,
+      -1.6416025161743164
+    ],
+    "size": [
+      5.7688821829120265,
+      2.2,
+      0.1
+    ],
+    "rotationXYZ": [
+      0.0,
+      33.690066869230854,
+      0.0
+    ],
+    "surface": "wood",
+    "id": "COL.101.Ramp.Long"
+  },
+  {
+    "name": "Ramp.Short",
+    "center": [
+      -1.649999976158142,
+      -3.36650013923645,
+      -3.842400074005127
+    ],
+    "size": [
+      2.2,
+      2.2641555229963917,
+      0.1
+    ],
+    "rotationXYZ": [
+      -32.005383208083494,
+      0.0,
+      0.0
+    ],
+    "surface": "wood",
+    "id": "COL.102.Ramp.Short"
+  }
+]

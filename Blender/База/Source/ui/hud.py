@@ -5,6 +5,7 @@ from game.space import in_range
 from game.economy import item_name
 from view.animation import asset
 from ui.canvas import GOLD,RED,WHITE,IVORY,DUSK
+from ui.staffs import overlay
 
 def count(n):
     if n<=0:return '0'
@@ -13,7 +14,8 @@ def floating(g):return g.now
 
 def life(a):
     p=a.g.p
-    for j,(value,maximum,c,shade) in enumerate([(p.hp,p.maxhp,'7cff98','0aa94e'),(p.energy,p.maximum,'ffe342','ee8809')]):
+    hp,maximum=(a.g.practice.owner.hp,a.g.practice.owner.maximum) if a.g.practice else (p.hp,p.maxhp)
+    for j,(value,maximum,c,shade) in enumerate([(hp,maximum,'7cff98','0aa94e'),(p.energy,p.maximum,'ffe342','ee8809')]):
         x,y=44,41+36*j
         a.glow(x+54,y,211,74,'070514',.54)
         a.glow(x,y,56,56,shade,.58)
@@ -81,18 +83,21 @@ def inventory(a):
 
 def charge(a):
     g=a.g
+    player=g.practice.owner if g.practice else g
+    left=player.streak/R['step_hz'] if g.practice else g.combo_left
     x,y=a.w-105,a.h-87
     a.glow(x,y,152,152,DUSK,.446)
-    a.box(x-55,y-55,110,110,WHITE,g.charge,style=8)
-    if g.combo_left>0:
-        a.text('×'+str(g.combo),x+36,y+43,29,WHITE,'left','slope',width=65,a=min(1.,g.combo_left*3))
+    a.box(x-55,y-55,110,110,WHITE,player.charge,style=8)
+    if g.practice:a.text(f'{int(player.charge*100)}%',x,y,17,IVORY)
+    if left>0:
+        a.text('×'+str(player.combo),x+36,y+43,29,WHITE,'left','slope',width=65,a=min(1.,left*3))
 def aim_hint(a):
     g=a.g;p=g.p
     x,y=a.w*.5,a.h*.5
     target=a.v.target
     a.disc(x,y,3.8,'0c0820',.83)
     a.disc(x,y,2.1,WHITE,.98)
-    if target and target.cmd!='hit' or g.seated is not None:
+    if not g.practice and (target and target.cmd!='hit' or g.seated is not None):
         a.arc(x,y,9,1.3,'ffdc8d',.89)
         if g.seated is not None:
             if g.action:return
@@ -106,12 +111,12 @@ def aim_hint(a):
         a.text(txt,x,y,18,'ffd694' if key else IVORY,width=474)
     if g.note and g.message:a.text(g.message,x,y+92,20,IVORY,a=cap(g.note*3),width=540)
     if in_range(p.x,p.y,p.z):
-        for j,(value,left) in enumerate(g.targets):
+        for j,(value,left) in enumerate(g.practice.damage if g.practice else g.targets):
             if not value or not left:continue
             u=1-left/R['damage_s']
             pos=a.v.project(world('Target'+str(j),0,-.116,2.144+u*.318),a.w,a.h)
             if pos and 18<pos[0]<a.w-18:
-                a.text(str(value),pos[0],cap(a.h-pos[1],19,a.h-32),35,'ff362c',face='bold',a=1-u*u)
+                a.text(f'{value:g}',pos[0],cap(a.h-pos[1],19,a.h-32),35,'ff362c',face='bold',a=1-u*u)
     for it in a.history:
         if it['name']!='outcome':continue
         pos=a.v.project(it['at'],a.w,a.h)
@@ -124,7 +129,8 @@ def draw(a):
     g=a.g
     life(a)
     resource(a,[it for it in a.history if it['name']=='delta'])
-    inventory(a)
+    if g.practice:overlay(a)
+    else:inventory(a)
     charge(a)
     aim_hint(a)
     if g.now<10.5:

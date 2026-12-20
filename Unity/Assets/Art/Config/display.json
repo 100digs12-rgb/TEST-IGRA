@@ -1,0 +1,22 @@
+{
+  "fov_degrees": 90,
+  "near_m": 0.022,
+  "far_m": 48,
+  "third_m": 3.64,
+  "pixel_limit": 1440,
+  "frame_cap": 75,
+  "preset": "medium",
+  "glow": 0.25,
+  "occlusion": 0.68,
+  "exposure": 1.04,
+  "camera_sway": 0.002,
+  "probes": {
+    "min": [-10, -7, -5],
+    "max": [10, 18, 5],
+    "steps_per_m": 6,
+    "ambient": ["45345c", "293560"],
+    "lamps": 0.0084,
+    "fill": 0.005,
+    "reach": 5.7
+  }
+}

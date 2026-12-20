@@ -3,7 +3,7 @@ import json, os, hashlib, math
 from game.data import BASE,R,STEP,T
 from game.session import Game
 SAVE=BASE/'Session'
-TRANSIENT={'p','random','events','note','message','flash','selection','tab','scroll','menu','pending'}
+TRANSIENT={'p','random','events','note','message','flash','selection','tab','scroll','menu','pending','practice'}
 
 def store(path,value):
     path.parent.mkdir(parents=True,exist_ok=True)

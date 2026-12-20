@@ -1,0 +1,791 @@
+{
+  "models": [
+    {
+      "key": "Bear",
+      "title": "Босс фабрики — медведь",
+      "ref": "Фабрика-игрушек/23-Босс-медведь",
+      "description": "Тёмная обивка, охристые заплаты, маленькие круглые уши и заплата над глазом. Оторванную лапу сменило остриё правой руки, целая левая лапа стала тяжелее. На груди два края шва, под ними отдельное сердце.",
+      "motion": "Превращение из игрушки, тяжёлая походка, взмах, выпад, рывок по прямой, оглушение с открытием сердца, падение на колени и обратное превращение.",
+      "test": "Проверить опору стоп, крайние положения рук, линию сердца после удара о стену, доступность головы и вид с обратной стороны.",
+      "bounds": [
+        [
+          -1.9313,
+          -1.0965,
+          0.0
+        ],
+        [
+          2.0798,
+          1.0272,
+          4.6565
+        ]
+      ],
+      "triangles": 25312,
+      "pivots": [
+        "Bear",
+        "Bear.Thigh0",
+        "Bear.Thigh0.Knee",
+        "Bear.Thigh0.Knee.Foot",
+        "Bear.Thigh1",
+        "Bear.Thigh1.Knee",
+        "Bear.Thigh1.Knee.Foot",
+        "Bear.Spine",
+        "Bear.Spine.Flap0",
+        "Bear.Spine.Flap1",
+        "Bear.Spine.Heart",
+        "Bear.Spine.Spike",
+        "Bear.Spine.Spike.Needle",
+        "Bear.Spine.Arm",
+        "Bear.Spine.Arm.Elbow",
+        "Bear.Spine.Arm.Elbow.Paw",
+        "Bear.Spine.Head",
+        "Bear.Spine.Head.Ear0",
+        "Bear.Spine.Head.Horn0",
+        "Bear.Spine.Head.Ear1",
+        "Bear.Spine.Head.Horn1",
+        "Bear.Spine.Head.Maw"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Thigh0",
+        "J.Thigh0.Knee",
+        "J.Thigh0.Knee.Foot",
+        "J.Thigh1",
+        "J.Thigh1.Knee",
+        "J.Thigh1.Knee.Foot",
+        "J.Spine",
+        "J.Spine.Flap0",
+        "J.Spine.Flap1",
+        "J.Spine.Heart",
+        "J.Spine.Spike",
+        "J.Spine.Spike.Needle",
+        "J.Spine.Arm",
+        "J.Spine.Arm.Elbow",
+        "J.Spine.Arm.Elbow.Paw",
+        "J.Spine.Head",
+        "J.Spine.Head.Ear0",
+        "J.Spine.Head.Horn0",
+        "J.Spine.Head.Ear1",
+        "J.Spine.Head.Horn1",
+        "J.Spine.Head.Maw"
+      ]
+    },
+    {
+      "key": "Hare",
+      "title": "Босс фабрики — заяц",
+      "ref": "Фабрика-игрушек/24-Босс-заяц",
+      "description": "Розовое полотно, одно длинное ухо поднято, второе свешивается к плечу. Оторванную лапу сменило остриё правой руки, целая левая лапа стала тяжелее. На груди два края шва, под ними отдельное сердце.",
+      "motion": "Превращение из игрушки, тяжёлая походка, взмах, выпад, рывок по прямой, оглушение с открытием сердца, падение на колени и обратное превращение.",
+      "test": "Проверить опору стоп, крайние положения рук, линию сердца после удара о стену, доступность головы и вид с обратной стороны.",
+      "bounds": [
+        [
+          -1.9313,
+          -1.0965,
+          0.0
+        ],
+        [
+          2.0798,
+          1.0272,
+          5.474
+        ]
+      ],
+      "triangles": 24728,
+      "pivots": [
+        "Hare",
+        "Hare.Thigh0",
+        "Hare.Thigh0.Knee",
+        "Hare.Thigh0.Knee.Foot",
+        "Hare.Thigh1",
+        "Hare.Thigh1.Knee",
+        "Hare.Thigh1.Knee.Foot",
+        "Hare.Spine",
+        "Hare.Spine.Flap0",
+        "Hare.Spine.Flap1",
+        "Hare.Spine.Heart",
+        "Hare.Spine.Spike",
+        "Hare.Spine.Spike.Needle",
+        "Hare.Spine.Arm",
+        "Hare.Spine.Arm.Elbow",
+        "Hare.Spine.Arm.Elbow.Paw",
+        "Hare.Spine.Head",
+        "Hare.Spine.Head.Ear0",
+        "Hare.Spine.Head.Horn0",
+        "Hare.Spine.Head.Ear1",
+        "Hare.Spine.Head.Horn1",
+        "Hare.Spine.Head.Maw"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Thigh0",
+        "J.Thigh0.Knee",
+        "J.Thigh0.Knee.Foot",
+        "J.Thigh1",
+        "J.Thigh1.Knee",
+        "J.Thigh1.Knee.Foot",
+        "J.Spine",
+        "J.Spine.Flap0",
+        "J.Spine.Flap1",
+        "J.Spine.Heart",
+        "J.Spine.Spike",
+        "J.Spine.Spike.Needle",
+        "J.Spine.Arm",
+        "J.Spine.Arm.Elbow",
+        "J.Spine.Arm.Elbow.Paw",
+        "J.Spine.Head",
+        "J.Spine.Head.Ear0",
+        "J.Spine.Head.Horn0",
+        "J.Spine.Head.Ear1",
+        "J.Spine.Head.Horn1",
+        "J.Spine.Head.Maw"
+      ]
+    },
+    {
+      "key": "Elephant",
+      "title": "Босс фабрики — слон",
+      "ref": "Фабрика-игрушек/25-Босс-слон",
+      "description": "Потёртый оливковый плюш, широкие уши и загнутый хобот. Оторванную лапу сменило остриё правой руки, целая левая лапа стала тяжелее. На груди два края шва, под ними отдельное сердце.",
+      "motion": "Превращение из игрушки, тяжёлая походка, взмах, выпад, рывок по прямой, оглушение с открытием сердца, падение на колени и обратное превращение.",
+      "test": "Проверить опору стоп, крайние положения рук, линию сердца после удара о стену, доступность головы и вид с обратной стороны.",
+      "bounds": [
+        [
+          -1.9313,
+          -1.9392,
+          0.0
+        ],
+        [
+          2.0798,
+          1.0272,
+          4.6565
+        ]
+      ],
+      "triangles": 25880,
+      "pivots": [
+        "Elephant",
+        "Elephant.Thigh0",
+        "Elephant.Thigh0.Knee",
+        "Elephant.Thigh0.Knee.Foot",
+        "Elephant.Thigh1",
+        "Elephant.Thigh1.Knee",
+        "Elephant.Thigh1.Knee.Foot",
+        "Elephant.Spine",
+        "Elephant.Spine.Flap0",
+        "Elephant.Spine.Flap1",
+        "Elephant.Spine.Heart",
+        "Elephant.Spine.Spike",
+        "Elephant.Spine.Spike.Needle",
+        "Elephant.Spine.Arm",
+        "Elephant.Spine.Arm.Elbow",
+        "Elephant.Spine.Arm.Elbow.Paw",
+        "Elephant.Spine.Head",
+        "Elephant.Spine.Head.Ear0",
+        "Elephant.Spine.Head.Horn0",
+        "Elephant.Spine.Head.Ear1",
+        "Elephant.Spine.Head.Horn1",
+        "Elephant.Spine.Head.Trunk",
+        "Elephant.Spine.Head.Maw"
+      ],
+      "bones": [
+        "J.Origin",
+        "J.Thigh0",
+        "J.Thigh0.Knee",
+        "J.Thigh0.Knee.Foot",
+        "J.Thigh1",
+        "J.Thigh1.Knee",
+        "J.Thigh1.Knee.Foot",
+        "J.Spine",
+        "J.Spine.Flap0",
+        "J.Spine.Flap1",
+        "J.Spine.Heart",
+        "J.Spine.Spike",
+        "J.Spine.Spike.Needle",
+        "J.Spine.Arm",
+        "J.Spine.Arm.Elbow",
+        "J.Spine.Arm.Elbow.Paw",
+        "J.Spine.Head",
+        "J.Spine.Head.Ear0",
+        "J.Spine.Head.Horn0",
+        "J.Spine.Head.Ear1",
+        "J.Spine.Head.Horn1",
+        "J.Spine.Head.Trunk",
+        "J.Spine.Head.Maw"
+      ]
+    }
+  ],
+  "pivots": {
+    "Bear.Thigh0": [
+      "Bear",
+      [
+        -0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Bear.Thigh0.Knee": [
+      "Bear.Thigh0",
+      [
+        -0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Bear.Thigh0.Knee.Foot": [
+      "Bear.Thigh0.Knee",
+      [
+        -0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Bear.Thigh1": [
+      "Bear",
+      [
+        0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Bear.Thigh1.Knee": [
+      "Bear.Thigh1",
+      [
+        0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Bear.Thigh1.Knee.Foot": [
+      "Bear.Thigh1.Knee",
+      [
+        0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Bear.Spine": [
+      "Bear",
+      [
+        0,
+        0,
+        1.675
+      ],
+      0
+    ],
+    "Bear.Spine.Flap0": [
+      "Bear.Spine",
+      [
+        -0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Bear.Spine.Flap1": [
+      "Bear.Spine",
+      [
+        0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Bear.Spine.Heart": [
+      "Bear.Spine",
+      [
+        0,
+        -0.513,
+        0.675
+      ],
+      0
+    ],
+    "Bear.Spine.Spike": [
+      "Bear.Spine",
+      [
+        -1.026,
+        -0.036,
+        1.41
+      ],
+      0
+    ],
+    "Bear.Spine.Spike.Needle": [
+      "Bear.Spine.Spike",
+      [
+        -0.096,
+        -0.026,
+        -0.064
+      ],
+      0
+    ],
+    "Bear.Spine.Arm": [
+      "Bear.Spine",
+      [
+        1.014,
+        0.007,
+        1.42
+      ],
+      0
+    ],
+    "Bear.Spine.Arm.Elbow": [
+      "Bear.Spine.Arm",
+      [
+        0.334,
+        0,
+        -0.641
+      ],
+      0
+    ],
+    "Bear.Spine.Arm.Elbow.Paw": [
+      "Bear.Spine.Arm.Elbow",
+      [
+        0.204,
+        -0.065,
+        -0.552
+      ],
+      0
+    ],
+    "Bear.Spine.Head": [
+      "Bear.Spine",
+      [
+        0,
+        -0.347,
+        1.958
+      ],
+      0
+    ],
+    "Bear.Spine.Head.Ear0": [
+      "Bear.Spine.Head",
+      [
+        -0.614,
+        0.102,
+        0.365
+      ],
+      0
+    ],
+    "Bear.Spine.Head.Horn0": [
+      "Bear.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Bear.Spine.Head.Ear1": [
+      "Bear.Spine.Head",
+      [
+        0.614,
+        0.102,
+        0.365
+      ],
+      0
+    ],
+    "Bear.Spine.Head.Horn1": [
+      "Bear.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Bear.Spine.Head.Maw": [
+      "Bear.Spine.Head",
+      [
+        0,
+        -0.418,
+        -0.194
+      ],
+      0
+    ],
+    "Hare.Thigh0": [
+      "Hare",
+      [
+        -0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Hare.Thigh0.Knee": [
+      "Hare.Thigh0",
+      [
+        -0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Hare.Thigh0.Knee.Foot": [
+      "Hare.Thigh0.Knee",
+      [
+        -0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Hare.Thigh1": [
+      "Hare",
+      [
+        0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Hare.Thigh1.Knee": [
+      "Hare.Thigh1",
+      [
+        0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Hare.Thigh1.Knee.Foot": [
+      "Hare.Thigh1.Knee",
+      [
+        0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Hare.Spine": [
+      "Hare",
+      [
+        0,
+        0,
+        1.675
+      ],
+      0
+    ],
+    "Hare.Spine.Flap0": [
+      "Hare.Spine",
+      [
+        -0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Hare.Spine.Flap1": [
+      "Hare.Spine",
+      [
+        0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Hare.Spine.Heart": [
+      "Hare.Spine",
+      [
+        0,
+        -0.513,
+        0.675
+      ],
+      0
+    ],
+    "Hare.Spine.Spike": [
+      "Hare.Spine",
+      [
+        -1.026,
+        -0.036,
+        1.41
+      ],
+      0
+    ],
+    "Hare.Spine.Spike.Needle": [
+      "Hare.Spine.Spike",
+      [
+        -0.096,
+        -0.026,
+        -0.064
+      ],
+      0
+    ],
+    "Hare.Spine.Arm": [
+      "Hare.Spine",
+      [
+        1.014,
+        0.007,
+        1.42
+      ],
+      0
+    ],
+    "Hare.Spine.Arm.Elbow": [
+      "Hare.Spine.Arm",
+      [
+        0.334,
+        0,
+        -0.641
+      ],
+      0
+    ],
+    "Hare.Spine.Arm.Elbow.Paw": [
+      "Hare.Spine.Arm.Elbow",
+      [
+        0.204,
+        -0.065,
+        -0.552
+      ],
+      0
+    ],
+    "Hare.Spine.Head": [
+      "Hare.Spine",
+      [
+        0,
+        -0.347,
+        1.958
+      ],
+      0
+    ],
+    "Hare.Spine.Head.Ear0": [
+      "Hare.Spine.Head",
+      [
+        -0.349,
+        0.143,
+        0.407
+      ],
+      0
+    ],
+    "Hare.Spine.Head.Horn0": [
+      "Hare.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Hare.Spine.Head.Ear1": [
+      "Hare.Spine.Head",
+      [
+        0.349,
+        0.143,
+        0.407
+      ],
+      0
+    ],
+    "Hare.Spine.Head.Horn1": [
+      "Hare.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Hare.Spine.Head.Maw": [
+      "Hare.Spine.Head",
+      [
+        0,
+        -0.418,
+        -0.194
+      ],
+      0
+    ],
+    "Elephant.Thigh0": [
+      "Elephant",
+      [
+        -0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Elephant.Thigh0.Knee": [
+      "Elephant.Thigh0",
+      [
+        -0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Elephant.Thigh0.Knee.Foot": [
+      "Elephant.Thigh0.Knee",
+      [
+        -0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Elephant.Thigh1": [
+      "Elephant",
+      [
+        0.451,
+        0.033,
+        1.866
+      ],
+      0
+    ],
+    "Elephant.Thigh1.Knee": [
+      "Elephant.Thigh1",
+      [
+        0.268,
+        -0.138,
+        -0.625
+      ],
+      0
+    ],
+    "Elephant.Thigh1.Knee.Foot": [
+      "Elephant.Thigh1.Knee",
+      [
+        0.141,
+        0.145,
+        -0.882
+      ],
+      0
+    ],
+    "Elephant.Spine": [
+      "Elephant",
+      [
+        0,
+        0,
+        1.675
+      ],
+      0
+    ],
+    "Elephant.Spine.Flap0": [
+      "Elephant.Spine",
+      [
+        -0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Elephant.Spine.Flap1": [
+      "Elephant.Spine",
+      [
+        0.640999972820282,
+        -0.6669999957084656,
+        0.675000011920929
+      ],
+      0
+    ],
+    "Elephant.Spine.Heart": [
+      "Elephant.Spine",
+      [
+        0,
+        -0.513,
+        0.675
+      ],
+      0
+    ],
+    "Elephant.Spine.Spike": [
+      "Elephant.Spine",
+      [
+        -1.026,
+        -0.036,
+        1.41
+      ],
+      0
+    ],
+    "Elephant.Spine.Spike.Needle": [
+      "Elephant.Spine.Spike",
+      [
+        -0.096,
+        -0.026,
+        -0.064
+      ],
+      0
+    ],
+    "Elephant.Spine.Arm": [
+      "Elephant.Spine",
+      [
+        1.014,
+        0.007,
+        1.42
+      ],
+      0
+    ],
+    "Elephant.Spine.Arm.Elbow": [
+      "Elephant.Spine.Arm",
+      [
+        0.334,
+        0,
+        -0.641
+      ],
+      0
+    ],
+    "Elephant.Spine.Arm.Elbow.Paw": [
+      "Elephant.Spine.Arm.Elbow",
+      [
+        0.204,
+        -0.065,
+        -0.552
+      ],
+      0
+    ],
+    "Elephant.Spine.Head": [
+      "Elephant.Spine",
+      [
+        0,
+        -0.347,
+        1.958
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Ear0": [
+      "Elephant.Spine.Head",
+      [
+        -0.907,
+        0.17,
+        0.148
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Horn0": [
+      "Elephant.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Ear1": [
+      "Elephant.Spine.Head",
+      [
+        0.907,
+        0.17,
+        0.148
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Horn1": [
+      "Elephant.Spine.Head",
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Trunk": [
+      "Elephant.Spine.Head",
+      [
+        0,
+        -0.56,
+        -0.106
+      ],
+      0
+    ],
+    "Elephant.Spine.Head.Maw": [
+      "Elephant.Spine.Head",
+      [
+        0,
+        -0.418,
+        -0.194
+      ],
+      0
+    ]
+  }
+}

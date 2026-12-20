@@ -1,0 +1,7 @@
+{
+  "name": "Abyss.PlayMode",
+  "rootNamespace": "Abyss.Tests",
+  "references": ["Abyss.Core", "Abyss.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

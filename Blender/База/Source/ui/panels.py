@@ -16,6 +16,7 @@ def group(a,text,x,y,w):
 def panel(a):
     g=a.g
     panel_base(a,'Полигон')
+    a.button('staffs',None,'Испытать посохи',225,25,206,38,sz=17)
     group(a,'Ресурсы',38,110,319)
     a.icon('coin0',57,162,28)
     a.text(g.coins,79,161,19,GOLD,'left',width=65)

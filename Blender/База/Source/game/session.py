@@ -24,6 +24,7 @@ class Game(Economy):
         self.message='';self.note=self.flash=self.lid=self.stash=self.stride=0.
         self.tray=None;self.ally_hp=0.
         self.pending=False
+        self.practice=None
         self.stock()
     def notify(self,msg):
         self.message=msg;self.note=1.86
@@ -42,6 +43,7 @@ class Game(Economy):
         return next((key for key,v in self.machines.items() if v['running'] and v['t']<T[key]+.14 and near(self.p,key,4.41)),None)
     @property
     def concealed(self):
+        if self.practice:return True
         return self.seated is not None or bool(self.pulling) or (self.action is not None and self.action['name'] not in ('drink','pour'))
     @property
     def motion_locked(self):
@@ -63,6 +65,7 @@ class Game(Economy):
         self.selection=None
         self.pending=False
     def home(self):
+        self.practice=None
         if self.action and self.action['name'] not in ('sit','stand','close'):return self.notify('Дождитесь окончания действия')
         self.p.warp(L['start'])
         self.p.energy=self.p.maximum;self.p.tired=False
@@ -167,6 +170,7 @@ class Game(Economy):
         if self.menu:return False
         if code=='camera':self.p.first=not self.p.first;return True
         if code=='home':return self.home()
+        if self.practice:return self.practice.press(self,code)
         if self.pulling:return False
         if self.seated is not None:
             if code in ('forward','back','left','right','jump','interact'):return self.rise()
@@ -284,6 +288,7 @@ class Game(Economy):
         if end:self.action=None
 
     def death(self):
+        self.practice=None
         if self.seated is not None:
             k,x=seat(self.seated)
             self.p.x,self.p.y,self.p.z=world(k,x,-1.03)
@@ -306,7 +311,13 @@ class Game(Economy):
             if d[1]<1e-8:d[0]=0
         locked=self.motion_locked
         ground=p.ground
+        if self.practice and self.practice.owner.channel:
+            keys=set(keys)-{'sprint','jump'}
+            self.pending=False
         p.tick(set() if locked or self.menu else keys,self.pending and not locked and not self.menu,locked)
+        if self.practice:
+            if in_range(p.x,p.y,p.z):self.practice.tick(self,keys)
+            else:self.practice=None
         self.pending=False
         if p.ground and not ground:self.signal('stepStone' if p.z<H+.11 else 'stepWood',force=.98)
         if not locked and p.ground:
