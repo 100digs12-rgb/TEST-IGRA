@@ -19,7 +19,7 @@ namespace Abyss.Editor
             var group=pieces.Except(parts).ToArray();
             var positions=new List<Vector3>();
             var normals=new List<Vector3>();
-            var uv=new List<Vector2>();
+            var uv=new List<Vector2>();var relief=new List<Vector2>();
             var weights=new List<BoneWeight>();
             var bones=new List<Transform>();
             var bindings=new List<Matrix4x4>();
@@ -43,7 +43,7 @@ namespace Abyss.Editor
                 var mesh=sk?sk.sharedMesh:r.GetComponent<MeshFilter>().sharedMesh;
                 var tr=obj.transform.worldToLocalMatrix*r.localToWorldMatrix;
                 int offset=positions.Count;
-                var p=mesh.vertices;var n=mesh.normals;var tex=mesh.uv;
+                var p=mesh.vertices;var n=mesh.normals;var tex=mesh.uv;var dye=mesh.uv2;
                 var w=mesh.boneWeights;
                 // The exported actor is posed. The original bind transforms differ from that pose.
                 var bind=mesh.bindposes;
@@ -55,6 +55,7 @@ namespace Abyss.Editor
                     positions.Add(tr.MultiplyPoint3x4(p[v]));
                     normals.Add(tr.MultiplyVector(n[v]).normalized);
                     uv.Add(tex.Length>v?tex[v]:Vector2.zero);
+                    relief.Add(dye.Length>v?dye[v]:Vector2.zero);
                     var weight=w.Length>v?w[v]:new BoneWeight{weight0=1};
                     weight.boneIndex0=Bone(weight.boneIndex0);weight.boneIndex1=Bone(weight.boneIndex1);
                     weight.boneIndex2=Bone(weight.boneIndex2);weight.boneIndex3=Bone(weight.boneIndex3);
@@ -69,7 +70,7 @@ namespace Abyss.Editor
                 }
             }
             var body=new Mesh{name="Refit3",indexFormat=IndexFormat.UInt32};
-            body.SetVertices(positions);body.SetNormals(normals);body.SetUVs(0,uv);body.boneWeights=weights.ToArray();
+            body.SetVertices(positions);body.SetNormals(normals);body.SetUVs(0,uv);body.SetUVs(1,relief);body.boneWeights=weights.ToArray();
             body.bindposes=bindings.ToArray();
             body.subMeshCount=submesh.Count;
             int k=0;

@@ -1,0 +1,68 @@
+{
+  "name": "WorkshopLight",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 926,
+  "triangles": 3708,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "WorkshopLight",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "WorkshopLight.Geo",
+      "type": "MESH",
+      "parent": "WorkshopLight",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.377,
+          -0.85,
+          -0.3975
+        ],
+        [
+          0.377,
+          0.087,
+          0.6655
+        ]
+      ],
+      "materials": [
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Patina",
+        "Base.Glaze",
+        "Base.Filament",
+        "Base.Rafter"
+      ],
+      "verts": 1922,
+      "triangles": 3708,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "b141b8a01208b5e9bd6374405c7680f6041f10d4bda4cc3bd4fc15a6dc520566"
+}

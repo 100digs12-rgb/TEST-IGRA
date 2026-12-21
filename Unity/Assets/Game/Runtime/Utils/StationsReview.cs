@@ -114,9 +114,11 @@ namespace Abyss
                 if(frame==22)
                 {
                     Require(Me.panel==Panel.Closet,"старт шкафа");
+                    Require(Stage.CabinetDetail().shapes,"Три фазы языка гардероба");
                     injected.choice=Choice.Dress;injected.arg=1;injected.arg2=6;age=0;
                 }
                 if(frame<22)return;
+                if(age>.539f && age<.578f)Require(Stage.CabinetDetail().reach>.9f,"Досягаемость языка");
                 Frames("Changing",.149f,.39f,.525f,.663f,.721f,.857f,.981f,1.109f,1.238f,1.49f,1.87f,2.05f,2.225f,2.339f,2.575f,2.797f,3.067f);
                 if(age>3.32f)
                 {
@@ -135,8 +137,8 @@ namespace Abyss
                     Shot("ForgePanel");injected.choice=Choice.Smith;injected.item=Me.Held.id;age=0;
                 }
                 if(frame<24)return;
-                Frames("Hammer",.155f,.362f,.58f,.825f,1.29f,1.68f,1.966f,2.128f,2.334f,2.51f,2.691f,2.785f,2.917f,3.142f,3.387f,3.605f,3.929f,3.996f,4.118f,4.33f);
-                if(age>4.5f)
+                Frames("Hammer",.155f,.362f,.58f,.825f,1.29f,1.68f,1.966f,2.128f,2.334f,2.51f,2.691f,2.785f,2.917f,3.142f,3.387f,3.605f,3.929f,3.996f,4.118f,4.33f,4.526f,4.91f);
+                if(age>Rules.player.durations_s["forge"]+.328f)
                 {
                     Require(Me.record.seals==5 && Me.Held!=null && Me.pose==Pose.Idle,"три удара молота");
                     Approach(ActionId.Press);Next();

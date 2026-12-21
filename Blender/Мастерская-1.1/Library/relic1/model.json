@@ -1,0 +1,72 @@
+{
+  "name": "relic1",
+  "sheet": "Подвал/Ковка/Реликвии.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 2210,
+  "triangles": 4260,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "relic1",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "relic1.Geo",
+      "type": "MESH",
+      "parent": "relic1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.18979,
+          -0.1356,
+          0.0
+        ],
+        [
+          0.18979,
+          0.1356,
+          0.47559
+        ]
+      ],
+      "materials": [
+        "Base.SmithSteel",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithDark",
+        "Base.SmithIron",
+        "Base.SmithGlow",
+        "Base.SmithWine",
+        "Base.SmithRed",
+        "Base.SmithRuby",
+        "Base.SmithCoal"
+      ],
+      "verts": 2250,
+      "triangles": 4260,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "96489c69753762af2c0d4327275677eb3744a1e2d73b244e08ade60199b4f594"
+}

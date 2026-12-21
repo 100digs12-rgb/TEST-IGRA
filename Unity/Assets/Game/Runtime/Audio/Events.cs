@@ -23,6 +23,12 @@ namespace Abyss
             }
             switch(key)
             {
+                case "relief":case "dieStrike":case "shuttle":case "beltJam":case "pawl":
+                    One(key,spot,intensity,key=="dieStrike"?11.35f:8.61f,1,channel:Bus.Room,gap:key=="shuttle"?.116f:.28f);break;
+                case "beamStart":At("halo",.41f,9,1.42f);break;
+                case "beamEnd":At("switch",.36f,8,.75f);break;
+                case "flameRaise":case "flameStart":case "fireCharge":case "fireCast":case "fireImpact":
+                    FireCue(cue);break;
                 case "hover":Here(key);break;
                 case "click":Here("select");break;
                 case "refuse":case "menu":case "full":case "purchase":Here(key);break;

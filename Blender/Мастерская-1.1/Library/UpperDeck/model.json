@@ -1,0 +1,69 @@
+{
+  "name": "UpperDeck",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 2988,
+  "triangles": 8284,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "UpperDeck",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "UpperDeck.Geo",
+      "type": "MESH",
+      "parent": "UpperDeck",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.875,
+          -1.28067,
+          0.0
+        ],
+        [
+          2.88009,
+          1.28067,
+          3.765
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Patina",
+        "Base.Soot",
+        "Base.Stripe"
+      ],
+      "verts": 4578,
+      "triangles": 8284,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "1d5a4b131e53265c3c738cff01ebc21422faa6a0e0bb5aa8dbff2ea4114cec6d"
+}

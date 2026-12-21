@@ -1,0 +1,121 @@
+{
+  "name": "Prize",
+  "sheet": "Сундуки-вариант-4.png",
+  "source": "Blender/Вылазка/Library/monsters.blend",
+  "sourceSHA256": "6c4ec944066e4b179991e929d0caff2291bd74aa3db73d460da2b497c179fd50",
+  "originalTriangles": 9788,
+  "triangles": 18448,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Prize",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Prize.Rig",
+      "type": "ARMATURE",
+      "parent": "Prize",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Clasp": [
+          0.0,
+          -0.483,
+          0.69
+        ],
+        "J.Cover": [
+          0.0,
+          0.421,
+          0.714
+        ],
+        "J.Shine": [
+          0.0,
+          0.0,
+          0.421
+        ]
+      }
+    },
+    {
+      "name": "Prize.Skin",
+      "type": "MESH",
+      "parent": "Prize.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.71164,
+          -0.58836,
+          0.0
+        ],
+        [
+          0.71164,
+          0.52267,
+          1.27194
+        ]
+      ],
+      "materials": [
+        "Base.Brassy",
+        "Base.Gilt",
+        "Base.Bronze",
+        "Base.Tarnish",
+        "Base.Night",
+        "Base.Rim1",
+        "Base.Coal",
+        "Base.Porcelain",
+        "Base.Burnish",
+        "Base.Jester",
+        "Base.VioletWood",
+        "Base.Thread",
+        "Base.Tooth",
+        "Base.Void",
+        "Base.Purple",
+        "Base.Frost",
+        "Base.Glow"
+      ],
+      "verts": 9831,
+      "triangles": 18448,
+      "groups": [
+        "J.Clasp",
+        "J.Cover",
+        "J.Shine",
+        "J.Origin"
+      ]
+    }
+  ],
+  "exportSHA256": "7938d22ed95b901aebbb502f7f9d86b60434e4d10b08c6c54cd065a89c91f711"
+}

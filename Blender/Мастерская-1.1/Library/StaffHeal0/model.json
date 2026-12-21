@@ -1,0 +1,221 @@
+{
+  "name": "StaffHeal0",
+  "sheet": "Оружие/Посох-огня/01-Обычный.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Common.blend",
+  "sourceSHA256": "b80532a8d1d016e64473d3f2898b95d526de82003ac6d5fd53743363670ecec2",
+  "companion": null,
+  "originalTriangles": 15084,
+  "triangles": 11552,
+  "parts": 9,
+  "nodes": [
+    {
+      "name": "StaffHeal0",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffHeal0.Cast",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.21623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.21623
+      ]
+    },
+    {
+      "name": "StaffHeal0.Core",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffHeal0.Geo",
+      "type": "MESH",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.21117,
+          -0.097,
+          0.79723
+        ],
+        [
+          0.21117,
+          0.097,
+          1.21123
+        ]
+      ],
+      "materials": [
+        "Base.RodSable",
+        "Base.RodEdged",
+        "Base.RodZinc",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodBronzed",
+        "Base.RodStraw",
+        "Base.RodTealInlay",
+        "Base.RodGrove",
+        "Base.RodSeaFoam",
+        "Base.RodJulep",
+        "Base.RodPureMint",
+        "Base.RodEmerald",
+        "Base.RodBeryl",
+        "Base.RodAloe",
+        "Base.RodCypress"
+      ],
+      "verts": 1580,
+      "triangles": 2936,
+      "groups": []
+    },
+    {
+      "name": "StaffHeal0.Grip",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffHeal0.Haft",
+      "type": "MESH",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.08041,
+          -0.06705,
+          -0.74177
+        ],
+        [
+          0.08041,
+          0.06705,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneFireGemDeep",
+        "Base.CaneFireGem0",
+        "Base.CaneFireRim0",
+        "Base.CaneFireGlint",
+        "Base.RodBirch",
+        "Base.CaneFireSeam",
+        "Base.CaneFireHideEdge",
+        "Base.CaneFireHide",
+        "Base.CaneFireSteel",
+        "Base.CaneFireSteelEdge"
+      ],
+      "verts": 4390,
+      "triangles": 8616,
+      "groups": []
+    },
+    {
+      "name": "StaffHeal0.Heel",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffHeal0.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffHeal0.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffHeal0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "936e8de3dd926b09c169d68aa5231c648be11792677025ce788fb3c15fb9e92a"
+}

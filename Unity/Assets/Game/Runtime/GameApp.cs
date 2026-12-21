@@ -37,9 +37,12 @@ namespace Abyss
 #endif
         public bool IsMenu => Sim==null;
         public bool Ready=>Stage!=null && Stage.Loaded;
-        public bool Stopped=> !IsClient && (World?.Online()??0)<=1 && Paused;
+        bool inspecting;
+        internal bool Inspecting=>inspecting && DeveloperProfile && Sim?.Testing==true && !IsClient;
+        public bool Stopped=> Inspecting || !IsClient && (World?.Online()??0)<=1 && Paused;
         public bool Focused => Application.isFocused || IsQA;
-        public bool CanPlay => !IsMenu && !Paused && !wheel && Me!=null && Me.panel==Panel.None && Focused && Ready;
+        public bool CanPlay => !IsMenu && !Paused && !wheel && Me!=null && Me.panel==Panel.None && Focused &&
+            (Ready || World.lift.Riding);
         public double Now=>Time.realtimeSinceStartupAsDouble;
         public float Frame {get;private set;}
         public Intent Orders;
@@ -49,10 +52,10 @@ namespace Abyss
         void Awake()
         {
             DontDestroyOnLoad(gameObject);
+            InitialiseQA();
             Art=Resources.Load<ArtBank>("Collection");
             Art.Initialise();
             Rules=Rules.Load(Art.Table);
-            InitialiseQA();
 #if UNITY_EDITOR
             IsQA=InSceneTest;
 #endif
@@ -70,7 +73,7 @@ namespace Abyss
 
         public void Enter(Simulation sim,int playerId,bool client=false)
         {
-            Sim=sim;LocalId=playerId;IsClient=client;Paused=false;
+            inspecting=false;Sim=sim;LocalId=playerId;IsClient=client;Paused=false;
             Sim.LocationChanged+=Location;
             Sim.Sound+=Receive;
             Input.Sync(Me);
@@ -87,13 +90,14 @@ namespace Abyss
         {
             if(Sim!=null) { Sim.LocationChanged-=Location;Sim.Sound-=Receive; }
             EndSession();
-            IsClient=false;Sim=null;Paused=false;Orders=default;LocalId=0;
+            inspecting=false;IsClient=false;Sim=null;Paused=false;Orders=default;LocalId=0;
             Input.Lock(false,false);
             Stage.Load(false,true);
             ShowTitle();
         }
         public void SetPause(bool pause)
         {
+            if(pause)inspecting=false;
             Paused=pause;Orders=default;
             if(Me!=null) Input.Sync(Me);
             Input.Lock(false,false);
@@ -107,13 +111,14 @@ namespace Abyss
             ReadNetwork(dt);
             ReadMenus();
             Input.Lock(CanPlay||wheel,!IsQA&&!wheel);
+            if(DeveloperProfile && Sim?.SlowMotion==true && !World.lift.Locked)dt/=3;
             Frame=Stopped?0:dt;
             SampleFrame(1,ref dt);
             if(Me!=null)
             {
                 var p=Me;
-                if(World.lift.Locked || p.Seated && p.pose==Pose.Sit) Input.Sync(p);
-                Intent command=Input.Poll(p,CanPlay && !World.lift.Locked,Now,Rules.player.sit_limit_deg,wheel);
+                if(World.lift.LockMovement || p.Seated && p.pose==Pose.Sit) Input.Sync(p);
+                Intent command=Input.Poll(p,CanPlay && !Inspecting && !World.lift.LockMovement,Now,Rules.player.sit_limit_deg,wheel);
                 if (Orders.choice!=Choice.None) {
                     command.choice=Orders.choice;command.arg=Orders.arg;command.arg2=Orders.arg2;command.item=Orders.item;
                     Orders=default;
@@ -136,6 +141,7 @@ namespace Abyss
             }
             Publish(dt);
             SampleFrame(2,ref dt);
+            if(VoicePreview)demoSpeech=Mathf.Max(0,demoSpeech-Frame);
             Stage.Update(Frame);
             SampleFrame(3,ref dt);
             TickAudio(Frame);

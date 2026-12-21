@@ -1,0 +1,2179 @@
+{
+  "name": "Skin4",
+  "sheet": "Скины/Король-джекпотов.png",
+  "source": "Blender/Вылазка/Library/skins.blend",
+  "sourceSHA256": "8a41367581ba650b750b87fd3bc0cae9a09857f4ee7cc507404f2468619c32ec",
+  "originalTriangles": 16784,
+  "triangles": 24108,
+  "parts": 84,
+  "nodes": [
+    {
+      "name": "Skin4",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Skin4.ArmL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        0.164,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.ArmL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ArmL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.164,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.10323,
+          -0.17656,
+          1.093
+        ],
+        [
+          0.39204,
+          0.16048,
+          1.335
+        ]
+      ],
+      "materials": [
+        "Base.Burnish",
+        "Base.Gilt",
+        "Base.Velvet",
+        "Base.Ivory",
+        "Base.Joint",
+        "Base.Pine"
+      ],
+      "verts": 513,
+      "triangles": 970,
+      "groups": []
+    },
+    {
+      "name": "Skin4.ArmR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        -0.164,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.ArmR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ArmR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.164,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.38975,
+          -0.17656,
+          1.093
+        ],
+        [
+          -0.09933,
+          0.16048,
+          1.335
+        ]
+      ],
+      "materials": [
+        "Base.Burnish",
+        "Base.Gilt",
+        "Base.Velvet",
+        "Base.Ivory",
+        "Base.Joint",
+        "Base.Pine"
+      ],
+      "verts": 513,
+      "triangles": 970,
+      "groups": []
+    },
+    {
+      "name": "Skin4.BootL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.14,
+        0.0,
+        0.099
+      ],
+      "origin": [
+        0.14,
+        0.0,
+        0.099
+      ]
+    },
+    {
+      "name": "Skin4.BootL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.BootL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.14,
+        0.0,
+        0.099
+      ],
+      "bounds": [
+        [
+          0.03,
+          -0.21666,
+          0.002
+        ],
+        [
+          0.25109,
+          0.1115,
+          0.235
+        ]
+      ],
+      "materials": [
+        "Base.Chain",
+        "Base.Joint",
+        "Base.Iron",
+        "Base.Gunmetal",
+        "Base.Gilt",
+        "Base.Hide"
+      ],
+      "verts": 489,
+      "triangles": 922,
+      "groups": []
+    },
+    {
+      "name": "Skin4.BootR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.14,
+        0.0,
+        0.099
+      ],
+      "origin": [
+        -0.14,
+        0.0,
+        0.099
+      ]
+    },
+    {
+      "name": "Skin4.BootR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.BootR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.14,
+        0.0,
+        0.099
+      ],
+      "bounds": [
+        [
+          -0.25,
+          -0.21666,
+          0.002
+        ],
+        [
+          -0.02891,
+          0.1115,
+          0.235
+        ]
+      ],
+      "materials": [
+        "Base.Chain",
+        "Base.Joint",
+        "Base.Iron",
+        "Base.Gunmetal",
+        "Base.Gilt",
+        "Base.Hide"
+      ],
+      "verts": 489,
+      "triangles": 922,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Chest",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.94
+      ]
+    },
+    {
+      "name": "Skin4.Chest.Cape",
+      "type": "EMPTY",
+      "parent": "Skin4.Chest",
+      "bone": "",
+      "local": [
+        0.0,
+        0.138,
+        0.324
+      ],
+      "origin": [
+        0.0,
+        0.138,
+        1.264
+      ]
+    },
+    {
+      "name": "Skin4.Chest.Cape.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Chest.Cape",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.138,
+        1.264
+      ],
+      "bounds": [
+        [
+          -0.263,
+          0.1095,
+          0.99395
+        ],
+        [
+          0.25845,
+          0.25718,
+          1.28641
+        ]
+      ],
+      "materials": [
+        "Base.Velvet",
+        "Base.Ivory",
+        "Base.Void",
+        "Base.Pine",
+        "Base.VelvetD",
+        "Base.Joint"
+      ],
+      "verts": 521,
+      "triangles": 958,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Chest.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Chest",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "bounds": [
+        [
+          -0.28547,
+          -0.254,
+          0.8845
+        ],
+        [
+          0.28547,
+          0.19415,
+          1.375
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Burnish",
+        "Base.Belt",
+        "Base.Bronze",
+        "Base.Velvet",
+        "Base.Fabric",
+        "Base.Ivory",
+        "Base.Joint",
+        "Base.Night",
+        "Base.Leaf",
+        "Base.Hide"
+      ],
+      "verts": 2021,
+      "triangles": 3806,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Chest.ShoulderL",
+      "type": "EMPTY",
+      "parent": "Skin4.Chest",
+      "bone": "",
+      "local": [
+        0.14,
+        -0.169,
+        0.277
+      ],
+      "origin": [
+        0.14,
+        -0.169,
+        1.217
+      ]
+    },
+    {
+      "name": "Skin4.Chest.ShoulderR",
+      "type": "EMPTY",
+      "parent": "Skin4.Chest",
+      "bone": "",
+      "local": [
+        -0.14,
+        -0.169,
+        0.277
+      ],
+      "origin": [
+        -0.14,
+        -0.169,
+        1.217
+      ]
+    },
+    {
+      "name": "Skin4.HandL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        0.537,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit0",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.09,
+        -0.048,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        -0.057,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit0.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL.Digit0",
+      "bone": "",
+      "local": [
+        0.04416,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        0.67116,
+        -0.057,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit0.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit0.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.67116,
+        -0.057,
+        1.213
+      ],
+      "bounds": [
+        [
+          0.65739,
+          -0.07077,
+          1.19208
+        ],
+        [
+          0.72239,
+          -0.04323,
+          1.22677
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit0.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        -0.057,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.61344,
+          -0.07167,
+          1.19895
+        ],
+        [
+          0.67144,
+          -0.04233,
+          1.22905
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit1",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.09,
+        -0.016,
+        0.001
+      ],
+      "origin": [
+        0.627,
+        -0.025,
+        1.215
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit1.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL.Digit1",
+      "bone": "",
+      "local": [
+        0.04944,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        0.67644,
+        -0.025,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit1.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit1.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.67644,
+        -0.025,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.66267,
+          -0.03877,
+          1.19293
+        ],
+        [
+          0.73328,
+          -0.01123,
+          1.22777
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit1.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        -0.025,
+        1.215
+      ],
+      "bounds": [
+        [
+          0.61344,
+          -0.03967,
+          1.19995
+        ],
+        [
+          0.67669,
+          -0.01033,
+          1.23005
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit2",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.09,
+        0.016,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        0.007,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit2.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL.Digit2",
+      "bone": "",
+      "local": [
+        0.04464,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        0.67164,
+        0.007,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit2.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit2.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.67164,
+        0.007,
+        1.213
+      ],
+      "bounds": [
+        [
+          0.65787,
+          -0.00677,
+          1.19206
+        ],
+        [
+          0.72338,
+          0.02077,
+          1.22677
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit2.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        0.007,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.61344,
+          -0.00767,
+          1.19895
+        ],
+        [
+          0.67192,
+          0.02167,
+          1.22905
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit3",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.09,
+        0.048,
+        -0.001
+      ],
+      "origin": [
+        0.627,
+        0.039,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit3.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL.Digit3",
+      "bone": "",
+      "local": [
+        0.03552,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        0.66252,
+        0.039,
+        1.212
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit3.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit3.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.66252,
+        0.039,
+        1.212
+      ],
+      "bounds": [
+        [
+          0.64875,
+          0.02523,
+          1.19145
+        ],
+        [
+          0.70467,
+          0.05277,
+          1.22577
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit3.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.627,
+        0.039,
+        1.213
+      ],
+      "bounds": [
+        [
+          0.61344,
+          0.02433,
+          1.19795
+        ],
+        [
+          0.66287,
+          0.05367,
+          1.22805
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit4",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.037,
+        -0.039,
+        -0.007
+      ],
+      "origin": [
+        0.574,
+        -0.048,
+        1.207
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit4.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandL.Digit4",
+      "bone": "",
+      "local": [
+        0.0384,
+        -0.024,
+        -0.013
+      ],
+      "origin": [
+        0.6124,
+        -0.072,
+        1.194
+      ]
+    },
+    {
+      "name": "Skin4.HandL.Digit4.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit4.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.6124,
+        -0.072,
+        1.194
+      ],
+      "bounds": [
+        [
+          0.59494,
+          -0.08946,
+          1.1733
+        ],
+        [
+          0.65756,
+          -0.05454,
+          1.21146
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Digit4.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL.Digit4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.574,
+        -0.048,
+        1.207
+      ],
+      "bounds": [
+        [
+          0.55681,
+          -0.08442,
+          1.17979
+        ],
+        [
+          0.62124,
+          -0.0294,
+          1.22608
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.537,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.52225,
+          -0.06998,
+          1.16796
+        ],
+        [
+          0.63326,
+          0.0525,
+          1.263
+        ]
+      ],
+      "materials": [
+        "Base.Burnish",
+        "Base.Gilt",
+        "Base.Edge"
+      ],
+      "verts": 158,
+      "triangles": 292,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        -0.537,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit0",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        -0.09,
+        -0.048,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        -0.057,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit0.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR.Digit0",
+      "bone": "",
+      "local": [
+        -0.04416,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        -0.67116,
+        -0.057,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit0.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit0.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.67116,
+        -0.057,
+        1.213
+      ],
+      "bounds": [
+        [
+          -0.72239,
+          -0.07077,
+          1.19208
+        ],
+        [
+          -0.65739,
+          -0.04323,
+          1.22677
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit0.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        -0.057,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.67144,
+          -0.07167,
+          1.19895
+        ],
+        [
+          -0.61195,
+          -0.04233,
+          1.22905
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit1",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        -0.09,
+        -0.016,
+        0.001
+      ],
+      "origin": [
+        -0.627,
+        -0.025,
+        1.215
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit1.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR.Digit1",
+      "bone": "",
+      "local": [
+        -0.04944,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        -0.67644,
+        -0.025,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit1.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit1.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.67644,
+        -0.025,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.73328,
+          -0.03877,
+          1.19293
+        ],
+        [
+          -0.66267,
+          -0.01123,
+          1.22777
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit1.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        -0.025,
+        1.215
+      ],
+      "bounds": [
+        [
+          -0.67669,
+          -0.03967,
+          1.19995
+        ],
+        [
+          -0.61195,
+          -0.01033,
+          1.23005
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit2",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        -0.09,
+        0.016,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        0.007,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit2.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR.Digit2",
+      "bone": "",
+      "local": [
+        -0.04464,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        -0.67164,
+        0.007,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit2.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit2.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.67164,
+        0.007,
+        1.213
+      ],
+      "bounds": [
+        [
+          -0.72338,
+          -0.00677,
+          1.19206
+        ],
+        [
+          -0.65787,
+          0.02077,
+          1.22677
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit2.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        0.007,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.67192,
+          -0.00767,
+          1.19895
+        ],
+        [
+          -0.61195,
+          0.02167,
+          1.22905
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit3",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        -0.09,
+        0.048,
+        -0.001
+      ],
+      "origin": [
+        -0.627,
+        0.039,
+        1.213
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit3.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR.Digit3",
+      "bone": "",
+      "local": [
+        -0.03552,
+        0.0,
+        -0.001
+      ],
+      "origin": [
+        -0.66252,
+        0.039,
+        1.212
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit3.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit3.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.66252,
+        0.039,
+        1.212
+      ],
+      "bounds": [
+        [
+          -0.70467,
+          0.02523,
+          1.19145
+        ],
+        [
+          -0.64875,
+          0.05277,
+          1.22577
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit3.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.627,
+        0.039,
+        1.213
+      ],
+      "bounds": [
+        [
+          -0.66287,
+          0.02433,
+          1.19795
+        ],
+        [
+          -0.61195,
+          0.05367,
+          1.22805
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit4",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        -0.037,
+        -0.039,
+        -0.007
+      ],
+      "origin": [
+        -0.574,
+        -0.048,
+        1.207
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit4.Fold",
+      "type": "EMPTY",
+      "parent": "Skin4.HandR.Digit4",
+      "bone": "",
+      "local": [
+        -0.0384,
+        -0.024,
+        -0.013
+      ],
+      "origin": [
+        -0.6124,
+        -0.072,
+        1.194
+      ]
+    },
+    {
+      "name": "Skin4.HandR.Digit4.Fold.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit4.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.6124,
+        -0.072,
+        1.194
+      ],
+      "bounds": [
+        [
+          -0.65756,
+          -0.08946,
+          1.1733
+        ],
+        [
+          -0.59494,
+          -0.05454,
+          1.21146
+        ]
+      ],
+      "materials": [
+        "Base.Gilt"
+      ],
+      "verts": 54,
+      "triangles": 100,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Digit4.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR.Digit4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.574,
+        -0.048,
+        1.207
+      ],
+      "bounds": [
+        [
+          -0.62124,
+          -0.08442,
+          1.17979
+        ],
+        [
+          -0.55492,
+          -0.0294,
+          1.22608
+        ]
+      ],
+      "materials": [
+        "Base.Edge",
+        "Base.Gilt"
+      ],
+      "verts": 44,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Skin4.HandR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.HandR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.537,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.63326,
+          -0.06998,
+          1.16796
+        ],
+        [
+          -0.51996,
+          0.0525,
+          1.263
+        ]
+      ],
+      "materials": [
+        "Base.Burnish",
+        "Base.Gilt",
+        "Base.Edge"
+      ],
+      "verts": 158,
+      "triangles": 292,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Head",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.036,
+        1.32
+      ],
+      "origin": [
+        0.0,
+        -0.036,
+        1.32
+      ]
+    },
+    {
+      "name": "Skin4.Head.EyeL",
+      "type": "EMPTY",
+      "parent": "Skin4.Head",
+      "bone": "",
+      "local": [
+        0.094,
+        -0.223,
+        0.247
+      ],
+      "origin": [
+        0.094,
+        -0.259,
+        1.567
+      ]
+    },
+    {
+      "name": "Skin4.Head.EyeL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Head.EyeL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.094,
+        -0.259,
+        1.567
+      ],
+      "bounds": [
+        [
+          0.06957,
+          -0.28706,
+          1.538
+        ],
+        [
+          0.12,
+          -0.24029,
+          1.596
+        ]
+      ],
+      "materials": [
+        "Base.Leaf",
+        "Base.GreenText",
+        "Base.Star"
+      ],
+      "verts": 101,
+      "triangles": 190,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Head.EyeR",
+      "type": "EMPTY",
+      "parent": "Skin4.Head",
+      "bone": "",
+      "local": [
+        -0.094,
+        -0.223,
+        0.247
+      ],
+      "origin": [
+        -0.094,
+        -0.259,
+        1.567
+      ]
+    },
+    {
+      "name": "Skin4.Head.EyeR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Head.EyeR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.094,
+        -0.259,
+        1.567
+      ],
+      "bounds": [
+        [
+          -0.11843,
+          -0.28706,
+          1.538
+        ],
+        [
+          -0.068,
+          -0.24029,
+          1.596
+        ]
+      ],
+      "materials": [
+        "Base.Leaf",
+        "Base.GreenText",
+        "Base.Star"
+      ],
+      "verts": 101,
+      "triangles": 190,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Head.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Head",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.036,
+        1.32
+      ],
+      "bounds": [
+        [
+          -0.29249,
+          -0.303,
+          1.335
+        ],
+        [
+          0.25685,
+          0.243,
+          1.98407
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Joint",
+        "Base.Edge",
+        "Base.Burnish",
+        "Base.VelvetD",
+        "Base.Jade",
+        "Base.Teal",
+        "Base.Leaf",
+        "Base.GreenText"
+      ],
+      "verts": 2337,
+      "triangles": 4462,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Head.Smile",
+      "type": "EMPTY",
+      "parent": "Skin4.Head",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.056,
+        0.144
+      ],
+      "origin": [
+        0.0,
+        -0.092,
+        1.464
+      ]
+    },
+    {
+      "name": "Skin4.Head.Smile.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Head.Smile",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.092,
+        1.464
+      ],
+      "bounds": [
+        [
+          -0.17198,
+          -0.2665,
+          1.31653
+        ],
+        [
+          0.17198,
+          -0.0681,
+          1.46657
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Joint",
+        "Base.Edge"
+      ],
+      "verts": 378,
+      "triangles": 712,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Hip",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.802
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.802
+      ]
+    },
+    {
+      "name": "Skin4.Hip.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Hip",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.802
+      ],
+      "bounds": [
+        [
+          -0.22076,
+          -0.199,
+          0.759
+        ],
+        [
+          0.22076,
+          0.17976,
+          0.9775
+        ]
+      ],
+      "materials": [
+        "Base.VelvetD",
+        "Base.Belt",
+        "Base.Hide",
+        "Base.Bronze",
+        "Base.Gilt",
+        "Base.Edge",
+        "Base.Chain",
+        "Base.Brassy"
+      ],
+      "verts": 884,
+      "triangles": 1652,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Hip.Pouch",
+      "type": "EMPTY",
+      "parent": "Skin4.Hip",
+      "bone": "",
+      "local": [
+        -0.19,
+        -0.108,
+        0.091
+      ],
+      "origin": [
+        -0.19,
+        -0.108,
+        0.893
+      ]
+    },
+    {
+      "name": "Skin4.Hip.Pouch.Geo",
+      "type": "MESH",
+      "parent": "Skin4.Hip.Pouch",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.19,
+        -0.108,
+        0.893
+      ],
+      "bounds": [
+        [
+          -0.29509,
+          -0.2245,
+          0.733
+        ],
+        [
+          -0.08491,
+          -0.02094,
+          0.99601
+        ]
+      ],
+      "materials": [
+        "Base.Bark",
+        "Base.Hide",
+        "Base.Gilt",
+        "Base.Edge",
+        "Base.Burnish",
+        "Base.Night"
+      ],
+      "verts": 839,
+      "triangles": 1586,
+      "groups": []
+    },
+    {
+      "name": "Skin4.ShinL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.133,
+        0.0,
+        0.452
+      ],
+      "origin": [
+        0.133,
+        0.0,
+        0.452
+      ]
+    },
+    {
+      "name": "Skin4.ShinL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ShinL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.133,
+        0.0,
+        0.452
+      ],
+      "bounds": [
+        [
+          0.026,
+          -0.123,
+          0.096
+        ],
+        [
+          0.24,
+          0.112,
+          0.514
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Chain",
+        "Base.Bronze",
+        "Base.Pine",
+        "Base.Edge",
+        "Base.Iron",
+        "Base.VelvetD",
+        "Base.Velvet"
+      ],
+      "verts": 445,
+      "triangles": 846,
+      "groups": []
+    },
+    {
+      "name": "Skin4.ShinR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.133,
+        0.0,
+        0.452
+      ],
+      "origin": [
+        -0.133,
+        0.0,
+        0.452
+      ]
+    },
+    {
+      "name": "Skin4.ShinR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ShinR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.133,
+        0.0,
+        0.452
+      ],
+      "bounds": [
+        [
+          -0.24,
+          -0.123,
+          0.096
+        ],
+        [
+          -0.026,
+          0.112,
+          0.514
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Chain",
+        "Base.Bronze",
+        "Base.Pine",
+        "Base.Edge",
+        "Base.Iron",
+        "Base.VelvetD",
+        "Base.Velvet"
+      ],
+      "verts": 445,
+      "triangles": 846,
+      "groups": []
+    },
+    {
+      "name": "Skin4.SleeveL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        0.355,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.SleeveL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.SleeveL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.355,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          0.32193,
+          -0.05233,
+          1.17
+        ],
+        [
+          0.547,
+          0.03433,
+          1.258
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Burnish"
+      ],
+      "verts": 154,
+      "triangles": 288,
+      "groups": []
+    },
+    {
+      "name": "Skin4.SleeveR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      "origin": [
+        -0.355,
+        -0.009,
+        1.214
+      ]
+    },
+    {
+      "name": "Skin4.SleeveR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.SleeveR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.355,
+        -0.009,
+        1.214
+      ],
+      "bounds": [
+        [
+          -0.547,
+          -0.05233,
+          1.17
+        ],
+        [
+          -0.31981,
+          0.03433,
+          1.258
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Burnish"
+      ],
+      "verts": 154,
+      "triangles": 288,
+      "groups": []
+    },
+    {
+      "name": "Skin4.Sole",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Skin4.ThighL",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        0.129,
+        0.0,
+        0.802
+      ],
+      "origin": [
+        0.129,
+        0.0,
+        0.802
+      ]
+    },
+    {
+      "name": "Skin4.ThighL.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ThighL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.129,
+        0.0,
+        0.802
+      ],
+      "bounds": [
+        [
+          -0.00067,
+          -0.22769,
+          0.385
+        ],
+        [
+          0.33923,
+          0.21584,
+          0.92189
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.VelvetD",
+        "Base.Velvet",
+        "Base.Belt",
+        "Base.Edge",
+        "Base.Leaf",
+        "Base.Burnish"
+      ],
+      "verts": 559,
+      "triangles": 1058,
+      "groups": []
+    },
+    {
+      "name": "Skin4.ThighR",
+      "type": "EMPTY",
+      "parent": "Skin4",
+      "bone": "",
+      "local": [
+        -0.129,
+        0.0,
+        0.802
+      ],
+      "origin": [
+        -0.129,
+        0.0,
+        0.802
+      ]
+    },
+    {
+      "name": "Skin4.ThighR.Geo",
+      "type": "MESH",
+      "parent": "Skin4.ThighR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.129,
+        0.0,
+        0.802
+      ],
+      "bounds": [
+        [
+          -0.33923,
+          -0.22769,
+          0.385
+        ],
+        [
+          0.00067,
+          0.21584,
+          0.92189
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.VelvetD",
+        "Base.Velvet",
+        "Base.Belt",
+        "Base.Edge",
+        "Base.Leaf",
+        "Base.Burnish"
+      ],
+      "verts": 559,
+      "triangles": 1058,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "92043f4b1364db85045920ffd56fe7931bbeae36ac970041449a3d84a8f49558"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Table",
+  "sheet": "Каминный-уголок/06-Столик.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 1884,
+  "triangles": 4016,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Table",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Table.Geo",
+      "type": "MESH",
+      "parent": "Table",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.68487,
+          -0.68488,
+          0.0
+        ],
+        [
+          0.68491,
+          0.6849,
+          0.53
+        ]
+      ],
+      "materials": [
+        "Base.SnugOak",
+        "Base.SnugChip",
+        "Base.SnugBoard",
+        "Base.SnugIron",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortBlaze",
+        "Base.SnugEdge"
+      ],
+      "verts": 2096,
+      "triangles": 4016,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "7c79d6b4f9ed9a9c89cbb4c5332497a409db3338c962b1462b1edacfdc490a72"
+}

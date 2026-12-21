@@ -1,0 +1,770 @@
+{
+  "InnMortar": {
+    "color": "24192c",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnMortar.png"
+  },
+  "InnPlaster": {
+    "color": "773742",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnPlaster.png"
+  },
+  "InnPaver": {
+    "color": "4b4764",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnPaver.png"
+  },
+  "InnBasalt": {
+    "color": "514b68",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnBasalt.png"
+  },
+  "InnArch": {
+    "color": "736780",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnArch.png"
+  },
+  "InnAshlar": {
+    "color": "554660",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnAshlar.png"
+  },
+  "InnGrout": {
+    "color": "322642",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnGrout.png"
+  },
+  "InnLintel": {
+    "color": "683128",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnLintel.png"
+  },
+  "InnElm": {
+    "color": "713125",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnElm.png"
+  },
+  "InnHoney": {
+    "color": "af5126",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnHoney.png"
+  },
+  "InnTread": {
+    "color": "a34222",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnTread.png"
+  },
+  "InnBoard": {
+    "color": "692826",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnBoard.png"
+  },
+  "InnSeat": {
+    "color": "5e2524",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnSeat.png"
+  },
+  "InnWax": {
+    "color": "782d24",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnWax.png"
+  },
+  "InnSplit": {
+    "color": "371d28",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnSplit.png"
+  },
+  "InnStave": {
+    "color": "ba5820",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnStave.png"
+  },
+  "InnCask": {
+    "color": "ca6425",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnCask.png"
+  },
+  "InnRings": {
+    "color": "d57626",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnRings.png"
+  },
+  "InnEnd": {
+    "color": "b25422",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/InnEnd.png"
+  },
+  "InnBand": {
+    "color": "332334",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/InnBand.png"
+  },
+  "InnStrap": {
+    "color": "753d26",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/InnStrap.png"
+  },
+  "InnLatten": {
+    "color": "c16b20",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/InnLatten.png"
+  },
+  "InnPane": {
+    "color": "ffac1f",
+    "emission": 0.816,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/InnPane.png"
+  },
+  "PortGold": {
+    "color": "efa229",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortGold.png"
+  },
+  "PortBlaze": {
+    "color": "ffbf40",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortBlaze.png"
+  },
+  "PortAged": {
+    "color": "a84f16",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortAged.png"
+  },
+  "PortRust": {
+    "color": "693835",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortRust.png"
+  },
+  "PortIron": {
+    "color": "36283b",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortIron.png"
+  },
+  "PortSteel": {
+    "color": "4b3b50",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/PortSteel.png"
+  },
+  "PortRose": {
+    "color": "83152b",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/PortRose.png"
+  },
+  "PortRed": {
+    "color": "b2182c",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortRed.png"
+  },
+  "PortCord": {
+    "color": "711128",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortCord.png"
+  },
+  "PortGlass": {
+    "color": "ff9c19",
+    "emission": 1.72,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortGlass.png"
+  },
+  "PortFace": {
+    "color": "14132a",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortFace.png"
+  },
+  "PortLac": {
+    "color": "f2360a",
+    "emission": 0.57,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortLac.png"
+  },
+  "PortPearl": {
+    "color": "ffe599",
+    "emission": 0.46,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortPearl.png"
+  },
+  "PortBlue": {
+    "color": "0db3ed",
+    "emission": 1.33,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/PortBlue.png"
+  },
+  "SnugSlate": {
+    "color": "413853",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugSlate.png"
+  },
+  "SnugBlue": {
+    "color": "474260",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugBlue.png"
+  },
+  "SnugAsh": {
+    "color": "35263b",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugAsh.png"
+  },
+  "SnugSoot": {
+    "color": "271723",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugSoot.png"
+  },
+  "SnugIron": {
+    "color": "302134",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SnugIron.png"
+  },
+  "SnugEdge": {
+    "color": "584352",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SnugEdge.png"
+  },
+  "SnugElm": {
+    "color": "94252a",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugElm.png"
+  },
+  "SnugChip": {
+    "color": "bb4821",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugChip.png"
+  },
+  "SnugPine": {
+    "color": "e78137",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugPine.png"
+  },
+  "SnugBark": {
+    "color": "502230",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugBark.png"
+  },
+  "SnugBlack": {
+    "color": "3b1821",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugBlack.png"
+  },
+  "SnugAshes": {
+    "color": "b12f13",
+    "emission": 0.28,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugAshes.png"
+  },
+  "SnugEmber": {
+    "color": "f34904",
+    "emission": 1.852,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugEmber.png"
+  },
+  "SnugFlame": {
+    "color": "ff4a00",
+    "emission": 1.335,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugFlame.png"
+  },
+  "SnugLight": {
+    "color": "ff9801",
+    "emission": 2.127,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugLight.png"
+  },
+  "SnugWhite": {
+    "color": "fff160",
+    "emission": 3.654,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugWhite.png"
+  },
+  "SnugWax": {
+    "color": "ffb341",
+    "emission": 0.19,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugWax.png"
+  },
+  "SnugDrop": {
+    "color": "ffdf79",
+    "emission": 0.32,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugDrop.png"
+  },
+  "SnugWelt": {
+    "color": "650d24",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugWelt.png"
+  },
+  "SnugVelvet": {
+    "color": "ab142b",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugVelvet.png"
+  },
+  "SnugCrease": {
+    "color": "3c0d29",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugCrease.png"
+  },
+  "SnugPiping": {
+    "color": "c63425",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugPiping.png"
+  },
+  "SnugRug": {
+    "color": "931428",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SnugRug.png"
+  },
+  "SnugBoard": {
+    "color": "953126",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugBoard.png"
+  },
+  "SnugOak": {
+    "color": "7e2920",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SnugOak.png"
+  },
+  "SmithPlank": {
+    "color": "ab3520",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithPlank.png"
+  },
+  "SmithJoint": {
+    "color": "701e17",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithJoint.png"
+  },
+  "SmithBead": {
+    "color": "e25919",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithBead.png"
+  },
+  "SmithOak": {
+    "color": "631629",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithOak.png"
+  },
+  "SmithTusk": {
+    "color": "972714",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithTusk.png"
+  },
+  "SmithBand": {
+    "color": "b95513",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithBand.png"
+  },
+  "SmithGold": {
+    "color": "f39a16",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithGold.png"
+  },
+  "SmithGlow": {
+    "color": "ffc43a",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithGlow.png"
+  },
+  "SmithDark": {
+    "color": "181326",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithDark.png"
+  },
+  "SmithSteel": {
+    "color": "3e3253",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithSteel.png"
+  },
+  "SmithIron": {
+    "color": "5d5576",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithIron.png"
+  },
+  "SmithEdge": {
+    "color": "a197b4",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithEdge.png"
+  },
+  "SmithCast": {
+    "color": "5c516d",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithCast.png"
+  },
+  "SmithOx": {
+    "color": "0c3446",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithOx.png"
+  },
+  "SmithOxL": {
+    "color": "0d4658",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithOxL.png"
+  },
+  "SmithOxD": {
+    "color": "12243b",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.48,
+    "texture": "Textures/Tavern/SmithOxD.png"
+  },
+  "SmithTile": {
+    "color": "18143a",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithTile.png"
+  },
+  "SmithAzure": {
+    "color": "1224a5",
+    "emission": 0.102,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithAzure.png"
+  },
+  "SmithInlay": {
+    "color": "12a6ba",
+    "emission": 0.38,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithInlay.png"
+  },
+  "SmithPlasma": {
+    "color": "00deff",
+    "emission": 2.797,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithPlasma.png"
+  },
+  "SmithWine": {
+    "color": "8b0b22",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithWine.png"
+  },
+  "SmithRed": {
+    "color": "ce1921",
+    "emission": 0.046,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithRed.png"
+  },
+  "SmithRuby": {
+    "color": "fc2510",
+    "emission": 0.87,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithRuby.png"
+  },
+  "SmithCoal": {
+    "color": "ff9812",
+    "emission": 1.874,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithCoal.png"
+  },
+  "SmithJade": {
+    "color": "03bc32",
+    "emission": 0.291,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithJade.png"
+  },
+  "SmithLeaf": {
+    "color": "48ee12",
+    "emission": 0.627,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithLeaf.png"
+  },
+  "SmithDeep": {
+    "color": "0a47b9",
+    "emission": 0.679,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithDeep.png"
+  },
+  "SmithSand": {
+    "color": "5dedff",
+    "emission": 1.084,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithSand.png"
+  },
+  "SmithFoam": {
+    "color": "bcffff",
+    "emission": 1.613,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithFoam.png"
+  },
+  "SmithParch": {
+    "color": "e3b272",
+    "emission": 0.216,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithParch.png"
+  },
+  "SmithHide": {
+    "color": "621723",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithHide.png"
+  },
+  "SmithGlass": {
+    "color": "459bfa",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 0.422,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithGlass.png"
+  },
+  "SmithFace": {
+    "color": "625477",
+    "emission": 0,
+    "metallic": 0.61,
+    "opacity": 1,
+    "smoothness": 0.59,
+    "texture": "Textures/Tavern/SmithFace.png"
+  },
+  "SmithDigits": {
+    "color": "fff3cd",
+    "emission": 0.934,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.34,
+    "texture": "Textures/Tavern/SmithDigits.png"
+  }
+}

@@ -271,5 +271,37 @@
   "env": "292647",
   "ambient": 0.32,
   "glare_threshold": 1.1,
-  "glare_strength": 0.32
+  "glare_strength": 0.32,
+  "inn": {
+    "fill": 0.51,
+    "tint": "efddce",
+    "ambient": "97889c",
+    "lampGain": 1.26,
+    "bounceGain": 1.35,
+    "exposureEV": 0.34
+  },
+  "factory": {
+    "exposureEV": -0.31,
+    "moon": 0.13,
+    "ambient": "485574",
+    "shade": "17233a",
+    "light": "ffae51",
+    "chamber": 36,
+    "island": 30,
+    "failing": 16,
+    "aisle": 36,
+    "desk": 1.08,
+    "taskTint": "ff953d",
+    "arch": 1.64,
+    "signal": 1.54,
+    "falloff_m": 8.68,
+    "beam_deg": 92,
+    "core_deg": 41,
+    "scatter": 0.102,
+    "sway_deg": 3.746,
+    "mist": 0.043,
+    "shadeOffset_m": -6.368,
+    "fright_m": 5.432,
+    "vanish_s": 0.813
+  }
 }

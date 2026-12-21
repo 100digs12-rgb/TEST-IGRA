@@ -1,0 +1,14 @@
+{
+  "patrol_m": 2.92,
+  "patrolSpeed_m_s": 1.1,
+  "step_m": 0.369,
+  "pick_s": 0.784,
+  "carry_s": 1.015,
+  "reach_s": 1.588,
+  "scoop_s": 1.73,
+  "leave_s": 2.36,
+  "throw_s": 3.0,
+  "flight_s": 0.302,
+  "kettlePosition_m": -1.016,
+  "bowlPosition_m": -0.793
+}

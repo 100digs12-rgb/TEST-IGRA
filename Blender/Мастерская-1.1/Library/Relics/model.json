@@ -1,0 +1,233 @@
+{
+  "name": "Relics",
+  "sheet": "Подвал/Ковка/Полка.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 3644,
+  "triangles": 3688,
+  "parts": 12,
+  "nodes": [
+    {
+      "name": "Relics",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Relics.Geo",
+      "type": "MESH",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.311,
+          -0.41081,
+          -0.004
+        ],
+        [
+          1.311,
+          0.4025,
+          1.2995
+        ]
+      ],
+      "materials": [
+        "Base.SmithDark",
+        "Base.SmithTile",
+        "Base.SmithPlank",
+        "Base.SmithBead",
+        "Base.SmithOak",
+        "Base.SmithTusk",
+        "Base.SmithBand",
+        "Base.SmithGlow",
+        "Base.SmithGold",
+        "Base.SmithJoint",
+        "Base.SmithSteel"
+      ],
+      "verts": 1952,
+      "triangles": 3688,
+      "groups": []
+    },
+    {
+      "name": "Relics.Socket0",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        -0.968,
+        -0.06,
+        0.08
+      ],
+      "origin": [
+        -0.968,
+        -0.06,
+        0.08
+      ]
+    },
+    {
+      "name": "Relics.Socket1",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        -0.484,
+        -0.06,
+        0.08
+      ],
+      "origin": [
+        -0.484,
+        -0.06,
+        0.08
+      ]
+    },
+    {
+      "name": "Relics.Socket2",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06,
+        0.08
+      ],
+      "origin": [
+        0.0,
+        -0.06,
+        0.08
+      ]
+    },
+    {
+      "name": "Relics.Socket3",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.484,
+        -0.06,
+        0.08
+      ],
+      "origin": [
+        0.484,
+        -0.06,
+        0.08
+      ]
+    },
+    {
+      "name": "Relics.Socket4",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.968,
+        -0.06,
+        0.08
+      ],
+      "origin": [
+        0.968,
+        -0.06,
+        0.08
+      ]
+    },
+    {
+      "name": "Relics.Socket5",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        -0.968,
+        -0.06,
+        0.651
+      ],
+      "origin": [
+        -0.968,
+        -0.06,
+        0.651
+      ]
+    },
+    {
+      "name": "Relics.Socket6",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        -0.484,
+        -0.06,
+        0.651
+      ],
+      "origin": [
+        -0.484,
+        -0.06,
+        0.651
+      ]
+    },
+    {
+      "name": "Relics.Socket7",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06,
+        0.651
+      ],
+      "origin": [
+        0.0,
+        -0.06,
+        0.651
+      ]
+    },
+    {
+      "name": "Relics.Socket8",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.484,
+        -0.06,
+        0.651
+      ],
+      "origin": [
+        0.484,
+        -0.06,
+        0.651
+      ]
+    },
+    {
+      "name": "Relics.Socket9",
+      "type": "EMPTY",
+      "parent": "Relics",
+      "bone": "",
+      "local": [
+        0.968,
+        -0.06,
+        0.651
+      ],
+      "origin": [
+        0.968,
+        -0.06,
+        0.651
+      ]
+    }
+  ],
+  "exportSHA256": "59cd4999137aa5cb356e3b6a8bf0f87bbe78b3d6694dddd25e1a17e80b537500"
+}

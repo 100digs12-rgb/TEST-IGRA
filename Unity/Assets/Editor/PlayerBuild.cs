@@ -37,7 +37,7 @@ namespace Abyss.Editor
             PlayerSettings.forceSingleInstance=false;
             PlayerSettings.SplashScreen.show=false;
             PlayerSettings.SplashScreen.showUnityLogo=false;
-            PlayerSettings.bundleVersion="1.0.0";
+            PlayerSettings.bundleVersion="1.1.0";
             PlayerSettings.visibleInBackground=true;
             foreach(string key in SceneNames)
             {
@@ -71,10 +71,13 @@ namespace Abyss.Editor
             foreach(var path in Directory.GetFiles("Assets/Resources/Sound","*.wav"))
                 if(AssetImporter.GetAtPath(path.Replace('\\','/')) is AudioImporter audio && AssetRules.SetPCM(audio))
                     audio.SaveAndReimport();
-            string tag=Arg("-releaseTag","Test-1.0");
+            string tag=Arg("-releaseTag","Test-1.1");
             if(!System.Text.RegularExpressions.Regex.IsMatch(tag, @"^[\w][\w.-]{0,35}$"))
                 throw new ArgumentException("Некорректное имя сборки");
-            bool qa=tag!="Test-1.0";
+            if(tag.Equals("Test-1.0",StringComparison.OrdinalIgnoreCase))
+                throw new ArgumentException("Сборка 1.0 хранится отдельно. Укажите новую папку.");
+            bool qa=!tag.Equals("Test-1.1",StringComparison.OrdinalIgnoreCase) &&
+                !tag.Equals("Test-1.1-Preview",StringComparison.OrdinalIgnoreCase);
             string folder=Path.Combine(Root,"Builds/Windows",tag);
             Directory.CreateDirectory(folder);
             var build=new BuildPlayerOptions {

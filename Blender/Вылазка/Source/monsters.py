@@ -30,7 +30,7 @@ def fire_eye(a,r):
     a.orb((0,-.629*r,0),(.31*r,.104*r,.32*r),'Hex',9,4)
     a.orb((.037*r,-.711*r,.056*r),(.152*r,.083*r,.155*r),'Filament',7,4)
 
-def mouse(a):
+def mouse(a,dress=None):
     # The belly follows a line of progressively wider elliptical cross sections towards the tail.
     rows=[
         (-.306,.02,.162,.024),(-.28,.071,.168,.044),(-.22,.10,.176,.072),(-.174,.122,.185,.102),
@@ -70,6 +70,7 @@ def mouse(a):
                         for side in (-1,1):
                             b.bar((.034*side,-.009,i*.024),(.059*side,-.002,i*.024+.003),.0035,.0044,'ToyLight')
                             b.bar((i*.029,-.009,.034*side),(i*.029+.003,-.003,.049*side),.0035,.0044,'ToyLight')
+                if dress:dress.muzzle(b,s)
                 with b.bind((s*.094,-.205,.218),Rz(s*.685)):
                     fire_eye(b,.0279)
                 for i in range(2):
@@ -88,7 +89,9 @@ def mouse(a):
             b.cyl((0,.042,.341),.039,.014,'Brassy',10,.003,edge='Gilt')
             b.cyl((0,.042,.352),.022,.013,'Bronze',10,.003)
             b.disc((0,.226,.139),.027,.023,'Brassy',10,.004,edge='Gilt')
+        if dress:dress.mechanism(b)
         with b.part("Key",(0,.042,.176)) as w:
+            if dress:dress.stem(w)
             w.cyl((0,0,.024),.014,.055,'Brassy',10,.002)
             w.cyl((0,0,.053),.019,.026,'Gilt',10,.003,edge='Brassy')
             w.box((0,0,.063),(.068,.023,.031),'Brassy',.004,edge='Gilt')
@@ -99,27 +102,33 @@ def mouse(a):
         for i,s in enumerate((-1,1)):
             with b.part("Ear"+str(i),(s*.114,-.115,.091)) as ear:
                 with ear.bind((.048*s,0,.052),Rz(s*.525)@Ry(.534*s)@Rx(-.228)):
-                    ear.orb((0,0,0),(.078,.029,.098),'Denim',14,8)
-                    ear.orb((0,-.018,0),(.069,.016,.083),'Scar',14,6)
+                    if dress:dress.shell(ear)
+                    else:
+                        ear.orb((0,0,0),(.078,.029,.098),'Denim',14,8)
+                        ear.orb((0,-.018,0),(.069,.016,.083),'Scar',14,6)
                     ear.hoop((0,-.014,0),.072,.0076,'Denim',18,5,ratio=1.217)
                     for q in circle(12):
                         ear.bar((.075*cos(q),-.011,.091*sin(q)),(.058*cos(q),-.027,.074*sin(q)),.0037,.0042,'Teddy')
             for j,(y,x) in enumerate([(-.137,.093),(.109,.115)]):
                 with b.part("Leg"+str(i+j*2),(s*x,y,-.079)) as leg:
+                    if dress:dress.sleeve(leg,s)
                     leg.orb((-s*.009,0,.009),.025,'Bronze',8,5)
                     leg.cyl((s*.018,0,0),.014,.015,'Brassy',9,.003,Ry(pi/2),edge='Gilt')
                     helix(leg,(0,0,-.007),(.013*s,-.009,-.057),.013,.0058,2.81,'Brassy',5,9)
                     with leg.part("Foot",(.014*s,-.009,-.061)) as foot:
+                        if dress:dress.paw(foot)
                         foot.orb((0,-.006,-.013),(.036,.039,.021),'ToyLight',9,5,power_z=.77)
                         for k in (-1,0,1):
                             foot.orb((k*.017,-.031,-.018),(.012,.017,.014),'ToyLight',7,4)
         with b.part("Tail",(0,.229,-.031)) as tail:
+            if dress:return dress.cable(tail)
             tail.tube([(0,0,0),(.045,.056,-.014),(.112,.095,-.051),(.193,.097,-.104),
                 (.233,.056,-.129),(.251,-.051,-.13),(.197,-.14,-.13)],[.016,.014,.013,.012,.011,.01,.01],'Circus',7)
             tail.cyl((.19,-.144,-.128),.014,.029,'Brassy',9,.002,Rx(pi/2)@Ry(-.641),edge='Gilt')
 
-def boot(a,s):
-    a.cyl((0,0,-.049),.038,.229,'Iron',9,.006,edge='Tarnish')
+def boot(a,s,dress=None):
+    if dress:dress.shoe(a,s)
+    else:a.cyl((0,0,-.049),.038,.229,'Iron',9,.006,edge='Tarnish')
     a.cyl((0,0,-.182),.07,.15,'Coal',10,.012,edge='Iron')
     for z in (-.126,-.23):
         a.cyl((0,0,z),.081,.029,'Iron',10,.005,edge='Tarnish')
@@ -171,11 +180,13 @@ def drum(a):
             a.disc((s*.093,.316,.024+.099*k),.012,.013,'Gilt',7,.003,edge='Bronze')
     helix(a,(0,.301,-.073),(0,.301,.12),.046,.014,3.54,'Brassy',6,11)
 
-def drummer(a):
+def drummer(a,dress=None):
     for i,s in enumerate((-1,1)):
-        with a.part("Boot"+str(i),(s*.124,0,.311)) as b:boot(b,s)
+        with a.part("Boot"+str(i),(s*.124,0,.311)) as b:boot(b,s,dress)
+        if dress:dress.stroke(a,s,i)
     with a.part("Kettle",(0,0,.541)) as b:
         drum(b)
+        if dress:dress.kettle(b)
         for i,s in enumerate((-1,1)):
             with b.part("Arm"+str(i),(s*.298,.002,.091)) as upper:
                 upper.cyl((0,0,0),.082,.071,'Brassy',12,.013,Ry(pi/2),edge='Gilt')
@@ -183,11 +194,13 @@ def drummer(a):
                 elbow=(s*.119,-.042,-.144)
                 section(upper,(s*.025,0,0),elbow,.043,'Cap')
                 with upper.part('Elbow',elbow) as fore:
+                    if dress:dress.piston(fore,s)
                     fore.orb((0,0,0),.05,'Tarnish',10,6)
                     with fore.bind((s*.042,0,0),Rz(pi*.5*s)):bolt(fore,(0,0,0),.041)
                     wrist=(s*.018,-.071,-.154)
                     section(fore,(0,0,0),wrist,.054,'Cap')
                     with fore.part('Stick',wrist) as hand:
+                        if dress:dress.mallet(hand,s)
                         hand.orb((0,-.015,0),(.068,.073,.067),'Coal',10,6)
                         for j in range(4):
                             hand.orb((s*(.042-j*.023),-.041,-.015),(.017,.048,.045),'Soot',8,5,Rx(.55))
@@ -197,6 +210,7 @@ def drummer(a):
                         hand.disc((-.116*s,-.397,-.038),.017,.011,'Scar',8,.003)
         b.cyl((0,.061,.253),.087,.116,'Brassy',12,.01,edge='Burnish')
         with b.part('Head',(0,.031,.318)) as h:
+            if dress:dress.mask(h)
             with h.bind((0,0,.12)):
                 h.orb((0,0,.007),(.162,.143,.152),'Porcelain',16,10)
                 h.orb((0,-.053,-.031),(.147,.106,.091),'ToyLight',14,8)
@@ -227,6 +241,7 @@ def drummer(a):
                 h.orb((0,-.127,.002),(.172,.106,.016),'Coal',16,5,Rx(.131),.51,.828)
                 star(h,(0,-.168,.111),.065)
                 h.cyl((0,0,.214),.047,.031,'Brassy',10,.007,edge='Gilt')
+                if dress:return dress.plume(h)
                 for i,q in enumerate(circle(13)):
                     h.tube([(.027*cos(q),.027*sin(q),.221),(.044*cos(q),.044*sin(q),.307),
                         (.072*cos(q),.071*sin(q),.357-.019*abs(cos(q))),(.078*cos(q),.074*sin(q),.38-.02*abs(cos(q)))],
@@ -250,7 +265,8 @@ def grin(a,width,spiked=True):
         a.mesh([high+inset,highB+inset,(high+highB)*.5+inset-up*(.476 if i%2 else .401)],[(2,1,0)],'Tooth')
         a.mesh([low+inset,lowB+inset,(low+lowB)*.5+inset+up*(.404 if i%2 else .35)],[(0,1,2)],'Ivory')
 
-def jester_box(a):
+def jester_box(a,dress=None):
+    if dress:dress.trunk(a)
     w=.887;d=.765
     a.box((0,0,.189),(w,d,.09),'Coal',.02,edge='Bronze')
     for s in (-1,1):
@@ -274,6 +290,9 @@ def jester_box(a):
     for j in range(4):
         s=(-1,1)[j%2]
         with a.part("Wheel"+str(j),(s*.283,.337*(1 if j<2 else -1),.1216)) as wheel:
+            if dress:
+                dress.wheel(wheel,s)
+                continue
             wheel.cyl((0,0,0),.124,.142,'Coal',16,.012,Rx(pi/2),edge='Tarnish')
             for k in (-1,1):
                 wheel.disc((0,k*.068,0),.063,.044,'Brassy',11,.009,edge='Gilt')
@@ -286,6 +305,7 @@ def jester_box(a):
     for x in (-.26,.26):a.cyl((x,.379,.832),.034,.137,'Brassy',10,.004,Ry(pi/2))
     with a.part('Cover',(0,.369,.833)) as lid:
         with lid.bind(rot=Rx(-1.929)):
+            if dress:dress.lid(lid)
             lid.box((0,-.366,.029),(.908,.814,.073),'Jester',.015,edge='Tarnish')
             lid.box((0,-.364,-.011),(.837,.734,.017),'Thread',.007,edge='Brassy')
             for s in (-1,1):
@@ -315,9 +335,12 @@ def glove(a,s):
             [.052,.051,.041,.038],'Porcelain',7)
         thumb.orb((-.054*s,-.195,-.109),.038,'ToyLight',8,4)
 
-def jester(a):
-    jester_box(a)
+def jester(a,dress=None):
+    jester_box(a,dress)
     for i,s in enumerate((-1,1)):
+        if dress:
+            dress.arm(a,s,str(i))
+            continue
         with a.part("Upper"+str(i),(.324*s,0,1.731)) as up:
             up.cyl((0,0,0),.123,.096,'Brassy',13,.018,Ry(pi/2),edge='Gilt')
             section(up,(s*.041,0,0),(s*.377,0,0),.071,'Iron')
@@ -327,8 +350,10 @@ def jester(a):
             low.disc((0,-.048,0),.049,.101,'Brassy',10,.007,edge='Gilt')
             section(low,(0,0,-.034),(0,0,-.361),.069,'Iron')
             low.cyl((0,0,-.235),.088,.151,'Brassy',11,.014,edge='Gilt')
-        with a.part("Palm"+str(i),(.701*s,0,1.37)) as hand:glove(hand,s)
+        with a.part("Palm"+str(i),(.701*s,0,1.37)) as hand:
+            glove(hand,s)
     with a.part("Torso",(0,0,1.566)) as u:
+        if dress:dress.frill(u)
         u.lathe((0,0,0),[(.136,-.022),(.293,.054,.192),(.349,.241,.224),(.291,.299,.199)],
             'Cherry',14)
         u.cyl((0,0,.009),.207,.069,'Tarnish',13,.009,edge='Brassy')
@@ -343,6 +368,7 @@ def jester(a):
         for q in circle(22):
             u.bar((.152*cos(q),.152*sin(q),.333),(.344*cos(q),.344*sin(q),.263),.022,.028,'ToyLight',.006)
         with u.part('Face',(0,-.04,.532)) as h:
+            if dress:dress.grin(h)
             h.orb((0,0,0),(.266,.244,.248),'Porcelain',16,11)
             for s in (-1,1):
                 with h.bind((s*.108,-.212,.032),Rz(.395*s)):
@@ -352,17 +378,21 @@ def jester(a):
                     h.tube([(s*.065,-.063,.053),(-s*.013,-.064,.027),(-s*.056,-.053,.021)],.012,'Thread',5)
             h.orb((0,-.252,-.015),(.064,.062,.059),'Circus',12,7)
             h.orb((-.017,-.306,.002),.012,'Bunny',8,5)
-            with h.bind((0,-.208,-.111),Rx(.302)):grin(h,.199)
+            if not dress:
+                with h.bind((0,-.208,-.111),Rx(.302)):grin(h,.199)
             with h.part('Chin',(0,-.002,-.109)) as chin:
+                if dress:dress.lower(chin)
                 chin.orb((0,-.046,-.081),(.168,.146,.069),'Porcelain',13,6)
             h.lathe((0,.029,0),[(.264,.082,.231),(.253,.133,.237),(.18,.22,.187),(.083,.254)],'Jester',15,Rx(-.204))
             h.hoop((0,.019,.099),.252,.011,'Brassy',16,5,Rx(-.203),.902)
             for i,s in enumerate((-1,1)):
                 with h.part("Cap"+str(i),(s*.125,.023,.187)) as cap:
+                    if dress:dress.seam(cap,s)
                     cap.tube([(0,0,0),(.082*s,.01,.101),(.184*s,.009,.194),(.278*s,0,.203),
                         (.374*s,-.02,.108),(.438*s,-.036,-.007),(.45*s,-.048,-.089)],
                         [.144,.148,.137,.119,.084,.049,.021],'Cherry' if i else 'Jester',10)
                     with cap.part("Bell",(.45*s,-.048,-.097)) as bell:
+                        if dress:dress.chime(bell,s)
                         bell.orb((0,0,-.062),.09,'Brassy',11,6)
                         bell.cyl((0,0,-.067),.095,.015,'Gilt',11,.003,Ry(.31*s))
                         bell.disc((0,-.078,-.087),.018,.021,'Night',8)
@@ -375,7 +405,8 @@ def twist(a,s,points,r=.032,metal='Brassy'):
     a.tube(pts,rr,metal,6)
     a.tube([(x,y-r*.88,z+r*.32) for x,y,z in pts],r*.23,'Gilt',5)
 
-def prize(a):
+def prize(a,dress=None):
+    if dress:dress.inlay(a)
     w=.613;d=.421
     a.box((0,0,.082),(1.226,.832,.146),'VioletWood',.027,edge='Thread')
     a.box((0,0,.169),(1.157,.732,.062),'Night',.021)
@@ -405,6 +436,7 @@ def prize(a):
         a.box((.607*s,0,.696),(.081,.884,.032),'Rim1',.005)
         a.cyl((.354*s,.448,.713),.052,.199,'Brassy',10,.012,Ry(pi/2),edge='Gilt')
     with a.part("Clasp",(0,-.483,.69)) as lock:
+        if dress:dress.clasp(lock)
         shape=[(-.134,-.036),(-.094,-.004),(.094,-.004),(.134,-.039),(.134,-.221),(0,-.316),(-.134,-.221)]
         lock.profile(shape,(0,0,0),.073,'Brassy')
         lock.profile([(x*.8,(z+.142)*.791-.142) for x,z in shape],(0,-.043,0),.017,'Coal')
@@ -415,6 +447,7 @@ def prize(a):
         lock.profile([(-.041,0),(0,.049),(.041,0),(0,-.049)],(0,-.042,-.287),.028,'Gilt')
     with a.part('Cover',(0,.421,.714)) as lid:
         with lid.bind((0,-.421,0)):
+            if dress:dress.lining(lid)
             lid.box((0,0,.043),(1.377,.983,.086),'VioletWood',.013,edge='Brassy')
             lid.box((0,0,-.002),(1.114,.751,.023),'Thread',.015,edge='Tarnish')
             for j in range(4):
@@ -432,7 +465,8 @@ def prize(a):
                 lid.tube([(s*.274,-.471,.036),(s*.276,-.494,-.056),(s*.25,-.511,-.134)],[.039,.028,.002],'Tooth',8)
             skull(lid,(0,-.467,.184),.165,'Porcelain','Rim1')
     with a.part('Shine',(0,0,.421)) as shine:
-        shine.orb((0,0,0),(.52,.338,.186),'Rim1',14,7)
+        if dress:dress.glow(shine)
+        else:shine.orb((0,0,0),(.52,.338,.186),'Rim1',14,7)
 
 def build(make):
     make('Mouse','Щёлка','Фабрика-игрушек/Монстры/Щёлка','Стёганый корпус, шов по спинке, латки по бокам, два зуба, пружинки и отдельные чашечки ушей. Высота 45 см до верха ключа.',

@@ -11,7 +11,8 @@ namespace Abyss.Editor
         {
             string folder=Art+"Expedition";
             if(Directory.Exists(folder))
-                models.AddRange(Directory.GetFiles(folder,"*.fbx").OrderBy(p=>p).Select(Transfer));
+                models.AddRange(Directory.GetFiles(folder,"*.fbx").Where(p=>Path.GetFileNameWithoutExtension(p)!="StaffFire")
+                    .OrderBy(p=>p).Select(Transfer));
         }
     }
 }

@@ -1,0 +1,585 @@
+{
+  "name": "Large",
+  "sheet": "База-обзор/08-Верстак.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 4352,
+  "triangles": 31728,
+  "parts": 23,
+  "nodes": [
+    {
+      "name": "Large",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Large.Bed",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.278
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.278
+      ]
+    },
+    {
+      "name": "Large.Board",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.379,
+        1.581
+      ],
+      "origin": [
+        0.0,
+        -0.379,
+        1.581
+      ]
+    },
+    {
+      "name": "Large.Board.Geo",
+      "type": "MESH",
+      "parent": "Large.Board",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.379,
+        1.581
+      ],
+      "bounds": [
+        [
+          -0.5575,
+          -0.78151,
+          1.22892
+        ],
+        [
+          0.5575,
+          -0.04561,
+          1.91237
+        ]
+      ],
+      "materials": [
+        "Base.SmithSteel",
+        "Base.SmithIron",
+        "Base.SmithDark",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithEdge",
+        "Base.SmithParch"
+      ],
+      "verts": 1525,
+      "triangles": 2784,
+      "groups": []
+    },
+    {
+      "name": "Large.Board.Reel0",
+      "type": "EMPTY",
+      "parent": "Large.Board",
+      "bone": "",
+      "local": [
+        -0.106,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.106,
+        -0.379,
+        1.581
+      ]
+    },
+    {
+      "name": "Large.Board.Reel0.Geo",
+      "type": "MESH",
+      "parent": "Large.Board.Reel0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.106,
+        -0.379,
+        1.581
+      ],
+      "bounds": [
+        [
+          -0.1795,
+          -0.67375,
+          1.28692
+        ],
+        [
+          -0.0325,
+          -0.08425,
+          1.87508
+        ]
+      ],
+      "materials": [
+        "Base.SmithDigits",
+        "Base.SmithDark",
+        "Base.SmithBand"
+      ],
+      "verts": 286,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Large.Board.Reel1",
+      "type": "EMPTY",
+      "parent": "Large.Board",
+      "bone": "",
+      "local": [
+        0.042,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.042,
+        -0.379,
+        1.581
+      ]
+    },
+    {
+      "name": "Large.Board.Reel1.Geo",
+      "type": "MESH",
+      "parent": "Large.Board.Reel1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.042,
+        -0.379,
+        1.581
+      ],
+      "bounds": [
+        [
+          -0.0315,
+          -0.67375,
+          1.28692
+        ],
+        [
+          0.1155,
+          -0.08425,
+          1.87508
+        ]
+      ],
+      "materials": [
+        "Base.SmithDigits",
+        "Base.SmithDark",
+        "Base.SmithBand"
+      ],
+      "verts": 286,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Large.Board.Reel2",
+      "type": "EMPTY",
+      "parent": "Large.Board",
+      "bone": "",
+      "local": [
+        0.19,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.19,
+        -0.379,
+        1.581
+      ]
+    },
+    {
+      "name": "Large.Board.Reel2.Geo",
+      "type": "MESH",
+      "parent": "Large.Board.Reel2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.19,
+        -0.379,
+        1.581
+      ],
+      "bounds": [
+        [
+          0.1165,
+          -0.67375,
+          1.28692
+        ],
+        [
+          0.2635,
+          -0.08425,
+          1.87508
+        ]
+      ],
+      "materials": [
+        "Base.SmithDigits",
+        "Base.SmithDark",
+        "Base.SmithBand"
+      ],
+      "verts": 286,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Large.Board.Reel3",
+      "type": "EMPTY",
+      "parent": "Large.Board",
+      "bone": "",
+      "local": [
+        0.338,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.338,
+        -0.379,
+        1.581
+      ]
+    },
+    {
+      "name": "Large.Board.Reel3.Geo",
+      "type": "MESH",
+      "parent": "Large.Board.Reel3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.338,
+        -0.379,
+        1.581
+      ],
+      "bounds": [
+        [
+          0.2645,
+          -0.67375,
+          1.28692
+        ],
+        [
+          0.4115,
+          -0.08425,
+          1.87508
+        ]
+      ],
+      "materials": [
+        "Base.SmithDigits",
+        "Base.SmithDark",
+        "Base.SmithBand"
+      ],
+      "verts": 286,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Large.Geo",
+      "type": "MESH",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.935,
+          -0.7905,
+          0.0
+        ],
+        [
+          1.935,
+          0.59968,
+          1.993
+        ]
+      ],
+      "materials": [
+        "Base.SmithSteel",
+        "Base.SmithIron",
+        "Base.SmithCast",
+        "Base.SmithEdge",
+        "Base.SmithDark",
+        "Base.SmithTile",
+        "Base.SmithBand",
+        "Base.SmithGlow",
+        "Base.SmithGold"
+      ],
+      "verts": 10780,
+      "triangles": 20572,
+      "groups": []
+    },
+    {
+      "name": "Large.Hopper",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.506,
+        0.112
+      ],
+      "origin": [
+        0.0,
+        -0.506,
+        0.112
+      ]
+    },
+    {
+      "name": "Large.Lever",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        1.61,
+        -0.481,
+        0.422
+      ],
+      "origin": [
+        1.61,
+        -0.481,
+        0.422
+      ]
+    },
+    {
+      "name": "Large.Lever.Geo",
+      "type": "MESH",
+      "parent": "Large.Lever",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.61,
+        -0.481,
+        0.422
+      ],
+      "bounds": [
+        [
+          1.333,
+          -0.83205,
+          0.41586
+        ],
+        [
+          1.887,
+          -0.42789,
+          0.94365
+        ]
+      ],
+      "materials": [
+        "Base.SmithSteel",
+        "Base.SmithIron",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithCast",
+        "Base.SmithGlow",
+        "Base.SmithWine",
+        "Base.SmithRed",
+        "Base.SmithHide",
+        "Base.SmithRuby"
+      ],
+      "verts": 1340,
+      "triangles": 2568,
+      "groups": []
+    },
+    {
+      "name": "Large.Lever.GripL",
+      "type": "EMPTY",
+      "parent": "Large.Lever",
+      "bone": "",
+      "local": [
+        -0.143,
+        0.0,
+        0.475
+      ],
+      "origin": [
+        1.467,
+        -0.704,
+        0.8414
+      ]
+    },
+    {
+      "name": "Large.Lever.GripR",
+      "type": "EMPTY",
+      "parent": "Large.Lever",
+      "bone": "",
+      "local": [
+        0.143,
+        0.0,
+        0.475
+      ],
+      "origin": [
+        1.753,
+        -0.704,
+        0.8414
+      ]
+    },
+    {
+      "name": "Large.Pinion",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        -1.586,
+        -0.526,
+        0.841
+      ],
+      "origin": [
+        -1.586,
+        -0.526,
+        0.841
+      ]
+    },
+    {
+      "name": "Large.Pinion.Geo",
+      "type": "MESH",
+      "parent": "Large.Pinion",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.586,
+        -0.526,
+        0.841
+      ],
+      "bounds": [
+        [
+          -1.8715,
+          -0.67324,
+          0.5555
+        ],
+        [
+          -1.3005,
+          -0.354,
+          1.1265
+        ]
+      ],
+      "materials": [
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithSteel",
+        "Base.SmithIron"
+      ],
+      "verts": 908,
+      "triangles": 1720,
+      "groups": []
+    },
+    {
+      "name": "Large.Piston",
+      "type": "EMPTY",
+      "parent": "Large",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.017
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.017
+      ]
+    },
+    {
+      "name": "Large.Piston.Face",
+      "type": "EMPTY",
+      "parent": "Large.Piston",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.017
+      ]
+    },
+    {
+      "name": "Large.Piston.Geo",
+      "type": "MESH",
+      "parent": "Large.Piston",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.017
+      ],
+      "bounds": [
+        [
+          -1.305,
+          -0.53381,
+          1.017
+        ],
+        [
+          1.305,
+          0.53381,
+          2.046
+        ]
+      ],
+      "materials": [
+        "Base.SmithIron",
+        "Base.SmithEdge",
+        "Base.SmithSteel",
+        "Base.SmithCast",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithDark"
+      ],
+      "verts": 1240,
+      "triangles": 2356,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "ca6f7013fc1de419a4218298b2aae59789f23399d31b6b182349efcc9a53912b"
+}

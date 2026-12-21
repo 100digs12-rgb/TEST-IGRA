@@ -1,0 +1,127 @@
+{
+  "name": "Crates",
+  "sheet": "Фабрика-игрушек/02-Планировка.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 5416,
+  "triangles": 16418,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "Crates",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Crates.Fringe",
+      "type": "EMPTY",
+      "parent": "Crates",
+      "bone": "",
+      "local": [
+        0.175,
+        -0.676,
+        1.681
+      ],
+      "origin": [
+        0.175,
+        -0.676,
+        1.681
+      ]
+    },
+    {
+      "name": "Crates.Fringe.Geo",
+      "type": "MESH",
+      "parent": "Crates.Fringe",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.175,
+        -0.676,
+        1.681
+      ],
+      "bounds": [
+        [
+          0.00864,
+          -0.77898,
+          1.15113
+        ],
+        [
+          0.34124,
+          -0.66661,
+          1.681
+        ]
+      ],
+      "materials": [
+        "Base.ToyLight",
+        "Base.Scar"
+      ],
+      "verts": 846,
+      "triangles": 1420,
+      "groups": []
+    },
+    {
+      "name": "Crates.Geo",
+      "type": "MESH",
+      "parent": "Crates",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.17,
+          -0.87758,
+          0.0005
+        ],
+        [
+          1.20111,
+          0.85308,
+          1.6905
+        ]
+      ],
+      "materials": [
+        "Base.Bark",
+        "Base.Elm",
+        "Base.Beam",
+        "Base.Plank2",
+        "Base.Board",
+        "Base.Oak",
+        "Base.Honey",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.ToyLight",
+        "Base.Thread",
+        "Base.Teddy",
+        "Base.Cord",
+        "Base.Denim"
+      ],
+      "verts": 8083,
+      "triangles": 14998,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "9b5c0d0d1aeee551f94dd50f2829162aece9e0fb9962afcf7f7997c31fcccd71"
+}

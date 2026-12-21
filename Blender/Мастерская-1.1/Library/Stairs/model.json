@@ -1,0 +1,125 @@
+{
+  "name": "Stairs",
+  "sheet": "Подвал/Лестница.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 18052,
+  "triangles": 28744,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "Stairs",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Stairs.Geo",
+      "type": "MESH",
+      "parent": "Stairs",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -7.705,
+          -6.5232,
+          -4.68092
+        ],
+        [
+          -0.45645,
+          -2.20028,
+          1.2515
+        ]
+      ],
+      "materials": [
+        "Base.InnTread",
+        "Base.InnHoney",
+        "Base.InnElm",
+        "Base.InnLintel",
+        "Base.Gunmetal",
+        "Base.InnBand",
+        "Base.InnLatten",
+        "Base.Sky",
+        "Base.Night",
+        "Base.InnStrap"
+      ],
+      "verts": 13232,
+      "triangles": 24496,
+      "groups": []
+    },
+    {
+      "name": "Stairs.WallLights",
+      "type": "EMPTY",
+      "parent": "Stairs",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Stairs.WallLights.Geo",
+      "type": "MESH",
+      "parent": "Stairs.WallLights",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -4.18069,
+          -6.48196,
+          -2.165
+        ],
+        [
+          -1.4754,
+          -5.8654,
+          -0.4466
+        ]
+      ],
+      "materials": [
+        "Base.InnStrap",
+        "Base.InnBand",
+        "Base.InnLatten",
+        "Base.InnPane"
+      ],
+      "verts": 2264,
+      "triangles": 4248,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "80616bcbc8765602353a36160a67f812f1f17c8ca76dda8e701365542f32e356"
+}

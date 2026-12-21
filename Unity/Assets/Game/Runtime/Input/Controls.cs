@@ -90,6 +90,7 @@ namespace Abyss
             if(m.forwardButton.wasPressedThisFrame)return "Mouse4";
             return null;
         }
+        bool waitFire,waitUse;
         public void Sync(PlayerState p)
         {
             yaw=p.yaw; pitch=p.pitch;run=duck=false;ignore=true;
@@ -107,7 +108,13 @@ namespace Abyss
         {
             if(keyboard!=Keyboard.current || mouse!=Mouse.current) Rebind();
             Intent cmd=new Intent{yaw=yaw,pitch=pitch};
-            if(!active && !selectingGesture || ignore){ignore=false;return cmd;}
+            if(!active && !selectingGesture || ignore)
+            {
+                waitFire=Held(12);waitUse=Held(13);
+                ignore=false;return cmd;
+            }
+            if(!Held(12) || Tap(12))waitFire=false;
+            if(!Held(13) || Tap(13))waitUse=false;
             if(!viewEvent)
             {
                 if(Tap(LookKey))view.Press(parts[LookKey].device.lastUpdateTime);
@@ -138,7 +145,12 @@ namespace Abyss
             if(view.front)cmd.held|=Buttons.Front;
             Button(ref cmd,4,Buttons.Interact);Button(ref cmd,5,Buttons.Jump);
             Button(ref cmd,9,Buttons.Slot1);Button(ref cmd,10,Buttons.Slot2);Button(ref cmd,11,Buttons.Slot3);
-            Button(ref cmd,12,Buttons.Fire);Button(ref cmd,13,Buttons.Use);Button(ref cmd,14,Buttons.Drop);
+            if(!waitFire)Button(ref cmd,12,Buttons.Fire);
+            if(!waitUse)Button(ref cmd,13,Buttons.Use);
+            float wheel=mouse?.scroll.y.ReadValue()??0;
+            if(cmd.Hold(Buttons.Use) && Mathf.Abs(wheel)>.0001f)
+                cmd.wheel=Mathf.Clamp(Mathf.RoundToInt(Mathf.Abs(wheel)>=60?wheel/120:wheel),-12,12);
+            Button(ref cmd,14,Buttons.Drop);
             Button(ref cmd,15,Buttons.Map);Button(ref cmd,17,Buttons.Radio);Button(ref cmd,18,Buttons.Voice);
             return cmd;
         }

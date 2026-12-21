@@ -1,0 +1,450 @@
+{
+  "name": "StaffFrost2",
+  "sheet": "Оружие/Посох-огня/03-Эпический.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Epic.blend",
+  "sourceSHA256": "5049e3a5b7d5d708b37ee0f9389155b440acb1c77863ec6f6e53fcb97f729034",
+  "companion": null,
+  "originalTriangles": 21160,
+  "triangles": 23332,
+  "parts": 17,
+  "nodes": [
+    {
+      "name": "StaffFrost2",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffFrost2.Cast",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.29023
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.29023
+      ]
+    },
+    {
+      "name": "StaffFrost2.Core",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffFrost2.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.31683,
+          -0.11485,
+          0.75113
+        ],
+        [
+          0.31683,
+          0.11485,
+          1.29761
+        ]
+      ],
+      "materials": [
+        "Base.RodBronzed",
+        "Base.RodStraw",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodRill",
+        "Base.RodIceEdge",
+        "Base.RodGlacier",
+        "Base.RodCrystal",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer",
+        "Base.RodSable",
+        "Base.RodAmethyst",
+        "Base.RodWine",
+        "Base.RodZinc",
+        "Base.RodEdged",
+        "Base.RodRoyal"
+      ],
+      "verts": 5574,
+      "triangles": 10488,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.Grip",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffFrost2.Haft",
+      "type": "MESH",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.12495,
+          -0.06928,
+          -0.74177
+        ],
+        [
+          0.12495,
+          0.06928,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneEpicGemDeep",
+        "Base.CaneEpicGem2",
+        "Base.CaneEpicRim2",
+        "Base.CaneEpicGlint",
+        "Base.CaneEpicAsh",
+        "Base.CaneEpicSteel",
+        "Base.CaneEpicSeam",
+        "Base.CaneEpicHideEdge",
+        "Base.CaneEpicHide",
+        "Base.CaneEpicSteelEdge"
+      ],
+      "verts": 5650,
+      "triangles": 11100,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.Heel",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffFrost2.Icicle0",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        -0.18,
+        0.0,
+        0.86523
+      ],
+      "origin": [
+        -0.18,
+        0.0,
+        0.86523
+      ]
+    },
+    {
+      "name": "StaffFrost2.Icicle0.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost2.Icicle0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.18,
+        0.0,
+        0.86523
+      ],
+      "bounds": [
+        [
+          -0.199,
+          -0.018,
+          0.70523
+        ],
+        [
+          -0.161,
+          0.018,
+          0.8677
+        ]
+      ],
+      "materials": [
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodGlacier",
+        "Base.RodRill",
+        "Base.RodCrystal",
+        "Base.RodIceEdge",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer"
+      ],
+      "verts": 222,
+      "triangles": 436,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.Icicle1",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        -0.116,
+        0.0,
+        0.74923
+      ],
+      "origin": [
+        -0.116,
+        0.0,
+        0.74923
+      ]
+    },
+    {
+      "name": "StaffFrost2.Icicle1.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost2.Icicle1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.116,
+        0.0,
+        0.74923
+      ],
+      "bounds": [
+        [
+          -0.135,
+          -0.018,
+          0.58923
+        ],
+        [
+          -0.097,
+          0.018,
+          0.7517
+        ]
+      ],
+      "materials": [
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodGlacier",
+        "Base.RodRill",
+        "Base.RodCrystal",
+        "Base.RodIceEdge",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer"
+      ],
+      "verts": 222,
+      "triangles": 436,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.Icicle2",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.116,
+        0.0,
+        0.74923
+      ],
+      "origin": [
+        0.116,
+        0.0,
+        0.74923
+      ]
+    },
+    {
+      "name": "StaffFrost2.Icicle2.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost2.Icicle2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.116,
+        0.0,
+        0.74923
+      ],
+      "bounds": [
+        [
+          0.097,
+          -0.018,
+          0.58923
+        ],
+        [
+          0.135,
+          0.018,
+          0.7517
+        ]
+      ],
+      "materials": [
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodGlacier",
+        "Base.RodRill",
+        "Base.RodCrystal",
+        "Base.RodIceEdge",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer"
+      ],
+      "verts": 222,
+      "triangles": 436,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.Icicle3",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.18,
+        0.0,
+        0.86523
+      ],
+      "origin": [
+        0.18,
+        0.0,
+        0.86523
+      ]
+    },
+    {
+      "name": "StaffFrost2.Icicle3.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost2.Icicle3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.18,
+        0.0,
+        0.86523
+      ],
+      "bounds": [
+        [
+          0.161,
+          -0.018,
+          0.70523
+        ],
+        [
+          0.199,
+          0.018,
+          0.8677
+        ]
+      ],
+      "materials": [
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodGlacier",
+        "Base.RodRill",
+        "Base.RodCrystal",
+        "Base.RodIceEdge",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer"
+      ],
+      "verts": 222,
+      "triangles": 436,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost2.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffFrost2.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffFrost2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "b070d09c0749e26bb3884fd9993ed1fb8f64a398e1df872d25eecef2ff407459"
+}

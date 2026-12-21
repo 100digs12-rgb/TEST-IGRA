@@ -38,7 +38,22 @@ def handle(a,school,rarity,gem,rim):
     if worn:wood='Beam'
     a.lathe((0,0,0),[(.027,.046),(.033,.087),(.031,.153),(.027,.201),(.027,.326),
         (.032,.38),(.034,.449),(.025,.457)],wood,10,phase=.14)
-    a.orb((0,0,.045),(.037,.037,.039),gem,10,6)
+    # Keep the exported grip at .264 m. Carry the wood through the lower ferrule.
+    a.lathe((0,0,0),[(.034,-.48),(.03,-.39),(.024,-.115),(.027,.062)],wood,10,phase=.14)
+    a.cyl((0,0,-.477),.043,.061,metal,10,.006,edge=trim)
+    a.orb((0,0,-.51),(.038,.038,.045),gem,10,6)
+    for z in (-.424,-.197,.045):
+        a.cyl((0,0,z),.036,.019,trim,10,.003)
+    if worn:
+        for i in range(5):
+            a.cyl((0,0,-.28+i*.025),.034,.021,'Fabric' if i%2 else 'Ash',9,.001,Ry(-.14))
+    if rarity>0:
+        for s in (-1,1):
+            a.bar((s*.03,0,-.446),(s*.058,0,-.345),.016,.025,trim,.003)
+            a.bar((s*.058,0,-.345),(s*.026,0,-.308),.016,.025,metal,.003)
+    if rarity>=2:
+        for z in (-.27,-.245,-.12):
+            a.cyl((0,0,z),.031,.012,gem,10,.002)
     a.cyl((0,0,.078),.05,.038,trim,12,.006,edge=metal)
     collar(a,.113,.044,'Chain','Gunmetal' if worn else 'Brassy')
     a.cyl((0,0,.262),.029,.151,'Hide' if school==4 else 'Belt',10,.003)
@@ -146,7 +161,13 @@ def snow(a,gem,rim,trim):
 
 def poison(a,gem,rim,trim):
     a.lathe((0,0,.58),[(.082,0),(.122,.032),(.151,.123),(.131,.192),(.057,.25),(.056,.319),(.066,.324),(.065,.345)],'Glass',12)
-    a.lathe((0,0,.58),[(.073,.008),(.111,.04),(.139,.12),(.133,.151)],'Liquid1',12)
+    # The liquid belongs to the moving part. Rotate about its meniscus, not the handle.
+    with a.part('Venom',(0,0,.726)) as fluid:
+        fluid.lathe((0,0,0),[(.066,-.137),(.105,-.104),(.135,-.025),(.132,-.003),
+            (.131,.004),(.124,.005),(.115,.001)],'Leaf',12)
+        fluid.hoop((0,0,.004),.124,.003,'GreenText',12,5,Rx(0))
+        for x,y,z,r in ((-.076,-.049,.011,.014),(.044,.075,.016,.018),(.081,-.046,.008,.01)):
+            fluid.orb((x,y,z),r,'GreenText',7,4)
     a.cyl((0,0,.937),.048,.065,'Honey',10,.005)
     a.cyl((0,0,.873),.058,.026,'Bronze',12,.003,edge=trim)
     a.cyl((0,0,.897),.059,.015,gem,12,.003)
@@ -175,6 +196,41 @@ def rage(a,gem,rim,trim):
         a.disc((-.026,y*.84,.776),.036,.051,'Brassy',8,.004)
     a.bar((-.099,-.18,.715),(.021,-.18,.879),.012,.013,rim)
 
+def crest(a,school,tier,gem,rim,trim):
+    if tier<1 or school not in (1,2,3):return
+    for s in (-1,1):
+        if school==1:
+            # Faceted icicles grow from the socket. Keep the snowflake visible in profile.
+            for j in range(tier):
+                with a.bind((s*(.047+.036*j),.035,.565+.048*j),Ry(s*(.55+.18*j))):
+                    a.lathe((0,0,0),[(.017,0),(.032,.086),(.001,.144+.034*tier)],'SteelBlue',5)
+                    a.bar((0,-.016,.025),(0,-.025,.127),.012,.013,'Silver')
+            if tier==3:
+                with a.bind((s*.083,0,.827),Ry(s*.69)):
+                    a.lathe((0,0,0),[(.013,0),(.027,.107),(.001,.238)],'Silver',6)
+                    a.orb((0,-.026,.108),(.014,.011,.029),gem,6,4)
+        elif school==2:
+            a.tube([(s*.092,.02,.608),(s*.177,.02,.644),(s*.196,.02,.766),(s*.048,.02,.878)],.012,'Bronze',7)
+            if tier>=2:
+                with a.bind((s*.189,0,.699),Ry(.19*s)):
+                    a.cyl((0,0,.003),.028,.138,'Glass',9,.004)
+                    a.cyl((0,0,-.006),.022,.107,'Leaf',9)
+                    for z in (-.059,.058):a.cyl((0,0,z),.032,.018,trim,9,.003)
+                    a.cyl((0,0,.083),.02,.04,'Honey',8)
+            if tier==3:
+                a.tube([(s*.201,0,.756),(s*.246,0,.814),(s*.223,0,.911),(s*.069,0,.886)],.012,trim,6)
+                a.orb((s*.233,-.016,.866),.024,'Leaf',8,5)
+        else:
+            a.box((s*.119,0,.693),(.062,.161,.148),'Burnish',.011,Ry(s*.182),trim)
+            for i in range(tier):
+                with a.bind((s*(.124+.017*i),0,.668+.048*i),Ry(s*(1.15-.21*i))):
+                    a.lathe((0,0,0),[(.024,0),(.021,.044),(.001,.092+.017*i)],trim,5)
+            if tier==3:
+                a.profile([(s*x,z) for x,z in [(0,0),(.072,.103),(.041,.1),(.092,.226),(.006,.121),(.036,.122)]],
+                    (s*.137,-.029,.727),.021,gem)
+    if tier>=2:
+        a.cyl((0,0,.553),.071,.019,gem,12,.003)
+
 def staff(a,school,rarity):
     gem,rim=('Ruby','LED') if rarity<0 else ('Gem'+str(rarity),'Rim'+str(rarity))
     trim=handle(a,school,rarity,gem,rim)
@@ -183,6 +239,7 @@ def staff(a,school,rarity):
     elif school==1:snow(a,gem,rim,trim)
     elif school==2:poison(a,gem,rim,trim)
     else:rage(a,gem,rim,trim)
+    crest(a,school,rarity,gem,rim,trim)
     with a.part('Grip',(0,0,.264)):pass
     with a.part('Cast',(0,0,.785)):pass
     with a.part('Core',(0,-.061,.49)):pass
@@ -194,10 +251,11 @@ def build(make):
         ('Poison','Яд','Колба с ядом, пузыри и костяной череп в оправе.'),
         ('Rage','Ярость','Кулак в сегментированной краге и молния.'),
         ('Heal','Лечение','Зелёный крест на светлом древке. Отделка меняется от дерева до крыльев и нимба.')]):
-        for tier in ([-1,0] if i==0 else range(4) if i==4 else [0]):
-            key='Staff'+('Starter' if tier<0 else tag+(str(tier) if i==4 else ''))
+        for tier in ([-1,0] if i==0 else range(4)):
+            key='Staff'+('Starter' if tier<0 else tag+(str(tier) if i==4 or tier>0 else ''))
             grade='Проклятый' if tier<0 else ['Обычный','Редкий','Эпический','Легендарный'][tier]
-            make(key,grade+' · '+title,'Оружие/Посох',shape+' Под навершием круглая вставка с двусторонней спиралью.'+
+            handle=('01-Обычный','02-Редкий','03-Эпический','04-Легендарный')[max(0,tier)]
+            make(key,grade+' · '+title,'Оружие/Посох-огня/'+handle,shape+' Под навершием круглая вставка с двусторонней спиралью.'+
                 (' Потёртости, обмотка и цвет проклятья пробные.' if tier<0 else ' Основной рисунок задаёт устройство рукояти и вставки. Форма школы следует описанию в «Визуале».'),
                 'Ось проходит через рукоять. Grip — точка хвата, Core — спираль, Cast — место выпуска магии.',
                 'Сверить хват, узнаваемость школы, отображение на земле и в карточке, попадание боевой фазы в вершину взмаха.',staff,i,tier)

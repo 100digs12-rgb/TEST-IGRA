@@ -55,7 +55,7 @@ namespace Abyss.Core
         }
     }
 
-    public sealed class Space
+    public sealed partial class Space
     {
         const float Grid=3;
         public readonly List<Solid> solids=new List<Solid>();

@@ -6,6 +6,11 @@ using Pose=Abyss.Core.Pose;
 
 namespace Abyss
 {
+    public sealed partial class WorldView
+    {
+        internal float SeatLoad(int j)=>cushions[j] && cushionKeys[j]>=0?
+            cushions[j].GetBlendShapeWeight(cushionKeys[j])*.01f:-1;
+    }
     public sealed partial class GameApp
     {
         int seatItem;
@@ -57,6 +62,7 @@ namespace Abyss
                     if(age<1.04f)return;
                     Require(Me.Seated && Me.seat==seat && !Me.Busy,"Посадка "+seat);
                     Require(!Stage.FirstPerson,"Вид со спины на месте "+seat);
+                    Require(Stage.SeatLoad(seat)>.94f,"Прогиб сиденья "+seat+" / "+Stage.SeatLoad(seat));
                     Phase();return;
                 }
                 if(n==2 || n==3)

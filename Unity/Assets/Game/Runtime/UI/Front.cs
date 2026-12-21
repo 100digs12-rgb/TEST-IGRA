@@ -25,6 +25,47 @@ namespace Abyss
                 ink.Rect(px-3,py-3,6,6,gold,45);
             }
         }
+        void DrawStartup()
+        {
+            float x=ink.X,y=ink.Y;
+            ink.Rect(0,0,ink.W,ink.H,Color.black);
+            if(startup.Current==StartupSequence.Screen.Logo)
+            {
+                float scale=Mathf.Min(900f/developerLogo.width,420f/developerLogo.height);
+                float w=developerLogo.width*scale,h=developerLogo.height*scale;
+                // Fade in display space so the bright letters don't jump out early.
+                float brightness=startup.Opacity;
+                float logoAlpha=QualitySettings.activeColorSpace==ColorSpace.Linear
+                    ?Mathf.GammaToLinearSpace(brightness):brightness;
+                ink.Alpha=logoAlpha;
+                ink.Img(developerLogo,x-w/2,y-h/2,w,h);
+                ink.Alpha=1;
+                // Blend the cropped outer glow into black, clear of the red tip.
+                float side=w*.07f,cap=h*.045f;
+                ink.Rect(x-w/2,y-h/2-1,w,cap+1,Color.black,0,Color.clear);
+                ink.Rect(x-w/2,y+h/2-cap,w,cap+1,Color.clear,0,Color.black);
+                ink.Rect(x-w/2+side/2-h/2,y-side/2,h,side,Color.black,-90,Color.clear);
+                ink.Rect(x+w/2-side/2-h/2,y-side/2,h,side,Color.black,90,Color.clear);
+                ink.Alpha=logoAlpha;
+            }
+            else
+            {
+                ink.Alpha=startup.Opacity;
+                ink.Text("Предупреждение",x-500,y-163,1000,68,46,honey,C,true,ink.Title);
+                ink.Separator(x-243,y-76,486);
+                ink.Text("Игра находится в разработке. Возможны ошибки.\nСодержание и механики могут измениться к моменту релиза.",
+                    x-560,y-53,1120,90,28,cream,C,false);
+                ink.Rect(x-3,y+59,6,6,brass,45);
+                ink.Text("В игре присутствуют яркие вспышки света и резкие звуки.",
+                    x-560,y+83,1120,60,28,cream);
+            }
+            if(startup.CanSkip)
+            {
+                ink.KeyChip("Пробел",x-57,ink.H-58,86);
+                ink.Text("Пропустить",x-2,ink.H-77,128,38,19,cream,L,false);
+            }
+            ink.Alpha=1;
+        }
         void FrontPage()
         {
             float x=ink.X-.267f*ink.W,y=ink.Y;
@@ -82,7 +123,11 @@ namespace Abyss
                 if(enabled && ink.Click(x-180,cy-23,360,46))hit=i;
             }
             ink.Separator(x-162,y+257,324,brass);
-            ink.Text("1.0   •   Тестовая версия",x-160,y+263,320,24,15,faint);
+            ink.Text(Application.version+"   •   Тестовая версия",x-160,y+263,320,24,15,faint);
+            if(Ready && ink.Button("Тестовый профиль",ink.W-296,ink.H-78,260,46,false,true,20))
+            {
+                BeginTest();return;
+            }
             if(glow!=hot && hot>=0)LocalSound(new Pulse{name="hover"});
             glow=hot;
             if(hot==0 && lastAvailable>=0)
@@ -113,7 +158,11 @@ namespace Abyss
             ink.Text(info,x-230,y-132,460,29,17,aqua,C,true,null,false,true,0,true);
             if(ink.Button("Продолжить",x-181,y-86,362,43,true)){Back();return;}
             if(ink.Button("Настройки",x-181,y-33,362,43)){Open(Page.Options);return;}
-            if(ink.Button("Об игре",x-181,y+20,362,43)){Open(Page.Guide);return;}
+            if(ink.Button(DeveloperProfile?"Панель разработчика":"Об игре",x-181,y+20,362,43))
+            {
+                if(DeveloperProfile)ToggleDeveloper();else Open(Page.Guide);
+                return;
+            }
             if(ink.Button(IsClient?"Покинуть команду":"Вернуться на базу",x-181,y+73,362,43,false,
                 IsClient || Sim.Away && Sim.Lift.stage==Passage.Ground))Ask(IsClient?Question.Menu:Question.Return);
             if(ink.Button("В главное меню",x-181,y+126,362,43))Ask(Question.Menu);
@@ -227,7 +276,9 @@ namespace Abyss
             }
             ink.Separator(x-475,y+164,950);
             ink.Text(Key(12)+"   Атака      "+Key(13)+"   Ультимейт      "+Key(14)+"   Бросить      "+Key(15)+"   Карта      "+Key(8)+"   Сменить вид",
-                x-476,y+174,952,33,18,aqua,C,true,null,false,true,0,true);
+                x-476,y+166,952,28,18,aqua,C,true,null,false,true,0,true);
+            ink.Text("Удерживайте "+Key(13)+" на предмете для захвата лучом. Колесо вниз — ближе, вверх — дальше.",
+                x-476,y+193,952,28,17,cream,C,false,null,false,true,0,true);
             if(ink.Button("Назад",x-113,y+228,226,46))Back();
         }
     }

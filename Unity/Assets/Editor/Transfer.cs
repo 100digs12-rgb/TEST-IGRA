@@ -63,7 +63,15 @@ namespace Abyss.Editor
                 m.EnableKeyword("_EMISSION");
                 m.globalIlluminationFlags=MaterialGlobalIlluminationFlags.RealtimeEmissive;
                 if(tex!=null) m.SetTexture("_EmissionMap",Get<Texture2D>(Art+tex));
-                m.SetColor("_EmissionColor",c.linear*emission);
+                // The glass carries its own hue even at the centre of a hot light.
+                // Easing blue and green here preserves amber after ACES and bloom.
+                var luminous=key switch {
+                    "Filament"=>new Color(3.32f,1.37f,.56f),
+                    "Twilight"=>new Color(.54f,1.22f,.45f),
+                    "Neon"=>new Color(.88f,1.05f,1.24f),
+                    _=>c.linear*emission
+                };
+                m.SetColor("_EmissionColor",luminous);
             }
             if (alpha<.99f)
             {
@@ -78,6 +86,23 @@ namespace Abyss.Editor
                 m.SetShaderPassEnabled("ShadowCaster",false);
                 m.renderQueue=(int)RenderQueue.Transparent;
             }
+            if(key is "RodMintGlass" or "RodPearlGlass" or "SmithGlass")
+            {
+                m.shader=Get<Shader>("Assets/Resources/Look/Flask.shader");
+                m.SetFloat("_Gleam",key=="RodPearlGlass"?1:0);
+                m.renderQueue=(int)RenderQueue.Transparent+(key=="RodPearlGlass"?1:0);
+            }
+            if(key is "Ceiling" or "Chalk" or "Filament" or "Glaze" or "Neon" or "Oxide" or
+                "Patina" or "Rafter" or "Rust" or "Soot" or "Stripe" or "Tarnish" or "Twilight" or
+                "Warehouse" or "Workshop" or "WorkshopB")
+            {
+                m.shader=enamelShader;
+                m.SetFloat("_Damp",key=="Warehouse"?1:0);
+                m.SetFloat("_Glass",key=="Filament"?1:0);
+                m.SetFloat("_Piping",key is "Oxide" or "Patina" or "Glaze" or "Rust" or "Stripe" or "Rafter" or "Tarnish"?.77f:0);
+                if(key=="Warehouse")m.SetColor("_BaseColor",new Color(.97f,.96f,.99f));
+            }
+            if(key.StartsWith("Inn"))DyeInn(m,key);
             return palette[name]=Write(Output+"Materials/"+name+".mat",m);
         }
 
@@ -111,6 +136,13 @@ namespace Abyss.Editor
                     r.enabled=false;
             }
             if(id=="Seeker") CombineSeeker(obj);
+            if(id=="MerryRabbit")PaintStencil(obj);
+            else if(id=="Carpet")DressRug(obj);
+            else if(PaintedObject(id))DressArt(obj);
+            else if(id is "Sewing" or "Belt" or "ControlBooth" or "Crates" or "StockRack" or "BurlapRack" or "Boiler" or "Machine" or "Tubes" or "Pile0" or "Pile1" or "Pile2")
+                DressFittings(obj);
+            if(id.StartsWith("Staff") && !id.StartsWith("StaffFire"))StampStaves(obj);
+            if(id is "Mouse" or "Drummer" or "Jester" or "Bear" or "Hare" or "Elephant" or "Prize")BakeGround(obj);
             string prefab=Output+"Models/"+id+".prefab";
             PrefabUtility.SaveAsPrefabAsset(obj,prefab,out bool ok);
             Object.DestroyImmediate(obj);
@@ -127,7 +159,17 @@ namespace Abyss.Editor
             map=JObject.Parse(File.ReadAllText(Art+"Textures/mapping.json"));
             string foundry=Art+"Textures/Foundry/mapping.json";
             if(File.Exists(foundry))map.Merge(JObject.Parse(File.ReadAllText(foundry)));
-            palette.Clear();
+            string atelier=Art+"Textures/Workshop/mapping.json";
+            if(File.Exists(atelier))map.Merge(JObject.Parse(File.ReadAllText(atelier)));
+            string suit=Art+"Textures/Outfit/mapping.json";
+            if(File.Exists(suit))map.Merge(JObject.Parse(File.ReadAllText(suit)));
+            string inn=Art+"Textures/Tavern/mapping.json";
+            if(File.Exists(inn))map.Merge(JObject.Parse(File.ReadAllText(inn)));
+            string canes=Art+"Textures/Canes";
+            if(Directory.Exists(canes))
+                foreach(var file in Directory.GetFiles(canes,"Staff*.json").OrderBy(s=>s))
+                    map.Merge(JObject.Parse(File.ReadAllText(file)));
+            palette.Clear();SetPalette();LayOutStaves();SetInn();
             var bank=ScriptableObject.CreateInstance<ArtBank>();
             bank.name="Collection";
             bank.pipeline=Get<UniversalRenderPipelineAsset>("Assets/Settings/PC_RPAsset.asset");
@@ -140,8 +182,7 @@ namespace Abyss.Editor
             bank.arsenalFrame=Get<Texture2D>(Art+"UI/Chest.png");
             bank.locked=Enumerable.Range(0,4).Select(i=>Get<Texture2D>(Art+"UI/Locked"+i+".png")).ToArray();
             bank.font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            bank.tables=Directory.GetFiles("Assets/Resources/Data","*.json").OrderBy(p=>p)
-                .Select(p=>Get<TextAsset>(p)).ToArray();
+            bank.tables=Array.Empty<TextAsset>();
             foreach(var prop in map.Properties()) Surface("Base."+prop.Name);
             var models=Directory.GetFiles(Art+"Models","*.fbx").OrderBy(p=>p)
                 .Where(p=>!Path.GetFileName(p).StartsWith("Small",StringComparison.Ordinal) &&
@@ -150,13 +191,22 @@ namespace Abyss.Editor
                 .Select(Transfer).ToList();
             AddFactoryArt(models);
             bank.modules=models.ToArray();
+            BakeFloors(bank.modules);
             var filenames=Directory.GetFiles(Art+"Animations","*.fbx").OrderBy(p=>p)
                 .Where(p=>!Path.GetFileName(p).StartsWith("Small",StringComparison.Ordinal)).ToArray();
             bank.clips=filenames.Select(p=>AssetDatabase.LoadAllAssetsAtPath(p.Replace('\\','/'))
                 .OfType<AnimationClip>().First(c=>!c.name.StartsWith("__"))).ToArray();
             bank.clipIds=filenames.Select(Path.GetFileNameWithoutExtension).ToArray();
-            bank.materials=palette.Values.ToArray();
+            bank.materials=palette.Values.Where(m=>!inlays.ContainsKey(m.name)).ToArray();
+            foreach(var name in palette.Keys)
+                if(name.StartsWith("Base.Gem") || name.StartsWith("Base.Rim") || name is "Base.Pine" or "Base.Linen" or "Team")
+                    Pigment(palette[name]);
+            bank.pigments=costumes.Values.Where(m=>!inlays.ContainsKey(m.name)).ToArray();
+            Debug.Log($"ABYSS Inlays {inlays.Count}, sections {stampBefore} to {stampAfter}");
             Debug.Log($"ABYSS Bank: {bank.modules.Length} prefabs, {bank.materials.Length} materials, {bank.clips.Length} clips");
+            StaffContacts.Bake(bank);
+            bank.tables=Directory.GetFiles("Assets/Resources/Data","*.json").OrderBy(p=>p)
+                .Select(p=>Get<TextAsset>(p)).ToArray();
             Write(CatalogPath,bank);
             AssetDatabase.SaveAssets();
         }

@@ -60,8 +60,9 @@ namespace Abyss.Core
         long retryAfter;
         readonly Space home;
         public Action<Pulse> Sound;
-        public Simulation(Rules table)
+        public Simulation(Rules table,bool developer=false)
         {
+            practice=developer;
             rules=table;
             map=home=new Space(rules);
         }
@@ -81,7 +82,7 @@ namespace Abyss.Core
         }
         public void Load(SaveGameData saved, Profile profile)
         {
-            remainder=0;retryAfter=0;map=home;bottles.Clear();
+            remainder=0;retryAfter=0;map=home;bottles.Clear();fireFlights.Clear();
             state=new GameState{game=saved, lastCoins=saved.run.coins};
             Training();
             if (Join(profile)==null) throw new InvalidOperationException("Не удалось восстановить профиль");
@@ -116,7 +117,7 @@ namespace Abyss.Core
             data.name=profile.alias;
             if ((profile.skins & (1<<data.skin))==0) data.skin=0;
             if (ColorTaken(data.team,0)) data.team=Enumerable.Range(0,10).First(i=>!ColorTaken(i,0));
-            var p=new PlayerState { record=data, skins=(profile.skins&31)|1 };
+            var p=new PlayerState { record=data, skins=(profile.skins&31)|1, mana=rules.staff.stream.capacity };
             V spawn=V.FromBlender(Layout.start);
             for (int i=0;i<10;i++)
             {
@@ -135,7 +136,7 @@ namespace Abyss.Core
         {
             var p=state.Player(id);
             if (p==null || !p.connected) return;
-            Close(p); ReleaseLock(p);
+            DropBeam(p);Close(p); ReleaseLock(p);
             if(state.cabinet==p.Id)state.cabinet=0;
             if (Away && p.Alive) Die(p);
             p.connected=false; p.input=p.pending=default;
@@ -183,6 +184,7 @@ namespace Abyss.Core
             var p=state.Player(player);
             if (p==null || !p.connected || !input.Valid()) return false;
             input.down|=p.pending.down;
+            input.wheel=Math.Clamp(input.wheel+p.pending.wheel,-12,12);
             if (p.pending.choice!=Choice.None) {
                 input.choice=p.pending.choice; input.arg=p.pending.arg; input.arg2=p.pending.arg2; input.item=p.pending.item;
             }
@@ -203,6 +205,7 @@ namespace Abyss.Core
             state.clock=(double)++state.tick/rules.player.step_hz;
             ExpireBeast();
             BattleClock();
+            LandFire();
             state.coinsTime=Dec(state.coinsTime,dt);
             foreach (var p in Players)
             {
@@ -227,15 +230,17 @@ namespace Abyss.Core
                 p.front=p.input.Hold(Buttons.Front);
                 p.radio=Run.radio && p.input.Hold(Buttons.Radio);
                 p.speaking=p.voiceTimer>0;
-                if (p.panel==Panel.None && !Lift.Locked)
+                if (p.panel==Panel.None && !Lift.LockMovement)
                 {
                     p.yaw=p.Seated ? p.seatYaw+Math.Clamp(V.Wrap(p.input.yaw-p.seatYaw),-rules.player.sit_limit_deg,rules.player.sit_limit_deg) : V.Wrap(p.input.yaw);
                     p.pitch=Math.Clamp(p.input.pitch,-81,82);
                 }
+                FlameControl(p);
                 Control(p,dt);
                 if (!p.Alive) continue;
                 Move(p,dt);
                 AdvanceAction(p,dt);
+                if(practice && Testing)ApplyTestOptions(p);
             }
             CollidePlayers();
             MoveDrops(dt);
@@ -271,7 +276,7 @@ namespace Abyss.Core
         }
         public bool Hurt(PlayerState p,double amount,float stun=0,V shove=default)
         {
-            if(!p.Alive || amount<=0 || Lift.stage==Passage.Travel) return false;
+            if(!p.Alive || amount<=0 || Lift.stage==Passage.Travel || Invulnerable) return false;
             amount=Math.Min(amount,p.record.hp);
             p.record.hp-=amount;
             p.hurt=.48f;

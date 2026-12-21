@@ -1,0 +1,218 @@
+{
+  "name": "StaffHeal1",
+  "sheet": "Оружие/Посох-огня/02-Редкий.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Rare.blend",
+  "sourceSHA256": "54d867df67544d374285e019be4ae32abfbbdfbe05c7617173d1ac30f1b2b8ab",
+  "companion": null,
+  "originalTriangles": 17372,
+  "triangles": 15012,
+  "parts": 9,
+  "nodes": [
+    {
+      "name": "StaffHeal1",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffHeal1.Cast",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.21623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.21623
+      ]
+    },
+    {
+      "name": "StaffHeal1.Core",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffHeal1.Geo",
+      "type": "MESH",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.30428,
+          -0.10415,
+          -0.58282
+        ],
+        [
+          0.30428,
+          0.10298,
+          1.25926
+        ]
+      ],
+      "materials": [
+        "Base.RodBronzed",
+        "Base.RodStraw",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodTealInlay",
+        "Base.RodGrove",
+        "Base.RodSeaFoam",
+        "Base.RodJulep",
+        "Base.RodPureMint",
+        "Base.RodEmerald",
+        "Base.RodBeryl",
+        "Base.RodAloe",
+        "Base.RodCypress"
+      ],
+      "verts": 3190,
+      "triangles": 5924,
+      "groups": []
+    },
+    {
+      "name": "StaffHeal1.Grip",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffHeal1.Haft",
+      "type": "MESH",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.1101,
+          -0.06705,
+          -0.74177
+        ],
+        [
+          0.1101,
+          0.06705,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneRareGemDeep",
+        "Base.CaneRareGem1",
+        "Base.CaneRareRim1",
+        "Base.CaneRareGlint",
+        "Base.RodBirch",
+        "Base.CaneFireSeam",
+        "Base.CaneRareHideEdge",
+        "Base.CaneRareHide",
+        "Base.CaneRareSteel",
+        "Base.CaneRareSteelEdge"
+      ],
+      "verts": 4626,
+      "triangles": 9088,
+      "groups": []
+    },
+    {
+      "name": "StaffHeal1.Heel",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffHeal1.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffHeal1.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffHeal1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "299ab9266949c515d9b651c67d34bbeb537f951d45f02e6d41e274a19b36ad31"
+}

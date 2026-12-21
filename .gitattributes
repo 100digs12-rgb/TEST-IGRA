@@ -7,3 +7,4 @@
 *.mp4 binary
 *.wav binary
 *.bin binary
+Builds/Windows/Intro04/TestGame_Data/data.unity3d filter=lfs diff=lfs merge=lfs -text

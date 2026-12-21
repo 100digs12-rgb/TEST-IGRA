@@ -1,0 +1,431 @@
+{
+  "name": "Forge",
+  "sheet": "Подвал/Ковка/Мастерская-шансы.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 7772,
+  "triangles": 15184,
+  "parts": 15,
+  "nodes": [
+    {
+      "name": "Forge",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Forge.Anvil",
+      "type": "EMPTY",
+      "parent": "Forge",
+      "bone": "",
+      "local": [
+        -0.194,
+        -0.371,
+        0.781
+      ],
+      "origin": [
+        -0.194,
+        -0.371,
+        0.781
+      ]
+    },
+    {
+      "name": "Forge.Anvil.Face",
+      "type": "EMPTY",
+      "parent": "Forge.Anvil",
+      "bone": "",
+      "local": [
+        0.385,
+        0.0,
+        0.345
+      ],
+      "origin": [
+        0.191,
+        -0.371,
+        1.126
+      ]
+    },
+    {
+      "name": "Forge.Anvil.Geo",
+      "type": "MESH",
+      "parent": "Forge.Anvil",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.194,
+        -0.371,
+        0.781
+      ],
+      "bounds": [
+        [
+          -0.764,
+          -0.60165,
+          0.781
+        ],
+        [
+          0.223,
+          -0.143,
+          1.126
+        ]
+      ],
+      "materials": [
+        "Base.SmithDark",
+        "Base.SmithIron",
+        "Base.SmithSteel",
+        "Base.SmithEdge",
+        "Base.SmithFace"
+      ],
+      "verts": 328,
+      "triangles": 588,
+      "groups": []
+    },
+    {
+      "name": "Forge.Geo",
+      "type": "MESH",
+      "parent": "Forge",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.34,
+          -0.81805,
+          0.0
+        ],
+        [
+          2.34,
+          0.79476,
+          0.78551
+        ]
+      ],
+      "materials": [
+        "Base.SmithTusk",
+        "Base.SmithJoint",
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithBand",
+        "Base.SmithSteel",
+        "Base.SmithIron",
+        "Base.SmithPlank",
+        "Base.SmithOak",
+        "Base.SmithBead",
+        "Base.SmithInlay",
+        "Base.SmithPlasma",
+        "Base.SmithTile",
+        "Base.SmithDark",
+        "Base.SmithSand",
+        "Base.SmithDeep"
+      ],
+      "verts": 4644,
+      "triangles": 8832,
+      "groups": []
+    },
+    {
+      "name": "Forge.Hammer",
+      "type": "EMPTY",
+      "parent": "Forge",
+      "bone": "",
+      "local": [
+        0.931,
+        -0.436,
+        0.871
+      ],
+      "origin": [
+        0.931,
+        -0.436,
+        0.871
+      ]
+    },
+    {
+      "name": "Forge.Hammer.Geo",
+      "type": "MESH",
+      "parent": "Forge.Hammer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.931,
+        -0.436,
+        0.871
+      ],
+      "bounds": [
+        [
+          0.53934,
+          -0.90239,
+          0.71875
+        ],
+        [
+          1.11015,
+          -0.27002,
+          0.9841
+        ]
+      ],
+      "materials": [
+        "Base.SmithIron",
+        "Base.SmithEdge",
+        "Base.SmithSteel",
+        "Base.SmithCast",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithJoint",
+        "Base.SmithGlow",
+        "Base.SmithTusk",
+        "Base.SmithHide",
+        "Base.SmithOak",
+        "Base.SmithBead"
+      ],
+      "verts": 1036,
+      "triangles": 1992,
+      "groups": []
+    },
+    {
+      "name": "Forge.Hammer.Heel",
+      "type": "EMPTY",
+      "parent": "Forge.Hammer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.147
+      ],
+      "origin": [
+        1.04961,
+        -0.52284,
+        0.871
+      ]
+    },
+    {
+      "name": "Forge.Hammer.Knuckle",
+      "type": "EMPTY",
+      "parent": "Forge.Hammer",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.281,
+        0.0
+      ],
+      "origin": [
+        0.76593,
+        -0.66145,
+        0.84127
+      ]
+    },
+    {
+      "name": "Forge.Odds",
+      "type": "EMPTY",
+      "parent": "Forge",
+      "bone": "",
+      "local": [
+        1.34,
+        0.392,
+        2.185
+      ],
+      "origin": [
+        1.34,
+        0.392,
+        2.185
+      ]
+    },
+    {
+      "name": "Forge.Odds.Geo",
+      "type": "MESH",
+      "parent": "Forge.Odds",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.34,
+        0.392,
+        2.185
+      ],
+      "bounds": [
+        [
+          0.321,
+          0.26322,
+          1.744
+        ],
+        [
+          2.359,
+          0.7165,
+          2.623
+        ]
+      ],
+      "materials": [
+        "Base.SmithBand",
+        "Base.SmithGlow",
+        "Base.SmithJoint",
+        "Base.SmithOak",
+        "Base.SmithGold"
+      ],
+      "verts": 552,
+      "triangles": 1064,
+      "groups": []
+    },
+    {
+      "name": "Forge.Odds.Odds0",
+      "type": "MESH",
+      "parent": "Forge.Odds",
+      "bone": "",
+      "local": [
+        0.642,
+        -0.113,
+        0.143
+      ],
+      "origin": [
+        1.982,
+        0.279,
+        2.328
+      ],
+      "bounds": [
+        [
+          1.85627,
+          0.278,
+          2.2744
+        ],
+        [
+          2.11335,
+          0.28,
+          2.38203
+        ]
+      ],
+      "materials": [
+        "Base.GreenText"
+      ],
+      "verts": 668,
+      "triangles": 664,
+      "groups": []
+    },
+    {
+      "name": "Forge.Odds.Odds2",
+      "type": "MESH",
+      "parent": "Forge.Odds",
+      "bone": "",
+      "local": [
+        0.642,
+        -0.113,
+        -0.143
+      ],
+      "origin": [
+        1.982,
+        0.279,
+        2.042
+      ],
+      "bounds": [
+        [
+          1.85165,
+          0.278,
+          1.9884
+        ],
+        [
+          2.11335,
+          0.28,
+          2.09582
+        ]
+      ],
+      "materials": [
+        "Base.CyanText"
+      ],
+      "verts": 528,
+      "triangles": 524,
+      "groups": []
+    },
+    {
+      "name": "Forge.Odds.Title0",
+      "type": "MESH",
+      "parent": "Forge.Odds",
+      "bone": "",
+      "local": [
+        -0.245,
+        -0.113,
+        0.143
+      ],
+      "origin": [
+        1.095,
+        0.279,
+        2.328
+      ],
+      "bounds": [
+        [
+          0.91312,
+          0.278,
+          2.28412
+        ],
+        [
+          1.27676,
+          0.28,
+          2.37176
+        ]
+      ],
+      "materials": [
+        "Base.GreenText"
+      ],
+      "verts": 384,
+      "triangles": 364,
+      "groups": []
+    },
+    {
+      "name": "Forge.Odds.Title2",
+      "type": "MESH",
+      "parent": "Forge.Odds",
+      "bone": "",
+      "local": [
+        -0.245,
+        -0.113,
+        -0.143
+      ],
+      "origin": [
+        1.095,
+        0.279,
+        2.042
+      ],
+      "bounds": [
+        [
+          0.62938,
+          0.278,
+          1.99812
+        ],
+        [
+          1.55848,
+          0.28,
+          2.11143
+        ]
+      ],
+      "materials": [
+        "Base.CyanText"
+      ],
+      "verts": 1204,
+      "triangles": 1156,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "27213f71b2b8b02bca497fe24a303f100962910aeb410e5faec9d71b3a62ecb6"
+}

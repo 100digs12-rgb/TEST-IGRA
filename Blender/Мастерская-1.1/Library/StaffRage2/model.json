@@ -1,0 +1,224 @@
+{
+  "name": "StaffRage2",
+  "sheet": "Оружие/Посох-огня/03-Эпический.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Epic.blend",
+  "sourceSHA256": "5049e3a5b7d5d708b37ee0f9389155b440acb1c77863ec6f6e53fcb97f729034",
+  "companion": null,
+  "originalTriangles": 21160,
+  "triangles": 20964,
+  "parts": 9,
+  "nodes": [
+    {
+      "name": "StaffRage2",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffRage2.Cast",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.27123
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.27123
+      ]
+    },
+    {
+      "name": "StaffRage2.Core",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffRage2.Geo",
+      "type": "MESH",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.336,
+          -0.18842,
+          0.79823
+        ],
+        [
+          0.336,
+          0.15346,
+          1.30123
+        ]
+      ],
+      "materials": [
+        "Base.RodBronzed",
+        "Base.RodStraw",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodSable",
+        "Base.RodZinc",
+        "Base.RodAmethyst",
+        "Base.RodWine",
+        "Base.RodRoyal",
+        "Base.RodGiltSpark",
+        "Base.RodThunder",
+        "Base.RodHardGold",
+        "Base.RodOrpiment",
+        "Base.RodOxblood",
+        "Base.RodQuench",
+        "Base.RodMail",
+        "Base.RodEdged",
+        "Base.RodFerric",
+        "Base.RodGlimmer"
+      ],
+      "verts": 5166,
+      "triangles": 9864,
+      "groups": []
+    },
+    {
+      "name": "StaffRage2.Grip",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffRage2.Haft",
+      "type": "MESH",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.12495,
+          -0.06928,
+          -0.74177
+        ],
+        [
+          0.12495,
+          0.06928,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneEpicGemDeep",
+        "Base.CaneEpicGem2",
+        "Base.CaneEpicRim2",
+        "Base.CaneEpicGlint",
+        "Base.CaneEpicAsh",
+        "Base.CaneEpicSteel",
+        "Base.CaneEpicSeam",
+        "Base.CaneEpicHideEdge",
+        "Base.CaneEpicHide",
+        "Base.CaneEpicSteelEdge"
+      ],
+      "verts": 5650,
+      "triangles": 11100,
+      "groups": []
+    },
+    {
+      "name": "StaffRage2.Heel",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffRage2.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffRage2.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffRage2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "6e327644aa01a223bef0500b5bbcd7f348edcb0ac2d97879022373866a3a771c"
+}

@@ -1,0 +1,371 @@
+{
+  "name": "Jester",
+  "sheet": "Фабрика-игрушек/Монстры/Сюрпризник.png",
+  "source": "Blender/Вылазка/Library/monsters.blend",
+  "sourceSHA256": "6c4ec944066e4b179991e929d0caff2291bd74aa3db73d460da2b497c179fd50",
+  "originalTriangles": 14924,
+  "triangles": 32110,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Jester",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Jester.Rig",
+      "type": "ARMATURE",
+      "parent": "Jester",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Wheel0": [
+          -0.283,
+          0.337,
+          0.1216
+        ],
+        "J.Wheel1": [
+          0.283,
+          0.337,
+          0.1216
+        ],
+        "J.Wheel2": [
+          -0.283,
+          -0.337,
+          0.1216
+        ],
+        "J.Wheel3": [
+          0.283,
+          -0.337,
+          0.1216
+        ],
+        "J.Crank": [
+          0.446,
+          0.069,
+          0.616
+        ],
+        "J.Cover": [
+          0.0,
+          0.369,
+          0.833
+        ],
+        "J.Spring": [
+          0.0,
+          0.0,
+          0.792
+        ],
+        "J.Upper0": [
+          -0.324,
+          0.0,
+          1.731
+        ],
+        "J.Socket0": [
+          -0.324,
+          0.0,
+          1.731
+        ],
+        "J.UpperBand0": [
+          -0.599,
+          0.0,
+          1.731
+        ],
+        "J.Lower0": [
+          -0.701,
+          0.0,
+          1.731
+        ],
+        "J.Elbow0": [
+          -0.701,
+          0.0,
+          1.731
+        ],
+        "J.LowerBand0": [
+          -0.701,
+          0.0,
+          1.486
+        ],
+        "J.Palm0": [
+          -0.701,
+          0.0,
+          1.37
+        ],
+        "J.Palm0.Digit0": [
+          -0.613,
+          -0.062,
+          1.148
+        ],
+        "J.Palm0.Digit0.Fold": [
+          -0.60244,
+          -0.108,
+          1.05
+        ],
+        "J.Palm0.Digit1": [
+          -0.701,
+          -0.062,
+          1.123
+        ],
+        "J.Palm0.Digit1.Fold": [
+          -0.701,
+          -0.108,
+          1.007
+        ],
+        "J.Palm0.Digit2": [
+          -0.789,
+          -0.062,
+          1.148
+        ],
+        "J.Palm0.Digit2.Fold": [
+          -0.79956,
+          -0.108,
+          1.05
+        ],
+        "J.Palm0.Thumb": [
+          -0.592,
+          -0.054,
+          1.232
+        ],
+        "J.Palm0.Thumb.Fold": [
+          -0.514,
+          -0.142,
+          1.177
+        ],
+        "J.Upper1": [
+          0.324,
+          0.0,
+          1.731
+        ],
+        "J.Socket1": [
+          0.324,
+          0.0,
+          1.731
+        ],
+        "J.UpperBand1": [
+          0.599,
+          0.0,
+          1.731
+        ],
+        "J.Lower1": [
+          0.701,
+          0.0,
+          1.731
+        ],
+        "J.Elbow1": [
+          0.701,
+          0.0,
+          1.731
+        ],
+        "J.LowerBand1": [
+          0.701,
+          0.0,
+          1.486
+        ],
+        "J.Palm1": [
+          0.701,
+          0.0,
+          1.37
+        ],
+        "J.Palm1.Digit0": [
+          0.613,
+          -0.062,
+          1.148
+        ],
+        "J.Palm1.Digit0.Fold": [
+          0.60244,
+          -0.108,
+          1.05
+        ],
+        "J.Palm1.Digit1": [
+          0.701,
+          -0.062,
+          1.123
+        ],
+        "J.Palm1.Digit1.Fold": [
+          0.701,
+          -0.108,
+          1.007
+        ],
+        "J.Palm1.Digit2": [
+          0.789,
+          -0.062,
+          1.148
+        ],
+        "J.Palm1.Digit2.Fold": [
+          0.79956,
+          -0.108,
+          1.05
+        ],
+        "J.Palm1.Thumb": [
+          0.592,
+          -0.054,
+          1.232
+        ],
+        "J.Palm1.Thumb.Fold": [
+          0.514,
+          -0.142,
+          1.177
+        ],
+        "J.Torso": [
+          0.0,
+          0.0,
+          1.566
+        ],
+        "J.Torso.Face": [
+          0.0,
+          -0.04,
+          2.098
+        ],
+        "J.Torso.Face.Chin": [
+          0.0,
+          -0.042,
+          1.989
+        ],
+        "J.Torso.Face.Cap0": [
+          -0.125,
+          -0.017,
+          2.285
+        ],
+        "J.Torso.Face.Cap0.Bell": [
+          -0.575,
+          -0.065,
+          2.188
+        ],
+        "J.Torso.Face.Cap1": [
+          0.125,
+          -0.017,
+          2.285
+        ],
+        "J.Torso.Face.Cap1.Bell": [
+          0.575,
+          -0.065,
+          2.188
+        ]
+      }
+    },
+    {
+      "name": "Jester.Skin",
+      "type": "MESH",
+      "parent": "Jester.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.856,
+          -0.46014,
+          0.0001
+        ],
+        [
+          0.856,
+          0.70411,
+          2.59487
+        ]
+      ],
+      "materials": [
+        "Base.Coal",
+        "Base.Tarnish",
+        "Base.Iron",
+        "Base.Brassy",
+        "Base.Gilt",
+        "Base.Bronze",
+        "Base.Circus",
+        "Base.Bunny",
+        "Base.Jester",
+        "Base.Thread",
+        "Base.Burnish",
+        "Base.ToyLight",
+        "Base.Porcelain",
+        "Base.Teddy",
+        "Base.Ivory",
+        "Base.Night",
+        "Base.Cherry",
+        "Base.Tooth",
+        "Base.Blood",
+        "Base.Hex",
+        "Base.Filament"
+      ],
+      "verts": 16999,
+      "triangles": 32110,
+      "groups": [
+        "J.Wheel0",
+        "J.Wheel1",
+        "J.Wheel2",
+        "J.Wheel3",
+        "J.Crank",
+        "J.Cover",
+        "J.Spring",
+        "J.Upper0",
+        "J.Socket0",
+        "J.UpperBand0",
+        "J.Lower0",
+        "J.Elbow0",
+        "J.LowerBand0",
+        "J.Palm0.Digit0.Fold",
+        "J.Palm0.Digit0",
+        "J.Palm0.Digit1.Fold",
+        "J.Palm0.Digit1",
+        "J.Palm0.Digit2.Fold",
+        "J.Palm0.Digit2",
+        "J.Palm0.Thumb.Fold",
+        "J.Palm0.Thumb",
+        "J.Palm0",
+        "J.Upper1",
+        "J.Socket1",
+        "J.UpperBand1",
+        "J.Lower1",
+        "J.Elbow1",
+        "J.LowerBand1",
+        "J.Palm1.Digit0.Fold",
+        "J.Palm1.Digit0",
+        "J.Palm1.Digit1.Fold",
+        "J.Palm1.Digit1",
+        "J.Palm1.Digit2.Fold",
+        "J.Palm1.Digit2",
+        "J.Palm1.Thumb.Fold",
+        "J.Palm1.Thumb",
+        "J.Palm1",
+        "J.Torso.Face.Chin",
+        "J.Torso.Face.Cap0.Bell",
+        "J.Torso.Face.Cap0",
+        "J.Torso.Face.Cap1.Bell",
+        "J.Torso.Face.Cap1",
+        "J.Torso.Face",
+        "J.Torso",
+        "J.Origin"
+      ]
+    }
+  ],
+  "exportSHA256": "faa2dded9a7a2db695428bfe242ed3c75ae84d54fca1ccba47ad7c3e91109ecd"
+}

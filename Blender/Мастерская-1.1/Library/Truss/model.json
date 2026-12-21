@@ -1,0 +1,119 @@
+{
+  "name": "Truss",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 1324,
+  "triangles": 2484,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "Truss",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Truss.Geo",
+      "type": "MESH",
+      "parent": "Truss",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -6.02935,
+          -0.156,
+          -0.1195
+        ],
+        [
+          6.02935,
+          0.156,
+          0.9055
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze"
+      ],
+      "verts": 824,
+      "triangles": 1340,
+      "groups": []
+    },
+    {
+      "name": "Truss.Spandrels",
+      "type": "EMPTY",
+      "parent": "Truss",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Truss.Spandrels.Geo",
+      "type": "MESH",
+      "parent": "Truss.Spandrels",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -5.992,
+          -0.18099,
+          -2.065
+        ],
+        [
+          5.992,
+          0.18099,
+          0.017
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Rust",
+        "Base.Oxide",
+        "Base.Glaze"
+      ],
+      "verts": 632,
+      "triangles": 1144,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "53e14bba34e73dcb28eafd37d0fa60e9462c4898f19996374235952694722981"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Target1",
+  "sheet": "Подвал/Стрельбище-статичное.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 2716,
+  "triangles": 7592,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Target1",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Target1.Geo",
+      "type": "MESH",
+      "parent": "Target1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.61866,
+          -0.36976,
+          0.001
+        ],
+        [
+          0.61866,
+          0.36976,
+          1.9525
+        ]
+      ],
+      "materials": [
+        "Base.InnLintel",
+        "Base.InnHoney",
+        "Base.InnEnd",
+        "Base.InnSplit",
+        "Base.InnStave",
+        "Base.InnCask",
+        "Base.InnBand",
+        "Base.InnStrap",
+        "Base.InnRings",
+        "Base.InnLatten"
+      ],
+      "verts": 4072,
+      "triangles": 7592,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "93ec2343a019652d9102038607a1f21bfd5c2f57d0c3ebded399cb370103b790"
+}

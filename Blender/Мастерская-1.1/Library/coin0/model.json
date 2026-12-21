@@ -1,0 +1,66 @@
+{
+  "name": "coin0",
+  "sheet": "База-обзор/08-Верстак.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 308,
+  "triangles": 964,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "coin0",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "coin0.Geo",
+      "type": "MESH",
+      "parent": "coin0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.04487,
+          -0.04487,
+          -0.00958
+        ],
+        [
+          0.04487,
+          0.04487,
+          0.00958
+        ]
+      ],
+      "materials": [
+        "Base.SmithGold",
+        "Base.SmithBand",
+        "Base.SmithGlow",
+        "Base.SmithParch"
+      ],
+      "verts": 586,
+      "triangles": 964,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "ade48c0e7c3a8aa955c017f4ddffd5d095274b841f991ddc73a590bdf6288f4f"
+}

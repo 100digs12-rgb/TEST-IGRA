@@ -39,9 +39,9 @@ namespace Abyss
                 ink.Text("Возвращение на базу",x-300,ink.Y-30,600,55,33,cream,C,true,ink.Title);
                 ink.Rect(x-132,ink.Y+52,264,4,brown);ink.Rect(x-132,ink.Y+52,264*lift.progress,4,gold);
             }
-            else if(lift.stage==Passage.Travel && lift.Left<=0 && lift.progress<1)
+            else if(lift.Riding && World.tick-lift.started>Sim.Ticks(lift.duration+30) && lift.progress<1)
             {
-                ink.Text("Ожидание команды",x-280,ink.H-84,560,43,22,milk);
+                ink.Text("Загрузка затянулась. Проверьте соединение с командой.",x-355,ink.H-84,710,43,20,milk);
             }
         }
     }

@@ -87,7 +87,9 @@ namespace Abyss.Core
         public bool Unlocked => !staff.Cursed && staff.level>=table.levels[2];
         public bool Master => !staff.Cursed && staff.level>=table.levels[3];
         public float Interval => staff.Cursed?table.starter.interval_s:table.interval_s[staff.rarity];
-        public float Prepare => Interval*table.windup_fraction;
+        public float Prepare => staff.FireStaff?table.stream.prepare_s:Interval*table.windup_fraction;
+        public float Range => staff.FireStaff?table.stream.range_m:reach;
+        public double PulseDamage => Direct*table.stream.pulse_s/Interval;
         public double Power => staff.Cursed?table.starter.damage:table.power[staff.rarity]*(1d+table.growth*(staff.level-1));
         public double Direct => staff.Cursed ? Power : Power*(staff.school switch {
             School.Heal=>table.schools.heal.direct[staff.rarity],

@@ -24,6 +24,23 @@ namespace Abyss
         readonly Light moon;
         readonly Volume volume;
         readonly Bloom bloom;
+        readonly LightingPass grading;
+        static readonly int matteID=Shader.PropertyToID("_AbyssMatte");
+        readonly InnLight inn;
+        [Serializable] sealed class InnLight
+        {
+            public float fill,lampGain,bounceGain,exposureEV;
+            public string tint,ambient;
+        }
+        readonly HouseLight house;
+        [Serializable] sealed class HouseLight
+        {
+            public float moon,chamber,island,failing,aisle,desk,arch,signal,falloff_m,beam_deg,core_deg,scatter,sway_deg,mist;
+            public float shadeOffset_m,fright_m,vanish_s,exposureEV;
+            public string ambient,shade,light,taskTint;
+        }
+        readonly ColorAdjustments color;
+        readonly Vignette vignette;
         readonly GameObject environment;
         public readonly GameObject cabin;
         public readonly Dictionary<string,GameObject> modules=new Dictionary<string,GameObject>();
@@ -57,17 +74,21 @@ namespace Abyss
             eye.backgroundColor=ConvertSpace.Hex("17132e");
             var data=eye.GetUniversalAdditionalCameraData();
             data.renderPostProcessing=true;
+            data.stopNaN=true;
+            grading=new LightingPass(eye);
+            scores=Incantations.Load(art.Table("Gestures"));
+            var lighting=JObject.Parse(art.Table("Lighting"));
+            house=lighting["factory"].ToObject<HouseLight>();
+            inn=lighting["inn"].ToObject<InnLight>();
             volume=environment.AddComponent<Volume>();
             volume.isGlobal=true;volume.priority=5;
             volume.profile=ScriptableObject.CreateInstance<VolumeProfile>();
-            bloom=volume.profile.Add<Bloom>(true); bloom.intensity.Override(.4f);bloom.threshold.Override(.92f);
+            bloom=volume.profile.Add<Bloom>(true);bloom.clamp.Override(2.35f);bloom.threshold.Override(.98f);
             bloom.scatter.Override(.61f);bloom.highQualityFiltering.Override(false);
             var tone=volume.profile.Add<Tonemapping>(true);
             tone.mode.Override(TonemappingMode.ACES);
-            var color=volume.profile.Add<ColorAdjustments>(true);
-            color.postExposure.Override(.27f);color.saturation.Override(9);
-            var vignette=volume.profile.Add<Vignette>(true);
-            vignette.intensity.Override(.27f);vignette.smoothness.Override(.54f);
+            color=volume.profile.Add<ColorAdjustments>(true);
+            vignette=volume.profile.Add<Vignette>(true);
             pipeline=Object.Instantiate(art.pipeline);
             // These materials sample their own textures. No pass needs a separate colour copy.
             // Render features requesting depth will still declare their own depth input to URP.
@@ -89,7 +110,33 @@ namespace Abyss
             modules.Add("Lift",cabin);
             cabinLights.Add(Lamp(environment.transform,layout.Cabin.U()+Vector3.up*2.7f,"ffae65",5.5f,5.5f));
             cabinLights.Add(Lamp(environment.transform,layout.At("Lift",0,-1.34f,3.2f).U(),"ffad49",3.9f,4.6f));
+            MakeMirror();
             InitVisuals();
+        }
+        public void ApplyFinish()
+        {
+            if(app.WithoutGraphics)return;
+            var s=app.Config;
+            Shader.SetGlobalFloat(matteID,s.matteMaterials?1:0);
+            Shader.SetGlobalVector("_SurfaceDetail",new Vector4(s.roughness?1:0,s.relief?1:0,s.steppedLight?1:0,s.detailMaps?1:0));
+            if(occlusion)occlusion.SetActive(s.ssao);
+            if(s.detailMaps && !wearMap)
+            {
+                wearMap=MakeWearMap();
+                Shader.SetGlobalTexture("_AbyssWear",wearMap);
+            }
+            ApplyCookies();
+            bloom.active=s.bloom;
+            vignette.active=s.vignette;
+            grading.SetFilters(s,-moon.transform.forward);
+            Grade();
+        }
+        void Grade()
+        {
+            bool grade=app.Config.colorGrade;
+            color.saturation.Override((Factory?-4:1)+(grade?10:0));
+            color.contrast.Override(grade?9:0);
+            color.colorFilter.Override(!grade?Color.white:ConvertSpace.Hex(Factory?"cce7ff":"ffe4c1"));
         }
         public void Configure()
         {
@@ -100,30 +147,48 @@ namespace Abyss
             QualitySettings.globalTextureMipmapLimit=s.textures;
             pipeline.renderScale=s.scale;
             pipeline.msaaSampleCount=1;
-            pipeline.shadowDistance=s.shadows==0?0:s.shadows==1?13:s.shadows==2?21:30;
-            if(occlusion)occlusion.SetActive(originalOcclusion && s.lighting>=2);
-            moon.shadows=LightShadows.None;
+            pipeline.shadowDistance=ShadowRange[s.shadows];
+            pipeline.shadowCascadeCount=s.shadows<2?1:s.shadows==2?2:4;
+            pipeline.mainLightShadowmapResolution=ShadowAtlas[s.shadows];
+            pipeline.additionalLightsShadowmapResolution=Math.Max(2048,ShadowAtlas[s.shadows]);
+            moon.shadows=ShadowMode(s.shadows);
+            moon.shadowNormalBias=.32f;moon.shadowBias=.14f;
             var data=eye.GetUniversalAdditionalCameraData();
             data.renderPostProcessing=true;
             data.antialiasing=s.antialias==0?AntialiasingMode.None:s.antialias==1?AntialiasingMode.FastApproximateAntialiasing:AntialiasingMode.SubpixelMorphologicalAntiAliasing;
-            bloom.active=s.bloom;
+            ApplyFinish();
+            Lighting();
             ApplyLights();
+        }
+        void Lighting()
+        {
+            grading.SetFactory(Factory);
+            moon.color=ConvertSpace.Hex(Factory?"a0c4ea":Title?"e9deff":inn.tint);
+            moon.intensity=Factory?house.moon:Title?.475f:inn.fill;
+            moon.shadowStrength=Factory?.73f:.39f;
+            RenderSettings.fogColor=ConvertSpace.Hex(Factory?house.shade:"241328");
+            RenderSettings.fogDensity=Factory?(app.Config.lighting==0?house.mist*1.14f:house.mist):.015f;
+            eye.farClipPlane=Factory?(app.Config.lighting==0?40:54):85;
+            RenderSettings.ambientLight=ConvertSpace.Hex(Factory?house.ambient:Title?"898198":inn.ambient);
+            color.postExposure.Override(Factory?house.exposureEV:Title?.04f:inn.exposureEV);
+            Grade();
+            vignette.intensity.Override(Factory?.285f:.226f);
+            vignette.smoothness.Override(Factory?.616f:.54f);
+            bloom.threshold.Override(Factory?.754f:Title?.872f:.812f);
+            bloom.intensity.Override(Factory?.57f:Title?.245f:.371f);
         }
         void ApplyLights()
         {
-            var tier=app.Config.shadows;
+            ApplyCookies();
+            lastView=0;
+            nextShadowPick=0;
             foreach(var l in lights) if(l) l.shadows=LightShadows.None;
-            for(int i=0;i<lights.Count;i++)
-            {
-                var l=lights[i]; if(!l) continue;
-                if(l.name=="Fire" && tier>0 || l.name=="Chest" && tier>1) {
-                    l.shadows=tier>=2?LightShadows.Soft:LightShadows.Hard;
-                    l.shadowStrength=.64f;l.shadowNormalBias=.32f;l.shadowBias=.09f;
-                }
-            }
         }
         public void Load(bool factory,bool title)
         {
+            Reflecting=false;
+            if(reflection)reflection.enabled=false;
+            if(silver)silver.SetFloat("_Clarity",0);
             request++;Title=title;Factory=factory;Loaded=false;Progress=0;
             if(!loading) app.StartCoroutine(Rebuild());
         }
@@ -138,7 +203,7 @@ namespace Abyss
                     foreach(var body in bodies.Values) if(body)Object.Destroy(body);
                     bodies.Clear();ClearRig();
                 }
-                dropped.Clear();lights.Clear();
+                dropped.Clear();lights.Clear();tapers.Clear();
                 if(!app.WithoutGraphics)ClearDynamic();
                 if(hero)Object.Destroy(hero);
                 modules.Clear();modules.Add("Lift",cabin);
@@ -146,11 +211,11 @@ namespace Abyss
                 if(loadedScene!=null)
                 {
                     var unload=SceneManager.UnloadSceneAsync(loadedScene);
-                    if(unload!=null)while(!unload.isDone)yield return null;
+                    if(unload!=null)while(!unload.isDone){Progress=.06f*unload.progress;yield return null;}
                 }
                 loadedScene=Title?"Shaft":Factory?"Factory":"Tavern";
                 var loadingScene=SceneManager.LoadSceneAsync(loadedScene,LoadSceneMode.Additive);
-                while(!loadingScene.isDone) {Progress=.1f*loadingScene.progress;yield return null;}
+                while(!loadingScene.isDone) {Progress=.06f+.04f*loadingScene.progress;yield return null;}
                 // Headless QA still exercises additive scene load/unload, network snapshots and readiness.
                 if(app.WithoutGraphics)
                 {
@@ -160,10 +225,7 @@ namespace Abyss
                 }
                 room=new GameObject(loadedScene+" / 3D");
                 SceneManager.MoveGameObjectToScene(room,SceneManager.GetSceneByName(loadedScene));
-                RenderSettings.fogColor=ConvertSpace.Hex(Factory?"202339":"241328");
-                RenderSettings.fogDensity=Factory?(app.Config.lighting==0?.049f:.04f):.015f;
-                eye.farClipPlane=Factory?(app.Config.lighting==0?40:54):85;
-                RenderSettings.ambientLight=ConvertSpace.Hex(Factory?"7784ad":"9384a3");
+                Lighting();
                 if(Title)
                 {
                     hero=art.Place("Seeker",room.transform,layout.Cabin.U()+new Vector3(-.72f,.02f,-.41f),22);
@@ -206,26 +268,6 @@ namespace Abyss
             light.color=ConvertSpace.Hex(hue);light.range=range;light.intensity=intensity;
             return light;
         }
-        void Illuminate()
-        {
-            var cfg=JObject.Parse(art.Table("Lighting"));
-            foreach(string k in new[]{"points","areas"}) foreach(var row in cfg[k])
-            {
-                string id=(string)row[0];
-                if(id=="Cabin" || id=="Gate" || id=="Brass") continue;
-                bool area=k=="areas";
-                float power=(float)row[4];
-                var l=Lamp(room.transform,new Vector3((float)row[1],(float)row[3],(float)row[2]),
-                    (string)row[5],area?power*.006f:Mathf.Pow(power,.61f)*.195f,
-                    area?(float)row[6]:Mathf.Clamp(Mathf.Sqrt(power)*.34f,2.1f,6.1f));
-                l.name=id;lights.Add(l);
-            }
-            foreach(float x in new[]{-9f,9f})foreach(float z in new[]{-4.1f,.2f,4.25f})
-                lights.Add(Lamp(room.transform,new Vector3(x,2.75f,z),"ff8538",3.2f,3.8f));
-            foreach(float x in new[]{-6f,0f,6f})foreach(float y in new[]{2.7f,-2.14f})
-                lights.Add(Lamp(room.transform,new Vector3(x,y,-5.7f),"ff9035",3.5f,3.65f));
-        }
-
         public void Update(float dt)
         {
             if(app.WithoutGraphics)return;
@@ -251,6 +293,8 @@ namespace Abyss
             Detail(0,false);
             Detail(1,true);
             CameraFrame(dt);
+            LodgeLens();
+            if(!Factory)InnFrame(dt);
             Detail(1,false);
             PersonFrame(dt);
             Detail(2,true);
@@ -259,16 +303,23 @@ namespace Abyss
             UpdateFactory(dt);
             EffectsFrame(dt);
             Detail(2,false);
+            if(!glassScheduled)DrawGlass();
         }
         public void Cue(Pulse cue) { if(!app.WithoutGraphics)Effect(cue); }
         public void Dispose()
         {
             if(app.WithoutGraphics)return;
-            ClearPortrait();DisposeDyes();Release();
+            ClearPortrait();DisposeDyes();ReleaseSmile();Release();
+            ReleaseGlass();
+            grading.Dispose();
+            if(wearMap)Object.Destroy(wearMap);
+            if(lampCookie)Object.Destroy(lampCookie);
             if(occlusion)occlusion.SetActive(originalOcclusion);
             if(volume && volume.profile)Object.Destroy(volume.profile);
             if(pipeline) Object.Destroy(pipeline);
         }
+        partial void LodgeLens();
+        partial void CarStops();
         partial void InitVisuals();
         partial void Detail(int label,bool begin);
         partial void ClearDynamic();

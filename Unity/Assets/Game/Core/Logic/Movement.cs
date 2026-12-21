@@ -7,7 +7,7 @@ namespace Abyss.Core
     {
         public float Height(PlayerState p) => rules.player.body_m[0]+(rules.player.body_m[1]-rules.player.body_m[0])*p.low;
         public float Radius => rules.player.body_m[2];
-        public bool Immobile(PlayerState p) => !p.Controlled || p.Seated || Lift.Locked || p.grabbedBy>=0 ||
+        public bool Immobile(PlayerState p) => !p.Controlled || p.Seated || Lift.LockMovement || p.grabbedBy>=0 ||
             p.panel!=Panel.None || p.pose==Pose.Press || p.pose==Pose.Dress || p.pose==Pose.Hammer ||
             p.pose==Pose.Insert || p.pose==Pose.Pierce || p.pose==Pose.Stand || p.pose==Pose.Pull;
 
@@ -21,7 +21,7 @@ namespace Abyss.Core
                 V delta=p.knock.Sqr<.000064f?p.knock:p.knock*Min(1,dt*12);
                 p.p=map.Slide(p.p,delta,Height(p),Radius,p.grounded);p.knock-=delta;
             }
-            if(p.Seated || Lift.Locked || p.pose==Pose.Stand || p.pose==Pose.Dress || p.pose==Pose.Pull)
+            if(p.Seated || Lift.LockMovement || p.pose==Pose.Stand || p.pose==Pose.Dress || p.pose==Pose.Pull)
             { p.motion=p.speed=p.low=0; p.running=false;return; }
             V axis=locked ? default : new V(input.strafe,0,input.forward);
             if(axis.Sqr>1) axis=axis.Unit;
@@ -30,8 +30,8 @@ namespace Abyss.Core
             bool channel=p.pose==Pose.Summon;
             p.low=To(p.low,crouch?1:0,5*dt);
             float h=Height(p);
-            bool sprint=moving && input.Hold(Buttons.Run) && !channel && !crouch && !p.exhausted && p.record.stamina>.001f;
-            bool jump=!locked && !channel && input.Press(Buttons.Jump) && !p.exhausted &&
+            bool sprint=!Lift.Riding && moving && input.Hold(Buttons.Run) && !channel && !crouch && !p.exhausted && p.record.stamina>.001f;
+            bool jump=!Lift.Riding && !locked && !channel && input.Press(Buttons.Jump) && !p.exhausted &&
                 p.record.stamina+.0001f>=e.jump && (p.grounded || p.jumps<p.record.upgrades[3]) &&
                 !map.Blocked(p.p,h+.065f,Radius);
             p.tiredTime=Dec(p.tiredTime,dt);
@@ -55,12 +55,12 @@ namespace Abyss.Core
             if (p.record.stamina<.001f) {p.record.stamina=0;p.exhausted=true;}
             else if (p.record.stamina>=e.jump-.0001f) p.exhausted=false;
             float v=crouch?r.crouch_m_s:sprint?r.sprint_m_s+p.record.upgrades[2]*r.potion.gain[2]:r.walk_m_s;
-            V pos=map.Walk(p.p,axis.Turn(p.yaw)*(dt*v),h,Radius,p.grounded);
+            V pos=CabinLimit(map.Walk(p.p,axis.Turn(p.yaw)*(dt*v),h,Radius,p.grounded));
             float length=V.Planar(pos,p.p);
             p.speed=length/dt;
             p.running=sprint;
             p.motion=To(p.motion,Min(1,p.speed/r.crouch_m_s),dt*8);
-            p.stride+=(input.forward<0?-1:1)*length/(crouch?.96f:sprint?2.45f:1.4f);
+            p.stride+=(input.forward<0?-1:1)*length/rules.motion.stride_m[rules.motion.Pace(sprint,crouch)];
             if(p.grounded)
             {
                 p.stepDistance+=length;
@@ -95,9 +95,17 @@ namespace Abyss.Core
             p.grounded=landed; p.p=pos;
         }
 
+        V CabinLimit(V p)
+        {
+            if(Lift.Riding)p.z=Max(Layout.Gate.z+Radius+.27f,p.z);
+            return p;
+        }
+        V Separate(PlayerState player,V shift)=>
+            CabinLimit(map.Slide(player.p,shift,Height(player),Radius,player.grounded));
+
         void CollidePlayers()
         {
-            if(Lift.Locked)return;
+            if(Lift.LockMovement)return;
             var beast=Beast;
             if(beast!=null && beast.Alive && beast.mind!=Mind.Charge)
             {
@@ -127,12 +135,12 @@ namespace Abyss.Core
                     V unit=dist>.0001f?delta/dist:V.Right;
                     float pen=2*Radius-dist;
                     V prev=a.p;
-                    if(!Immobile(a)) a.p=map.Slide(a.p,unit*pen*(Immobile(b)?1:.5f),Height(a),Radius,a.grounded);
+                    if(!Immobile(a)) a.p=Separate(a,unit*pen*(Immobile(b)?1:.5f));
                     float left=pen-V.Dot(unit,a.p-prev);
                     prev=b.p;
-                    if(!Immobile(b)) b.p=map.Slide(b.p,-unit*left,Height(b),Radius,b.grounded);
+                    if(!Immobile(b)) b.p=Separate(b,-unit*left);
                     left+=V.Dot(unit,b.p-prev);
-                    if(left>.0001f && !Immobile(a)) a.p=map.Slide(a.p,unit*left,Height(a),Radius,a.grounded);
+                    if(left>.0001f && !Immobile(a)) a.p=Separate(a,unit*left);
                 }
             }
         }

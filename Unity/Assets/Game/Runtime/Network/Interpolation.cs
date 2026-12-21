@@ -9,7 +9,7 @@ namespace Abyss
     {
         readonly List<(PlayerState p,V from,V to,float yaw,float turn,float pitch,float tilt)> walk=new();
         readonly List<(Enemy e,V from,V to,V facing,float turn)> march=new();
-        readonly List<(Drop d,V from,V to)> throws=new();
+        readonly List<(Drop d,V from,V to,UnityEngine.Quaternion a,UnityEngine.Quaternion b)> throws=new();
         readonly List<(Spirit s,V from,V to)> flock=new();
         float fractionShown=1;
         void ResetBlend()
@@ -38,9 +38,10 @@ namespace Abyss
             }
             foreach(var d in sample.Away?sample.loose:sample.Run.store.floor)
             {
-                if(d.resting)continue;
                 var old=Sim.FindDrop(d.item.id);
-                if(old!=null && (old.p-d.p).Sqr<=4)throws.Add((d,old.p,d.p));
+                if(old==null || d.resting && old.resting || (old.p-d.p).Sqr>4 || old.axis.Sqr<.9f || d.axis.Sqr<.9f)continue;
+                throws.Add((d,old.p,d.p,UnityEngine.Quaternion.LookRotation(old.ahead.U(),old.axis.U()),
+                    UnityEngine.Quaternion.LookRotation(d.ahead.U(),d.axis.U())));
             }
             foreach(var s in sample.spirits)
             {
@@ -63,7 +64,13 @@ namespace Abyss
             {
                 e.p=V.Lerp(from,to,t);e.facing=facing.Turn(turn*t);
             }
-            foreach(var (d,from,to) in throws)d.p=V.Lerp(from,to,t);
+            foreach(var (d,from,to,a,b) in throws)
+            {
+                d.p=V.Lerp(from,to,t);
+                var rotation=UnityEngine.Quaternion.Slerp(a,b,t);
+                d.ahead=(rotation*UnityEngine.Vector3.forward).Sim();
+                d.axis=(rotation*UnityEngine.Vector3.up).Sim();
+            }
             foreach(var (s,from,to) in flock)s.p=V.Lerp(from,to,t);
         }
     }

@@ -1,0 +1,288 @@
+{
+  "name": "Sewing",
+  "sheet": "Фабрика-игрушек/05-Оборудование.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 3942,
+  "triangles": 26598,
+  "parts": 10,
+  "nodes": [
+    {
+      "name": "Sewing",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sewing.Geo",
+      "type": "MESH",
+      "parent": "Sewing",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.195,
+          -0.89361,
+          0.00043
+        ],
+        [
+          1.195,
+          0.8,
+          2.33078
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Rust",
+        "Base.Patina",
+        "Base.Glaze",
+        "Base.Oxide",
+        "Base.Soot",
+        "Base.Stripe",
+        "Base.Tarnish",
+        "Base.Filament",
+        "Base.ToyLight",
+        "Base.Scar",
+        "Base.Porcelain",
+        "Base.Silver",
+        "Base.Bunny"
+      ],
+      "verts": 11022,
+      "triangles": 20816,
+      "groups": []
+    },
+    {
+      "name": "Sewing.Needle",
+      "type": "EMPTY",
+      "parent": "Sewing",
+      "bone": "",
+      "local": [
+        -0.645,
+        -0.03,
+        1.083
+      ],
+      "origin": [
+        -0.645,
+        -0.03,
+        1.083
+      ]
+    },
+    {
+      "name": "Sewing.Needle.Geo",
+      "type": "MESH",
+      "parent": "Sewing.Needle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.645,
+        -0.03,
+        1.083
+      ],
+      "bounds": [
+        [
+          -0.67087,
+          -0.0705,
+          0.927
+        ],
+        [
+          -0.61913,
+          -0.00413,
+          1.197
+        ]
+      ],
+      "materials": [
+        "Base.Silver",
+        "Base.Glaze",
+        "Base.Tarnish"
+      ],
+      "verts": 120,
+      "triangles": 224,
+      "groups": []
+    },
+    {
+      "name": "Sewing.Spool",
+      "type": "EMPTY",
+      "parent": "Sewing",
+      "bone": "",
+      "local": [
+        0.62,
+        0.043,
+        1.84
+      ],
+      "origin": [
+        0.62,
+        0.043,
+        1.84
+      ]
+    },
+    {
+      "name": "Sewing.Spool.Geo",
+      "type": "MESH",
+      "parent": "Sewing.Spool",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.62,
+        0.043,
+        1.84
+      ],
+      "bounds": [
+        [
+          0.36205,
+          -0.21495,
+          1.83653
+        ],
+        [
+          0.87795,
+          0.30095,
+          2.30555
+        ]
+      ],
+      "materials": [
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Rafter",
+        "Base.ToyLight",
+        "Base.Porcelain"
+      ],
+      "verts": 1723,
+      "triangles": 3414,
+      "groups": []
+    },
+    {
+      "name": "Sewing.Treadle",
+      "type": "EMPTY",
+      "parent": "Sewing",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.28,
+        0.306
+      ],
+      "origin": [
+        0.0,
+        -0.28,
+        0.306
+      ]
+    },
+    {
+      "name": "Sewing.Treadle.Geo",
+      "type": "MESH",
+      "parent": "Sewing.Treadle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.28,
+        0.306
+      ],
+      "bounds": [
+        [
+          -0.4075,
+          -0.59,
+          0.2765
+        ],
+        [
+          0.4075,
+          -0.0485,
+          0.3355
+        ]
+      ],
+      "materials": [
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Rafter"
+      ],
+      "verts": 504,
+      "triangles": 936,
+      "groups": []
+    },
+    {
+      "name": "Sewing.Wheel",
+      "type": "EMPTY",
+      "parent": "Sewing",
+      "bone": "",
+      "local": [
+        0.849,
+        0.046,
+        1.49
+      ],
+      "origin": [
+        0.849,
+        0.046,
+        1.49
+      ]
+    },
+    {
+      "name": "Sewing.Wheel.Geo",
+      "type": "MESH",
+      "parent": "Sewing.Wheel",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.849,
+        0.046,
+        1.49
+      ],
+      "bounds": [
+        [
+          0.7635,
+          -0.217,
+          1.227
+        ],
+        [
+          1.053,
+          0.309,
+          1.753
+        ]
+      ],
+      "materials": [
+        "Base.Rust",
+        "Base.Oxide",
+        "Base.Glaze",
+        "Base.Rafter",
+        "Base.Soot"
+      ],
+      "verts": 632,
+      "triangles": 1208,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "1bdadb4d26432619339b27eb2350f72d024d5169b60e1459428548ccb26bd811"
+}

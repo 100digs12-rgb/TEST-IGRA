@@ -1,0 +1,234 @@
+{
+  "name": "Sofa",
+  "sheet": "Каминный-уголок/04-Диван.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 13484,
+  "triangles": 26182,
+  "parts": 8,
+  "nodes": [
+    {
+      "name": "Sofa",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sofa.Geo",
+      "type": "MESH",
+      "parent": "Sofa",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.48196,
+          -0.61967,
+          0.0
+        ],
+        [
+          1.48196,
+          0.61967,
+          1.0035
+        ]
+      ],
+      "materials": [
+        "Base.SnugOak",
+        "Base.SnugBoard",
+        "Base.SnugWelt",
+        "Base.SnugVelvet",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugIron",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortBlaze"
+      ],
+      "verts": 3378,
+      "triangles": 6496,
+      "groups": []
+    },
+    {
+      "name": "Sofa.Seat0",
+      "type": "EMPTY",
+      "parent": "Sofa",
+      "bone": "",
+      "local": [
+        -0.8,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sofa.Seat0.Geo",
+      "type": "MESH",
+      "parent": "Sofa.Seat0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.8,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.2066,
+          -0.56943,
+          0.34757
+        ],
+        [
+          -0.39341,
+          0.50991,
+          1.28811
+        ]
+      ],
+      "materials": [
+        "Base.SnugVelvet",
+        "Base.SnugWelt",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugChip"
+      ],
+      "verts": 3291,
+      "triangles": 6562,
+      "groups": []
+    },
+    {
+      "name": "Sofa.Seat1",
+      "type": "EMPTY",
+      "parent": "Sofa",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sofa.Seat1.Geo",
+      "type": "MESH",
+      "parent": "Sofa.Seat1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.4066,
+          -0.56943,
+          0.34757
+        ],
+        [
+          0.40659,
+          0.50991,
+          1.28811
+        ]
+      ],
+      "materials": [
+        "Base.SnugVelvet",
+        "Base.SnugWelt",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugChip"
+      ],
+      "verts": 3291,
+      "triangles": 6562,
+      "groups": []
+    },
+    {
+      "name": "Sofa.Seat2",
+      "type": "EMPTY",
+      "parent": "Sofa",
+      "bone": "",
+      "local": [
+        0.8,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sofa.Seat2.Geo",
+      "type": "MESH",
+      "parent": "Sofa.Seat2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.8,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          0.3934,
+          -0.56943,
+          0.34757
+        ],
+        [
+          1.20659,
+          0.50991,
+          1.28811
+        ]
+      ],
+      "materials": [
+        "Base.SnugVelvet",
+        "Base.SnugWelt",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugChip"
+      ],
+      "verts": 3291,
+      "triangles": 6562,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "cba0d7be90e63d90a70bdb7f21c2dba4657ab618b088a20cacf2287b1ad3a2f1"
+}

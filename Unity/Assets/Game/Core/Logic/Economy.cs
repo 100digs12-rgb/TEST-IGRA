@@ -213,7 +213,8 @@ namespace Abyss.Core
                 if(Shop.ready[i]==null)continue;
                 floor.Add(new Drop{item=Shop.ready[i]});Shop.ready[i]=null;
             }
-            int next=0,arms=0,supplies=0,relics=0;
+            int next=0,supplies=0,relics=0;
+            var overflow=new List<Drop>();
             foreach(var d in floor)
             {
                 var item=d.item;
@@ -223,15 +224,63 @@ namespace Abyss.Core
                     while(next<Store.supplies.Length && Store.supplies[next]!=null)next++;
                     if(next<Store.supplies.Length){Store.supplies[next++]=item;continue;}
                 }
-                int n=item.Staff?arms++:item.Supply?supplies++:relics++;
-                string zone=item.Staff?"Chest":item.Supply?"Stores":"Forge";
-                int columns=item.Staff?3:item.Supply?10:6;
-                float spacing=item.Staff?1.17f:.49f;
+                if(item.Staff){overflow.Add(d);continue;}
+                int n=item.Supply?supplies++:relics++;
+                string zone=item.Supply?"Stores":"Forge";
+                int columns=item.Supply?10:6;
+                const float spacing=.49f;
                 d.p=Layout.At(zone,(n%columns-(columns-1)*.5f)*spacing,-1.23f-(n/columns)*.51f,ItemHeight(item));
                 d.yaw=-Layout.zones[zone][3];d.velocity=default;d.wait=0;d.resting=true;
+                StartMotion(d,false);
+                d.p.y+=ItemPivot(item)-ItemHeight(item)+(item.kind==Kind.Soul?.143f:0);
                 Store.floor.Add(d);
             }
+            ArrangeArsenal(overflow);
             Mark();
+        }
+        // Pack by the actual width of the crown. Each horizontal row starts at
+        // the chest, with the ferrules pointing out into the aisle. Preserve
+        // item identity and never count overflow in the chest's UI.
+        void ArrangeArsenal(List<Drop> rods)
+        {
+            const float stride=2.631f;
+            int row=0;
+            float right=0,left=0,nextHeight=0,baseHeight=0;
+            for(int j=0;j<rods.Count;j++)
+            {
+                var d=rods[j];
+                var fit=rules.Fit(d.item.weapon);
+                float span=Max(.471f,fit.Width+.102f);
+                float x;
+                if(j==0 || left-span<-6.148f && right+span>1.579f)
+                {
+                    if(j!=0 && ++row==4)
+                    {
+                        row=0;baseHeight=nextHeight+.014f;
+                    }
+                    x=0;left=-span*.5f;right=span*.5f;
+                }
+                else if(right<=-left && right+span<=1.579f || left-span<-6.148f)
+                {
+                    x=right+span*.5f;right+=span;
+                }
+                else
+                {
+                    x=left-span*.5f;left-=span;
+                }
+                d.yaw=-Layout.zones["Chest"][3]-90;
+                d.velocity=default;d.wait=0;d.resting=true;
+                StartMotion(d,false);
+                var axis=V.Right.Turn(d.yaw);
+                var front=V.Look(d.yaw);
+                float c=Cos(fit.Pitch),s=Sin(fit.Pitch);
+                d.axis=axis*c+V.Up*s;
+                d.ahead=axis*s-V.Up*c;
+                var center=Layout.At("Chest",x,-2.085f-row*stride,baseHeight+.0005f);
+                d.p=center+axis*fit.Mid+front*fit.Side+V.Up*fit.Foot+d.axis*ItemPivot(d.item);
+                nextHeight=Max(nextHeight,baseHeight+fit.Thickness);
+                Store.floor.Add(d);
+            }
         }
     }
 }

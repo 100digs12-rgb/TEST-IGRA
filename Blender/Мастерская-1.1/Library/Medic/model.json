@@ -1,0 +1,159 @@
+{
+  "name": "Medic",
+  "sheet": "Оружие/Духи-исцеления/01-Дух-в-трёх-ракурсах.png",
+  "source": "Blender/Вылазка/Library/cast.blend",
+  "sourceSHA256": "26cc0ed9f40f1d92ab1710352c66cd4ec184e3e5c741f545f92592441fd9f4c7",
+  "originalTriangles": 1820,
+  "triangles": 3472,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Medic",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Medic.Rig",
+      "type": "ARMATURE",
+      "parent": "Medic",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.EyeL": [
+          -0.043,
+          -0.092,
+          0.108
+        ],
+        "J.EyeR": [
+          0.043,
+          -0.092,
+          0.108
+        ],
+        "J.Smile": [
+          0.0,
+          -0.099,
+          0.075
+        ],
+        "J.Cap": [
+          0.0,
+          0.003,
+          0.157
+        ],
+        "J.WingL": [
+          -0.071,
+          0.003,
+          0.027
+        ],
+        "J.WingL.Palm": [
+          -0.156,
+          -0.01,
+          0.05
+        ],
+        "J.WingR": [
+          0.071,
+          0.003,
+          0.027
+        ],
+        "J.WingR.Palm": [
+          0.156,
+          -0.01,
+          0.05
+        ],
+        "J.Tail": [
+          0.0,
+          0.0,
+          0.002
+        ],
+        "J.Tail.Tip": [
+          -0.088,
+          0.05,
+          -0.09
+        ]
+      }
+    },
+    {
+      "name": "Medic.Skin",
+      "type": "MESH",
+      "parent": "Medic.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.20874,
+          -0.13074,
+          -0.19922
+        ],
+        [
+          0.20937,
+          0.13674,
+          0.25222
+        ]
+      ],
+      "materials": [
+        "Base.Night",
+        "Base.Star",
+        "Base.Frost",
+        "Base.TonguePink",
+        "Base.Linen",
+        "Base.Teal",
+        "Base.Jade",
+        "Base.Leaf",
+        "Base.Phantom",
+        "Base.Label",
+        "Base.Mist",
+        "Base.Gilt",
+        "Base.Edge"
+      ],
+      "verts": 1840,
+      "triangles": 3472,
+      "groups": [
+        "J.EyeL",
+        "J.EyeR",
+        "J.Smile",
+        "J.Cap",
+        "J.WingL.Palm",
+        "J.WingL",
+        "J.WingR.Palm",
+        "J.WingR",
+        "J.Tail.Tip",
+        "J.Tail",
+        "J.Origin"
+      ]
+    }
+  ],
+  "exportSHA256": "e7a4348b9be346c131638dad03c9b423af84fcb77c35250773e6b35f0f98a277"
+}

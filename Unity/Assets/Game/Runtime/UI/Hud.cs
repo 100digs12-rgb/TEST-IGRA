@@ -147,6 +147,23 @@ namespace Abyss
             if(Me.itemTime>0 || extra || !held.Staff)
                 ink.Text(line,ink.X-275,y-36,550,32,17,cream,C,true,null,false,true,0,true);
         }
+        void BeamPrompt(PlayerState p)
+        {
+            bool holding=p.pose==Pose.Tether;
+            if(p.Busy && !holding || p.front || p.Seated || p.noticeTime>.01f && !holding)return;
+            var target=holding?null:Sim.BeamAim(p);
+            var drop=holding?Sim.FindDrop(p.poseArg):null;
+            var item=holding?drop?.item:Sim.BeamItem(target);
+            if(item==null)return;
+            float distance=holding?V.Distance(p.Eye(Rules),drop.p):target.distance;
+            string line=holding?"Колесо вниз — ближе     вверх — дальше":
+                "Удерживайте "+Key(13)+"   ·   "+item.Name(Rules);
+            string label=line+"    "+distance.ToString("0.0")+" м";
+            float width=Mathf.Clamp(36+label.Length*9.3f,222,ink.W-36);
+            float y=ink.Y-152;
+            ink.Frame(ink.X-width*.5f,y,width,36,A(holding?cream:gold,.77f),A(night,.89f),8,1.35f);
+            ink.Text(label,ink.X-width*.5f+6,y,width-12,36,17,holding?milk:cream,C,true,null,false,true,0,true);
+        }
         void ActiveHUD()
         {
             var p=Me;
@@ -173,10 +190,12 @@ namespace Abyss
                 }
                 return;
             }
-            if(ReadingMap && ink.W<1200)return;
+            if(VoicePreview || ReadingMap && ink.W<1200)return;
             Vitals(p.record.hp,p.MaxHP(Rules),true,25,20);
             Vitals(p.record.stamina,p.MaxEnergy(Rules),false,25,56);
             if(ReadingMap)return;
+            if(p.Held?.weapon?.FireStaff==true || p.mana<Rules.staff.stream.capacity)ManaBar(p);
+            if(DeveloperProfile)DevLabel();
             Pocket();
             Meter();
             if(p.pose==Pose.Dress || p.pose==Pose.Hammer || p.pose==Pose.Press || p.lockId>=0 || wheel)return;
@@ -185,8 +204,9 @@ namespace Abyss
                 ink.Disc(ink.X,ink.Y,3.8f,A(night,.84f));ink.Disc(ink.X,ink.Y,2.15f,milk);
             }
             if(p.liftHold>0)return;
-            if(!Config.tips || p.Busy)return;
-            var t=Sim.Aim(p);
+            if(!Config.tips)return;
+            var t=p.Busy?null:Sim.Aim(p);
+            if(t?.key!=ActionId.TakePress && t?.key!=ActionId.Lever)BeamPrompt(p);
             if(t==null)return;
             string prompt=Caption(t);
             if(string.IsNullOrEmpty(prompt))return;
@@ -225,7 +245,7 @@ namespace Abyss
                 case ActionId.Lift:return World.lift.stage!=Passage.Ground?null:!Sim.Power?"Нет питания":Sim.Away?"Удерживать 3 с для подъёма":"Удерживать 3 с для спуска";
                 case ActionId.Resurrect:return World.tray!=null?"Уколоть палец  ·  −25% HP":Me.Bag.carry?.kind==Kind.Soul?"Вставить душу":"Для воскрешения нужна душа";
                 case ActionId.Forge:return "Ковка оружия";
-                case ActionId.TakePress:return "Снять посох";
+                case ActionId.TakePress:return "Забрать";
                 case ActionId.Press:return "Положить в пресс";
                 case ActionId.Lever:return "Переработать  ·  +"+Sim.Salvage(Sim.Store.press)+" дубл.";
                 case ActionId.Shelf:case ActionId.Charms:

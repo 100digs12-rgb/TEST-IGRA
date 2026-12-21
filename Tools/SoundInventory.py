@@ -4,6 +4,7 @@ from pathlib import Path
 from math import log10, sqrt
 from wave import open as wav
 import sys
+from FireSound import table as fire_sounds
 
 root=Path(__file__).resolve().parents[1]
 src=root/'Концепт'/'ТЕСТ-Игра'/'Аудио'
@@ -42,6 +43,12 @@ for key,name in approved.items(): check(key,src/name)
 rows+=['','## Рабочие звуки полигона','']+header
 for p in sorted((old/'Test').glob('*.wav')):
     if p.stem not in ignored: check(p.stem,p)
+rows+=['','## Рабочий синтез посохов огня','',
+       'Сухие монофонические источники. [Параметры и генератор](../Tools/FireSound.py) используют NumPy 2.3.4. Для пересборки выполните `python Tools/FireSound.py`. Петли углей, струи и контакта построены из периодических шумовых полос с круговой обработкой. Статус звуков тестовый.','']+header
+for key in fire_sounds():
+    file=bundle/(key+'.wav')
+    names.add(file.name)
+    rows.append(f'| `{file.name}` | Синтез | {metrics(file)} |')
 assert names=={p.name for p in bundle.glob('*.wav')}
 for key in ('closet','refuse','crush'):
     orig=src/approved[key]

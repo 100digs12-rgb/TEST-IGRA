@@ -7,6 +7,16 @@ namespace Abyss.Core
 {
     public enum Hall : byte { Entrance, Workshop, Stitches, Stockroom, Toys, Boiler, Gallery, Chamber }
 
+    // Dimensions in metres, shared by collision, navigation, treasure and rendering.
+    public static class GalleryLayout
+    {
+        public const float Run=5.9f, Width=2.46f, Span=2.8f, Inset=1.72f, Rise=.16f;
+        public const float Aisle=5.08f,ShortRun=4.90f,StoreSpan=2*Aisle+Width;
+        public const float ChestOffset=5.55f;
+        public const int LoftChance=35;
+        public static int Count(int side)=>side-1;
+    }
+
     [Serializable] public sealed class Cell
     {
         public int index, doors, design;
@@ -64,6 +74,16 @@ namespace Abyss.Core
         [JsonIgnore] public Cell Start => cells[entrance];
         [JsonIgnore] public Cell Arena => cells[chamber];
         [JsonIgnore] public Cell Stacks => cells[toys];
+        // Stable cell order is shared with the host. No additional dice rolls
+        // or messages are needed to reconstruct the different upper floors.
+        bool GalleryNumber(Cell c,int n)
+        {
+            if(c.hall!=Hall.Gallery)return false;
+            foreach(var room in cells)if(room.hall==Hall.Gallery && --n==0)return room.index==c.index;
+            return false;
+        }
+        public bool ThroughGallery(Cell c)=>GalleryNumber(c,1);
+        public bool SortingGallery(Cell c)=>GalleryNumber(c,3);
         [JsonIgnore] public V ToyLook => (Stacks.p-toy).Flat.Unit;
         [JsonIgnore] public V Console => arcadeAt-V.Look(arcadeSide*90)*.49f+V.Up*1.21f;
         public V Pile(int i) => Stacks.Corner(i,2.4f,2.24f);

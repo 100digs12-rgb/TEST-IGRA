@@ -38,6 +38,29 @@ namespace Abyss.Tests
             base.TearDown();
         }
 
+        [Test]
+        public void HeldSpaceDoesNotSkipBothStartupScreens()
+        {
+            var intro=new StartupSequence(true);
+            intro.Tick(0,true,false);
+            Press(keys.spaceKey);
+            intro.Tick(2,true,GameApp.StartupSkipPressed);
+            InputSystem.Update();
+            intro.Tick(4,true,GameApp.StartupSkipPressed);
+            Assert.AreEqual(StartupSequence.Screen.Logo,intro.Current);
+            Release(keys.spaceKey);
+            Press(keys.spaceKey);
+            intro.Tick(4.1,true,GameApp.StartupSkipPressed);
+            Assert.AreEqual(StartupSequence.Screen.Warning,intro.Current);
+            InputSystem.Update();
+            intro.Tick(6,true,GameApp.StartupSkipPressed);
+            Assert.AreEqual(StartupSequence.Screen.Warning,intro.Current);
+            Release(keys.spaceKey);
+            Press(keys.spaceKey);
+            intro.Tick(6.1,true,GameApp.StartupSkipPressed);
+            Assert.AreEqual(StartupSequence.Screen.Finished,intro.Current);
+        }
+
         [TestCase(30),TestCase(60),TestCase(120)]
         public void TapAndLongPressUseButtonEventTimestamps(int fps)
         {
@@ -169,6 +192,57 @@ namespace Abyss.Tests
             Assert.That(controls.view.front,Is.False);
         }
 
+        [Test]
+        public void RightMouseAndWheelMoveTheTargetOnlyWhileHeld()
+        {
+            var sim=AimedGame(out var rules);
+            actor.Warp(new V(0,0,-2.36f),0);
+            var d=sim.Scatter(sim.Run.New(Kind.Potion,0),actor.Eye(rules)+V.Forward*4,staticItem:true);
+            Intent Turn(float units,bool down)
+            {
+                var input=new MouseState{scroll=new UnityEngine.Vector2(0,units)};
+                if(down)input=input.WithButton(MouseButton.Right);
+                currentTime+=.02;
+                InputSystem.QueueStateEvent(mouse,input,currentTime);
+                InputSystem.Update();
+                return controls.Poll(actor,true,currentTime,85);
+            }
+            Assert.That(Turn(-120,false).wheel,Is.Zero);
+            var edge=Turn(0,true);
+            Assert.That(edge.Press(Buttons.Use) && !edge.Press(Buttons.Fire));
+            sim.Command(actor.Id,edge);sim.Advance(.22);
+            Assert.That(d.grabber,Is.EqualTo(actor.Id));
+            var forward=Turn(120,true);
+            Assert.That(forward.wheel,Is.EqualTo(1));
+            sim.Command(actor.Id,forward);sim.Advance(.48);
+            Assert.That(d.p.z-actor.p.z,Is.EqualTo(4+rules.test.beamStep).Within(.05));
+            var back=Turn(-240,true);
+            Assert.That(back.wheel,Is.EqualTo(-2));
+            sim.Command(actor.Id,back);sim.Advance(.48);
+            Assert.That(d.p.z-actor.p.z,Is.EqualTo(4-rules.test.beamStep).Within(.05));
+            sim.Command(actor.Id,Turn(0,false));sim.Advance(.1);
+            Assert.That(d.grabber,Is.Zero);Assert.That(d.velocity.y,Is.Negative);
+        }
+
+        [Test]
+        public void PauseDoesNotFireThroughThePanel()
+        {
+            controls.Lock(false,false);
+            Press(mouse.leftButton);Press(mouse.rightButton);
+            controls.Poll(actor,false,currentTime,85);
+            controls.Lock(true,false);
+            for(int i=0;i<5;i++)
+            {
+                currentTime+=.02;InputSystem.Update();
+                var command=controls.Poll(actor,true,currentTime,85);
+                Assert.That(command.Hold(Buttons.Use|Buttons.Fire),Is.False);
+            }
+            Release(mouse.leftButton);Release(mouse.rightButton);
+            controls.Poll(actor,true,currentTime,85);
+            Press(mouse.rightButton);
+            Assert.That(controls.Poll(actor,true,currentTime,85).Press(Buttons.Use));
+        }
+
         [TestCase(true,true), TestCase(true,false), TestCase(false,true), TestCase(false,false)]
         public void SingleAttackKeepsAimOnRangeAndReturnsToOriginalView(bool behind,bool ultimate)
         {
@@ -183,20 +257,25 @@ namespace Abyss.Tests
             var original=actor.Look;
             var button=ultimate?mouse.rightButton:mouse.leftButton;
             int attacks=0;
-            sim.Sound+=e=>{if(e.name=="spell" || e.name=="burst")attacks++;};
+            sim.Sound+=e=>{if(e.name=="flameStart" || e.name=="fireImpact")attacks++;};
             currentTime+=.01;
             Press(button);
             var cmd=controls.Poll(actor,true,currentTime,85);
             Assert.That(cmd.Press(ultimate?Buttons.Use:Buttons.Fire) && !cmd.Hold(Buttons.Front),Is.True);
-            sim.Command(actor.Id,cmd);sim.Advance(1d/60);
-            currentTime+=.03;
+            sim.Command(actor.Id,cmd);sim.Advance(.38);
+            currentTime+=.38;
             Release(button);
             sim.Command(actor.Id,controls.Poll(actor,true,currentTime,85));
-            sim.Advance(.59);
+            sim.Advance(.26);
+            if(ultimate)
+            {
+                Assert.That(attacks,Is.Zero);
+                sim.Advance(.49);
+            }
             Returned(behind);
             Assert.That(attacks,Is.EqualTo(1));
             Assert.That(V.Distance(original,actor.Look),Is.LessThan(.0001));
-            Assert.That(target.series,Is.EqualTo(ultimate?441.6:110.4).Within(.0001));
+            Assert.That(target.series,Is.EqualTo(ultimate?441.6:36.8).Within(.0001));
             Assert.That(actor.combo,Is.EqualTo(2));
             Assert.That(actor.record.charge<.03,Is.EqualTo(ultimate));
         }

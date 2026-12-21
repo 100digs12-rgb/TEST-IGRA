@@ -48,7 +48,7 @@ namespace Abyss
             if(chapter==0)
             {
                 if(!sound.Ready || frame<13)return;
-                Require(sound.Count==104,"Библиотека из 104 записей");
+                Require(sound.Count==54+67,$"Библиотека из 54 WAV и 67 рабочих звуков, загружено {sound.Count}");
                 channels=AudioSettings.speakerMode==AudioSpeakerMode.Mono?1:2;
                 meterProbe=Stage.eye.gameObject.AddComponent<MutedProbe>();
                 listening=true;

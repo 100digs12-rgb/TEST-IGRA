@@ -1,0 +1,72 @@
+{
+  "name": "ShaftBay",
+  "sheet": "Фабрика-игрушек/32-Лифт.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 936,
+  "triangles": 11306,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "ShaftBay",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ShaftBay.Geo",
+      "type": "MESH",
+      "parent": "ShaftBay",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -3.05,
+          -0.651,
+          -2.26
+        ],
+        [
+          3.05,
+          0.272,
+          2.26
+        ]
+      ],
+      "materials": [
+        "Base.Ceiling",
+        "Base.Rafter",
+        "Base.Rust",
+        "Base.Oxide",
+        "Base.PortRust",
+        "Base.PortSteel",
+        "Base.PortAged",
+        "Base.Soot",
+        "Base.Neon",
+        "Base.Filament"
+      ],
+      "verts": 6035,
+      "triangles": 11306,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "ca8f19cd08b557c6f237a58d3aa3f751db8307d97352f1d7b682056ad611ee37"
+}

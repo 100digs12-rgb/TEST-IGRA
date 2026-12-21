@@ -1,0 +1,238 @@
+{
+  "name": "Pot",
+  "sheet": "Лавка/Чан-на-подставке.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 6618,
+  "triangles": 10372,
+  "parts": 9,
+  "nodes": [
+    {
+      "name": "Pot",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Pot.Geo",
+      "type": "MESH",
+      "parent": "Pot",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.66984,
+          -0.58936,
+          0.0
+        ],
+        [
+          0.66984,
+          0.58936,
+          1.13175
+        ]
+      ],
+      "materials": [
+        "Base.Board",
+        "Base.Gilt",
+        "Base.Burnish",
+        "Base.Azule",
+        "Base.Bronze",
+        "Base.Gunmetal",
+        "Base.Brassy",
+        "Base.Chain",
+        "Base.Leaf",
+        "Base.Brew",
+        "Base.Crimson",
+        "Base.Sand",
+        "Base.Ivory",
+        "Base.Wax",
+        "Base.Squash",
+        "Base.Herb",
+        "Base.Pea",
+        "Base.Oak",
+        "Base.Honey",
+        "Base.Bark"
+      ],
+      "verts": 4679,
+      "triangles": 8726,
+      "groups": []
+    },
+    {
+      "name": "Pot.Ladle",
+      "type": "EMPTY",
+      "parent": "Pot",
+      "bone": "",
+      "local": [
+        0.238,
+        0.101,
+        1.104
+      ],
+      "origin": [
+        0.238,
+        0.101,
+        1.104
+      ]
+    },
+    {
+      "name": "Pot.Ladle.Broth",
+      "type": "EMPTY",
+      "parent": "Pot.Ladle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.011
+      ],
+      "origin": [
+        0.24356,
+        0.101,
+        1.11349
+      ]
+    },
+    {
+      "name": "Pot.Ladle.Broth.Geo",
+      "type": "MESH",
+      "parent": "Pot.Ladle.Broth",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.24356,
+        0.101,
+        1.11349
+      ],
+      "bounds": [
+        [
+          0.14554,
+          0.012,
+          1.03226
+        ],
+        [
+          0.32996,
+          0.19,
+          1.17488
+        ]
+      ],
+      "materials": [
+        "Base.Brew",
+        "Base.Wax",
+        "Base.Squash",
+        "Base.Pea"
+      ],
+      "verts": 133,
+      "triangles": 250,
+      "groups": []
+    },
+    {
+      "name": "Pot.Ladle.End",
+      "type": "EMPTY",
+      "parent": "Pot.Ladle",
+      "bone": "",
+      "local": [
+        0.081,
+        0.0,
+        0.607
+      ],
+      "origin": [
+        0.61475,
+        0.101,
+        1.58678
+      ]
+    },
+    {
+      "name": "Pot.Ladle.Geo",
+      "type": "MESH",
+      "parent": "Pot.Ladle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.238,
+        0.101,
+        1.104
+      ],
+      "bounds": [
+        [
+          0.10592,
+          -0.00721,
+          0.93883
+        ],
+        [
+          0.78385,
+          0.20921,
+          1.77599
+        ]
+      ],
+      "materials": [
+        "Base.Brassy",
+        "Base.Honey",
+        "Base.Bronze",
+        "Base.Gilt",
+        "Base.Burnish",
+        "Base.Belt",
+        "Base.Hide"
+      ],
+      "verts": 732,
+      "triangles": 1396,
+      "groups": []
+    },
+    {
+      "name": "Pot.Ladle.Grip",
+      "type": "EMPTY",
+      "parent": "Pot.Ladle",
+      "bone": "",
+      "local": [
+        0.081,
+        0.0,
+        0.448
+      ],
+      "origin": [
+        0.53437,
+        0.101,
+        1.44959
+      ]
+    },
+    {
+      "name": "Pot.Ladle.Lip",
+      "type": "EMPTY",
+      "parent": "Pot.Ladle",
+      "bone": "",
+      "local": [
+        -0.1,
+        0.0,
+        0.027
+      ],
+      "origin": [
+        0.16537,
+        0.101,
+        1.17785
+      ]
+    }
+  ],
+  "exportSHA256": "ff1e7fe5964818273e76182f698add79fadd651faac1c13f65a4596983c3376b"
+}

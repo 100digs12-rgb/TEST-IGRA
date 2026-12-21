@@ -253,7 +253,7 @@ namespace Abyss
             float a=Alpha;if(!enabled)Alpha*=.54f;
             Frame(x,y+3,w,h,A(night,.84f),A(night,.86f),8);
             Frame(x,y,w,h,rim,over?ConvertSpace.Hex("754032"):hot?ConvertSpace.Hex("693228"):brown,8,2);
-            if(over||hot)
+            if((over||hot) && w>34+label.Length*size*.61f)
             {
                 Rect(x+10,y+h*.5f-2.5f,5,5,rim,45);
                 Rect(x+w-15,y+h*.5f-2.5f,5,5,rim,45);

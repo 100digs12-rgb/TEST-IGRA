@@ -1,0 +1,341 @@
+{
+  "name": "Belt",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 3420,
+  "triangles": 19462,
+  "parts": 12,
+  "nodes": [
+    {
+      "name": "Belt",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Belt.Geo",
+      "type": "MESH",
+      "parent": "Belt",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.548,
+          -0.86712,
+          0.0
+        ],
+        [
+          1.548,
+          0.86712,
+          0.868
+        ]
+      ],
+      "materials": [
+        "Base.Soot",
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Tarnish",
+        "Base.Stripe"
+      ],
+      "verts": 2552,
+      "triangles": 4700,
+      "groups": []
+    },
+    {
+      "name": "Belt.Rotor0",
+      "type": "EMPTY",
+      "parent": "Belt",
+      "bone": "",
+      "local": [
+        -1.352,
+        0.0,
+        0.674
+      ],
+      "origin": [
+        -1.352,
+        0.0,
+        0.674
+      ]
+    },
+    {
+      "name": "Belt.Rotor0.Geo",
+      "type": "MESH",
+      "parent": "Belt.Rotor0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.352,
+        0.0,
+        0.674
+      ],
+      "bounds": [
+        [
+          -1.544,
+          -0.85122,
+          0.482
+        ],
+        [
+          -1.26355,
+          0.85122,
+          0.866
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Soot"
+      ],
+      "verts": 480,
+      "triangles": 892,
+      "groups": []
+    },
+    {
+      "name": "Belt.Rotor1",
+      "type": "EMPTY",
+      "parent": "Belt",
+      "bone": "",
+      "local": [
+        1.352,
+        0.0,
+        0.674
+      ],
+      "origin": [
+        1.352,
+        0.0,
+        0.674
+      ]
+    },
+    {
+      "name": "Belt.Rotor1.Geo",
+      "type": "MESH",
+      "parent": "Belt.Rotor1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.352,
+        0.0,
+        0.674
+      ],
+      "bounds": [
+        [
+          1.26355,
+          -0.85122,
+          0.482
+        ],
+        [
+          1.544,
+          0.85122,
+          0.866
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Soot"
+      ],
+      "verts": 480,
+      "triangles": 892,
+      "groups": []
+    },
+    {
+      "name": "Belt.Run",
+      "type": "EMPTY",
+      "parent": "Belt",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.873
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.873
+      ]
+    },
+    {
+      "name": "Belt.Run.Fold",
+      "type": "EMPTY",
+      "parent": "Belt.Run",
+      "bone": "",
+      "local": [
+        0.962,
+        0.0,
+        0.232
+      ],
+      "origin": [
+        0.962,
+        0.0,
+        1.105
+      ]
+    },
+    {
+      "name": "Belt.Run.Fold.Geo",
+      "type": "MESH",
+      "parent": "Belt.Run.Fold",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.962,
+        0.0,
+        1.105
+      ],
+      "bounds": [
+        [
+          0.94127,
+          -0.04775,
+          1.08937
+        ],
+        [
+          1.1938,
+          0.08138,
+          1.34983
+        ]
+      ],
+      "materials": [
+        "Base.ToyLight",
+        "Base.RosePatch"
+      ],
+      "verts": 118,
+      "triangles": 228,
+      "groups": []
+    },
+    {
+      "name": "Belt.Run.Geo",
+      "type": "MESH",
+      "parent": "Belt.Run",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.873
+      ],
+      "bounds": [
+        [
+          -1.342,
+          -0.656,
+          0.825
+        ],
+        [
+          1.342,
+          0.656,
+          1.4074
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Soot",
+        "Base.ToyLight",
+        "Base.Bunny",
+        "Base.Thread",
+        "Base.RosePatch",
+        "Base.Teddy",
+        "Base.Scar",
+        "Base.Ochre",
+        "Base.BearNap"
+      ],
+      "verts": 5500,
+      "triangles": 10310,
+      "groups": []
+    },
+    {
+      "name": "Belt.Run.Look",
+      "type": "EMPTY",
+      "parent": "Belt.Run",
+      "bone": "",
+      "local": [
+        0.017,
+        -0.228,
+        0.391
+      ],
+      "origin": [
+        0.017,
+        -0.228,
+        1.264
+      ]
+    },
+    {
+      "name": "Belt.Run.Look.Geo",
+      "type": "MESH",
+      "parent": "Belt.Run.Look",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.017,
+        -0.228,
+        1.264
+      ],
+      "bounds": [
+        [
+          -0.18316,
+          -0.42366,
+          1.11971
+        ],
+        [
+          0.19204,
+          -0.07912,
+          1.4448
+        ]
+      ],
+      "materials": [
+        "Base.Teddy",
+        "Base.Thread",
+        "Base.BearNap",
+        "Base.Ochre"
+      ],
+      "verts": 1284,
+      "triangles": 2440,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a738e4c31cdba794a19a2cd2d969fc307676458fafde519e8dd5286df6325a40"
+}

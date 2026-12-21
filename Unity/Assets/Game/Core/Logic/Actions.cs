@@ -64,7 +64,7 @@ namespace Abyss.Core
             {
                 foreach(var d in Drops)
                 {
-                    if(d.wait>0 && d.source==p.Id)continue;
+                    if(d.grabber!=0 || d.wait>0 && d.source==p.Id)continue;
                     float r=d.item.kind==Kind.Toy ? (d.resting?.43f:rules.test.catchRadius):d.item.Staff?.42f:.27f;
                     focus.Test(ActionId.Pickup,d.item.id,d.p,r,priority:-.16f);
                 }
@@ -91,10 +91,10 @@ namespace Abyss.Core
         {
             Intent i=p.input;
             bool pressing=i.Press(Buttons.Interact);
-            bool usingItem=i.Press(Buttons.Fire|Buttons.Use) || i.Hold(Buttons.Fire) && p.Held?.Staff==true;
+            bool usingItem=i.Press(Buttons.Fire|Buttons.Use) || i.Hold(Buttons.Fire) && !p.releaseFire && p.Held?.Staff==true;
             bool move=i.strafe!=0 || i.forward!=0 || i.Press(Buttons.Jump);
             bool act=pressing || usingItem || i.Press(Buttons.Drop|Buttons.Slot1|Buttons.Slot2|Buttons.Slot3);
-            if(!p.Controlled || Lift.Locked){p.liftHold=0;return;}
+            if(!p.Controlled || Lift.LockMovement){p.liftHold=0;return;}
             if(p.liftHold>0 && (!i.Hold(Buttons.Interact) || move || usingItem || p.grabbedBy>=0))StopHold(p);
             if(p.panel!=Panel.None)
             {
@@ -111,7 +111,7 @@ namespace Abyss.Core
                 Cue("emote",p.p,p,i.arg);
                 return;
             }
-            if(p.Seated)return;
+            if(p.Seated || Lift.Riding)return;
             if(p.lockId>=0)
             {
                 if(usingItem || i.Press(Buttons.Drop)) ReleaseLock(p);
@@ -149,6 +149,7 @@ namespace Abyss.Core
                 return;
             }
             var item=p.Held;
+            if(i.Press(Buttons.Use) && StartBeam(p))return;
             if(!usingItem || item==null)return;
             switch(item.kind)
             {
@@ -178,6 +179,8 @@ namespace Abyss.Core
         void Pour(PlayerState p,float prev)
         {
             var q=state.Player(p.poseArg);
+            if(q!=null && q.connected && q.Alive && V.Distance(p.Eye(rules),q.Eye(rules))<=rules.test.pourDistance+.22f &&
+               map.Visible(p.Eye(rules),q.Eye(rules)))p.aimTarget=HeadTop(q);
             if(prev<.216f && p.poseTime>=.216f)
                 Cue("cork",p.Eye(rules)+V.Look(p.yaw)*.46f,p,0,new V(-1.3f,2.38f,1).Turn(p.yaw));
             if(prev<.58f && p.poseTime>=.58f)Cue("splash",p.aimTarget,p);
@@ -190,7 +193,6 @@ namespace Abyss.Core
                 p.Begin(Pose.Idle,0);
                 return;
             }
-            p.aimTarget=HeadTop(q);
             if(p.poseTime<rules.test.pourApplySeconds || p.Held?.id!=p.visual.id)return;
             int k=p.Bag.Take().variant;
             q.record.upgrades[k]++;
@@ -209,6 +211,12 @@ namespace Abyss.Core
             float prev=p.poseTime;
             p.poseTime+=dt;
             bool done=p.poseTime+.00002f>=p.duration;
+            if(p.pose==Pose.Tether){BeamFrame(p);return;}
+            if(p.CastingFlame)
+            {
+                if(done)FlameFrame(p);
+                return;
+            }
             switch(action)
             {
                 case Pose.Pour:

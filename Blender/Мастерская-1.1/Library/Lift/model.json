@@ -1,0 +1,768 @@
+{
+  "name": "Lift",
+  "sheet": "Проклятый-отельный-лифт.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 93290,
+  "triangles": 172636,
+  "parts": 27,
+  "nodes": [
+    {
+      "name": "Lift",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Lift.Cabin",
+      "type": "EMPTY",
+      "parent": "Lift",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Lift.Cabin.Cornice",
+      "type": "MESH",
+      "parent": "Lift.Cabin",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.901,
+          3.66182,
+          -0.001
+        ],
+        [
+          0.901,
+          4.072,
+          3.05341
+        ]
+      ],
+      "materials": [
+        "Base.PortIron",
+        "Base.PortSteel",
+        "Base.PortRose",
+        "Base.PortRust",
+        "Base.PortGold",
+        "Base.PortBlaze",
+        "Base.PortAged",
+        "Base.Void",
+        "Base.PortBlue",
+        "Base.Star"
+      ],
+      "verts": 6022,
+      "triangles": 11520,
+      "groups": []
+    },
+    {
+      "name": "Lift.Cabin.Geo",
+      "type": "MESH",
+      "parent": "Lift.Cabin",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.17,
+          -1.6595,
+          -0.2075
+        ],
+        [
+          2.17,
+          4.35,
+          3.3915
+        ]
+      ],
+      "materials": [
+        "Base.InnElm",
+        "Base.InnLintel",
+        "Base.PortRust",
+        "Base.InnSeat",
+        "Base.PortCord",
+        "Base.PortRed",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.InnTread",
+        "Base.PortBlaze",
+        "Base.PortGlass",
+        "Base.PortIron",
+        "Base.PortSteel",
+        "Base.VelvetD",
+        "Base.Crimson",
+        "Base.Brassy",
+        "Base.Gilt"
+      ],
+      "verts": 50785,
+      "triangles": 96384,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance",
+      "type": "EMPTY",
+      "parent": "Lift",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Lift.Entrance.Button",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        1.493,
+        0.35,
+        1.281
+      ],
+      "origin": [
+        1.493,
+        0.35,
+        1.281
+      ]
+    },
+    {
+      "name": "Lift.Entrance.Button.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.Button",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.493,
+        0.35,
+        1.281
+      ],
+      "bounds": [
+        [
+          1.32931,
+          0.291,
+          0.95142
+        ],
+        [
+          1.65672,
+          0.49227,
+          1.61372
+        ]
+      ],
+      "materials": [
+        "Base.PortRust",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortIron",
+        "Base.PortBlaze",
+        "Base.Void"
+      ],
+      "verts": 2844,
+      "triangles": 5448,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.Button.Push",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance.Button",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.126,
+        -0.053
+      ],
+      "origin": [
+        1.493,
+        0.476,
+        1.228
+      ]
+    },
+    {
+      "name": "Lift.Entrance.Button.Push.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.Button.Push",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.493,
+        0.476,
+        1.228
+      ],
+      "bounds": [
+        [
+          1.41102,
+          0.4455,
+          1.14602
+        ],
+        [
+          1.57498,
+          0.5125,
+          1.30998
+        ]
+      ],
+      "materials": [
+        "Base.PortGlass",
+        "Base.PortGold",
+        "Base.Burnish"
+      ],
+      "verts": 102,
+      "triangles": 196,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.EyeL",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        -1.54,
+        -0.522,
+        3.47
+      ],
+      "origin": [
+        -1.54,
+        -0.522,
+        3.47
+      ]
+    },
+    {
+      "name": "Lift.Entrance.EyeL.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.EyeL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.54,
+        -0.522,
+        3.47
+      ],
+      "bounds": [
+        [
+          -1.76812,
+          -0.77089,
+          3.263
+        ],
+        [
+          -1.30486,
+          -0.37034,
+          3.677
+        ]
+      ],
+      "materials": [
+        "Base.Cobalt",
+        "Base.PortBlue",
+        "Base.PortSteel",
+        "Base.PortIron"
+      ],
+      "verts": 502,
+      "triangles": 992,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.EyeL.Iris",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance.EyeL",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.16,
+        0.0
+      ],
+      "origin": [
+        -1.54,
+        -0.682,
+        3.47
+      ]
+    },
+    {
+      "name": "Lift.Entrance.EyeL.Iris.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.EyeL.Iris",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.54,
+        -0.682,
+        3.47
+      ],
+      "bounds": [
+        [
+          -1.629,
+          -0.73612,
+          3.384
+        ],
+        [
+          -1.451,
+          -0.644,
+          3.556
+        ]
+      ],
+      "materials": [
+        "Base.Cobalt",
+        "Base.Void",
+        "Base.Star",
+        "Base.Sky"
+      ],
+      "verts": 181,
+      "triangles": 346,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.EyeR",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        1.54,
+        -0.522,
+        3.47
+      ],
+      "origin": [
+        1.54,
+        -0.522,
+        3.47
+      ]
+    },
+    {
+      "name": "Lift.Entrance.EyeR.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.EyeR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.54,
+        -0.522,
+        3.47
+      ],
+      "bounds": [
+        [
+          1.30486,
+          -0.77089,
+          3.263
+        ],
+        [
+          1.76812,
+          -0.37034,
+          3.677
+        ]
+      ],
+      "materials": [
+        "Base.Cobalt",
+        "Base.PortBlue",
+        "Base.PortSteel",
+        "Base.PortIron"
+      ],
+      "verts": 502,
+      "triangles": 992,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.EyeR.Iris",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance.EyeR",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.16,
+        0.0
+      ],
+      "origin": [
+        1.54,
+        -0.682,
+        3.47
+      ]
+    },
+    {
+      "name": "Lift.Entrance.EyeR.Iris.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.EyeR.Iris",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.54,
+        -0.682,
+        3.47
+      ],
+      "bounds": [
+        [
+          1.451,
+          -0.73612,
+          3.384
+        ],
+        [
+          1.629,
+          -0.644,
+          3.556
+        ]
+      ],
+      "materials": [
+        "Base.Cobalt",
+        "Base.Void",
+        "Base.Star",
+        "Base.Sky"
+      ],
+      "verts": 181,
+      "triangles": 346,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.GateL",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        -1.53,
+        -0.201,
+        0.0
+      ],
+      "origin": [
+        -1.53,
+        -0.201,
+        0.0
+      ]
+    },
+    {
+      "name": "Lift.Entrance.GateL.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.GateL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.53,
+        -0.201,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.70479,
+          -0.27892,
+          0.019
+        ],
+        [
+          -1.352,
+          -0.11776,
+          2.711
+        ]
+      ],
+      "materials": [
+        "Base.PortSteel",
+        "Base.PortRust",
+        "Base.PortIron",
+        "Base.PortAged",
+        "Base.PortGold"
+      ],
+      "verts": 7240,
+      "triangles": 13520,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.GateR",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        1.53,
+        -0.201,
+        0.0
+      ],
+      "origin": [
+        1.53,
+        -0.201,
+        0.0
+      ]
+    },
+    {
+      "name": "Lift.Entrance.GateR.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.GateR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.53,
+        -0.201,
+        0.0
+      ],
+      "bounds": [
+        [
+          1.352,
+          -0.27892,
+          0.019
+        ],
+        [
+          1.70479,
+          -0.11776,
+          2.711
+        ]
+      ],
+      "materials": [
+        "Base.PortSteel",
+        "Base.PortRust",
+        "Base.PortIron",
+        "Base.PortAged",
+        "Base.PortGold"
+      ],
+      "verts": 7240,
+      "triangles": 13520,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.GearL",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        -1.54,
+        -0.381,
+        3.466
+      ],
+      "origin": [
+        -1.54,
+        -0.381,
+        3.466
+      ]
+    },
+    {
+      "name": "Lift.Entrance.GearL.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.GearL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.54,
+        -0.381,
+        3.466
+      ],
+      "bounds": [
+        [
+          -2.04562,
+          -0.532,
+          2.9585
+        ],
+        [
+          -1.03438,
+          -0.2765,
+          3.9735
+        ]
+      ],
+      "materials": [
+        "Base.PortIron",
+        "Base.PortRust",
+        "Base.PortFace",
+        "Base.PortSteel",
+        "Base.PortAged"
+      ],
+      "verts": 1960,
+      "triangles": 3744,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.GearR",
+      "type": "EMPTY",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        1.54,
+        -0.381,
+        3.466
+      ],
+      "origin": [
+        1.54,
+        -0.381,
+        3.466
+      ]
+    },
+    {
+      "name": "Lift.Entrance.GearR.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance.GearR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.54,
+        -0.381,
+        3.466
+      ],
+      "bounds": [
+        [
+          1.03438,
+          -0.532,
+          2.9585
+        ],
+        [
+          2.04562,
+          -0.2765,
+          3.9735
+        ]
+      ],
+      "materials": [
+        "Base.PortIron",
+        "Base.PortRust",
+        "Base.PortFace",
+        "Base.PortSteel",
+        "Base.PortAged"
+      ],
+      "verts": 1960,
+      "triangles": 3744,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.Geo",
+      "type": "MESH",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.5235,
+          -0.92344,
+          -0.001
+        ],
+        [
+          2.5235,
+          0.163,
+          4.14663
+        ]
+      ],
+      "materials": [
+        "Base.PortRose",
+        "Base.PortRust",
+        "Base.PortGold",
+        "Base.PortAged",
+        "Base.PortBlaze",
+        "Base.Void",
+        "Base.InnLintel",
+        "Base.PortIron",
+        "Base.PortSteel",
+        "Base.PortFace",
+        "Base.PortBlue",
+        "Base.Star"
+      ],
+      "verts": 11194,
+      "triangles": 21684,
+      "groups": []
+    },
+    {
+      "name": "Lift.Entrance.Indicator",
+      "type": "MESH",
+      "parent": "Lift.Entrance",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.559,
+        2.965
+      ],
+      "origin": [
+        0.0,
+        -0.559,
+        2.965
+      ],
+      "bounds": [
+        [
+          -0.15931,
+          -0.56,
+          2.8357
+        ],
+        [
+          0.19275,
+          -0.558,
+          3.09481
+        ]
+      ],
+      "materials": [
+        "Base.Glow"
+      ],
+      "verts": 204,
+      "triangles": 200,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a45461a108c2045aa3fd131affe6f1ae84ee0b8da6fb6d0163c8fca75ea2d0f3"
+}

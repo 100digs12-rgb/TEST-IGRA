@@ -1,0 +1,66 @@
+{
+  "name": "SteamMain",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": "Tubes",
+  "originalTriangles": 0,
+  "triangles": 5724,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "SteamMain",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "SteamMain.Geo",
+      "type": "MESH",
+      "parent": "SteamMain",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.749,
+          -0.56948,
+          -0.04848
+        ],
+        [
+          2.749,
+          0.08342,
+          2.5665
+        ]
+      ],
+      "materials": [
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Rafter"
+      ],
+      "verts": 3192,
+      "triangles": 5724,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "da2888d01d1e691007242d85cc86c000e47b24f2a238a106a1774528b29e67d1"
+}

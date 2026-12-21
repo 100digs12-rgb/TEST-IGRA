@@ -10,6 +10,50 @@ namespace Abyss
     public sealed partial class GameApp
     {
         long freeze;
+        double lastLogoTime;
+        void InspectStartup()
+        {
+            // Synchronous PNG encoding can block the very transition being timed.
+            void Capture(string name)
+            {
+                if(suite=="startup")Shot(name);
+            }
+            if(frame==1)
+            {
+                BeginStartup();
+                Require(startup.Current==StartupSequence.Screen.Logo,"логотип разработчика");
+                return;
+            }
+            Require(IsMenu && page==Page.Start && question==Question.None,"ввод под заставкой");
+            if(startup==null)
+            {
+                Require(stepIndex==5,"исчезновение логотипа, показ предупреждений и подсказки");
+                Capture("Menu");Done();return;
+            }
+            if(startup.Current==StartupSequence.Screen.Logo)
+            {
+                if(lastLogoTime<9 && startup.Elapsed>=9)
+                    Debug.Log($"ABYSS Logo fade starts at {startup.Elapsed:F3} s");
+                lastLogoTime=startup.Elapsed;
+                if(stepIndex==0 && startup.Elapsed>=2){Capture("Reveal");stepIndex++;}
+                if(stepIndex==1 && startup.CanSkip){Capture("Logo");stepIndex++;}
+                if(stepIndex==2 && startup.Elapsed>=10)
+                {
+                    Debug.Log($"ABYSS Logo fading at {startup.Elapsed:F3} s, opacity {startup.Opacity:F3}");
+                    Require(startup.Opacity>0 && startup.Opacity<=.5f,"затухание логотипа");
+                    Capture("Fade");stepIndex++;
+                }
+                return;
+            }
+            if(startup.Elapsed==0)
+            {
+                Debug.Log($"ABYSS Last logo frame {lastLogoTime:F3} s, first warning opacity {startup.Opacity:F3}");
+                Require(lastLogoTime>=10 && lastLogoTime<11 && startup.Opacity==0,"переход через чёрный экран");
+                if(suite=="startupTiming")Require(lastLogoTime>=10.9,"последние кадры затухания");
+            }
+            if(stepIndex==3 && startup.Elapsed>=.5){Capture("Warning");stepIndex++;}
+            if(stepIndex==4 && startup.CanSkip){Capture("Skip");stepIndex++;}
+        }
         void InspectMenu()
         {
             if(chapter==0)
@@ -37,7 +81,21 @@ namespace Abyss
             {
                 if(frame==14){Shot("D-Base");FocusPause();freeze=World.tick;}
                 if(frame==21){Shot("E-Paused");Require(freeze==World.tick && Stopped,"пауза");HitUI(0,-13);}
-                if(frame==25){Require(page==Page.Options,"настройки");Shot("F-Video");HitUI(-42,-113);}
+                if(frame==23)
+                {
+                    Require(page==Page.Options && Config.matteMaterials,"матовые материалы по умолчанию");
+                    Shot("F-Video");HitUI(-42,-113);
+                }
+                if(frame==25)
+                {
+                    HitUI(430,-232);
+                }
+                if(frame==26)HitUI(-240,-126);
+                if(frame==27)
+                {
+                    Require(tab==ShaderTab && !Config.matteMaterials && Shader.GetGlobalFloat("_AbyssMatte")==0,"отключение матовых материалов");
+                    HitUI(-430,-232);
+                }
                 if(frame==28){Require(PendingDisplay,"изменение размера");HitUI(0,279);}
                 if(frame==31)
                 {
@@ -52,13 +110,14 @@ namespace Abyss
                     Shot("I-Key");RequestBinding("V");
                 }
                 if(frame==44){Require(question==Question.Swap,"подтверждение");Shot("J-Conflict");HitUI(104,81);}
-                if(frame==47){Require(Key(4)=="V" && Key(8)=="E","обмен");HitUI(163,-235);}
-                if(frame==50){Shot("K-Sound");HitUI(419,-235);}
+                if(frame==47){Require(Key(4)=="V" && Key(8)=="E","обмен");HitUI(0,-235);}
+                if(frame==50){Shot("K-Sound");HitUI(215,-235);}
                 if(frame==54){Shot("L-Game");HitUI(-140,-165);}
                 if(frame==57){Require(Config.hud>1,"масштаб");HitUI(423,282);}
                 if(frame==60)
                 {
-                    Require(page==Page.Pause && files.ReadOptions().value.keys[4]=="V" && World.tick==freeze,"запись настроек");
+                    var saved=files.ReadOptions().value;
+                    Require(page==Page.Pause && saved.keys[4]=="V" && !saved.matteMaterials && World.tick==freeze,"запись настроек");
                     HitUI(10,146);
                 }
                 if(frame==63){Shot("M-Exit");HitUI(112,82);}
@@ -94,6 +153,99 @@ namespace Abyss
                 if(frame==66)HitUI(-345,217);
                 if(frame==69){Require(question==Question.Quit,"выход");Shot("T-Quit");Done();}
             }
+        }
+        void ShaderReview()
+        {
+            if(IsMenu){if(frame==15)NewQA();return;}
+            if(chapter==0)
+            {
+                if(frame==5)Warp(new V(-1.65f,-4.4f,-1.4f),4,-4);
+                if(frame==23){Shot("Base");FocusPause();freeze=World.tick;}
+                if(frame==26)HitUI(0,-13);
+                if(frame==29)HitUI(430,-232);
+                if(frame==33){Require(tab==ShaderTab && page==Page.Options,"вкладка");Shot("Shaders");HitUI(0,280);}
+                if(frame==35){Shot("Reference");Next();}
+                return;
+            }
+            if(chapter==1)
+            {
+                bool[] states={Config.matteMaterials,Config.roughness,Config.relief,Config.detailMaps,
+                    Config.steppedLight,Config.ssao,Config.contactShadows,Config.colorGrade,Config.shafts,
+                    Config.lightCookies,Config.heightFog,Config.bloom,Config.vignette,Config.aberration,
+                    Config.pixelation>0,Config.grain>0,Config.dither,Config.posterize,Config.lens,
+                    Config.interference,Config.motionBlur};
+                bool initial=n!=4 && n<16;
+                bool spinner=n is 14 or 15;
+                float x=-240+360*(n/7),y=-126+n%7*49;
+                if(frame==1)
+                {
+                    Require(states[n]==initial,"рекомендовано "+n);
+                    HitUI(x,y);
+                }
+                if(frame==3)
+                {
+                    Require((spinner?(n==14?Config.pixelation:Config.grain)==2:states[n]!=initial)
+                        && freeze==World.tick,"переключатель "+n);
+                    HitUI(0,280);
+                }
+                if(frame==5){Require(previewHeld,"просмотр");Shot("Effect-"+n.ToString("00"));}
+                if(spinner && frame is 6 or 8 or 10)HitUI(x,y);
+                if(spinner && frame is 7 or 9)
+                    Require((n==14?Config.pixelation:Config.grain)==(frame==7?3:0),"сила эффекта");
+                if(!spinner && frame==7)HitUI(x,y);
+                if(frame==(spinner?12:9))
+                {
+                    Require(states[n]==initial && !previewHeld && freeze==World.tick,"возврат "+n);
+                    if(n==states.Length-1)Next();else Phase();
+                }
+                return;
+            }
+            if(chapter==2)
+            {
+                if(frame==1)Shot("Restored");
+                if(frame==2)HitUI(-240,-126+5*49);
+                if(frame==4){Require(!Config.ssao,"отключение SSAO");HitUI(-420,280);}
+                if(frame==6)Require(Config.ssao && Config.pixelation==1 && Config.grain==1,"рекомендации");
+                if(frame>=7 && frame<28)
+                {
+                    int k=frame-7;
+                    if(k==4 || k>=16)HitUI(-240+360*(k/7),-126+k%7*49);
+                }
+                if(frame==30){Shot("Combined");HitUI(420,280);}
+                if(frame==34)
+                {
+                    var s=files.ReadOptions().value;
+                    Require(s.matteMaterials && s.roughness && s.relief && s.steppedLight && s.colorGrade &&
+                        s.shafts && s.bloom && s.vignette && s.pixelation==1 && s.grain==1 && s.dither &&
+                        s.posterize && s.aberration && s.lens && s.interference && s.motionBlur &&
+                        s.ssao && s.contactShadows && s.detailMaps && s.lightCookies && s.heightFog,"запись всех эффектов");
+                    HitUI(0,-65);
+                }
+                if(frame==40)Shot("All");
+                if(frame>=45 && frame<=70)injected.yaw+=2.2f;
+                if(frame==62)Shot("Turn");
+                if(frame==75){Config.RecommendedShaders();Stage.ApplyFinish();SkipLift();Next();}
+                return;
+            }
+            if(!Sim.Away || Sim.Lift.stage!=Passage.Ground)return;
+            if(stepIndex++==0)Warp(Sim.Plan.Start.p,180,4);
+            if(stepIndex==22)Shot("Factory");
+            if(stepIndex>=30 && stepIndex<85)samples.Add(interval);
+            if(stepIndex==86)
+            {
+                Stats("Recommended");
+                Config.heightFog=false;
+                Stage.ApplyFinish();
+            }
+            if(stepIndex==92)
+            {
+                Shot("FactoryNoFog");
+                Config.ssao=Config.contactShadows=Config.lightCookies=Config.detailMaps=false;
+                Stage.ApplyFinish();
+            }
+            if(stepIndex==104)Shot("FactoryWithoutFive");
+            if(stepIndex>=110 && stepIndex<165)samples.Add(interval);
+            if(stepIndex==166){Stats("WithoutFive");Done();}
         }
         void DiskScene()
         {

@@ -39,6 +39,19 @@ namespace Abyss.Editor
             model.isReadable = true;
         }
 
+        void OnPostprocessTexture(Texture2D texture)
+        {
+            if(assetPath!="Assets/Resources/DeveloperLogo.png")return;
+            // Transparent pixels carry the halo in RGB. Keep the opaque lettering
+            // and its antialiased edges, with a much fainter glow in the gaps.
+            const byte glowAlpha=24;
+            var pixels=texture.GetPixels32();
+            for(int i=0;i<pixels.Length;i++)
+                pixels[i].a=(byte)(glowAlpha+((255-glowAlpha)*pixels[i].a+127)/255);
+            texture.SetPixels32(pixels);
+            texture.Apply(false);
+        }
+
         void OnPreprocessTexture()
         {
             if (!assetPath.StartsWith("Assets/Art/")) return;

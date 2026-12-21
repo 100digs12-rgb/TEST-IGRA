@@ -1,0 +1,146 @@
+{
+  "name": "Machine",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 1292,
+  "triangles": 7388,
+  "parts": 5,
+  "nodes": [
+    {
+      "name": "Machine",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Machine.Contact",
+      "type": "EMPTY",
+      "parent": "Machine",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.539,
+        0.987
+      ],
+      "origin": [
+        0.0,
+        -0.539,
+        0.987
+      ]
+    },
+    {
+      "name": "Machine.Geo",
+      "type": "MESH",
+      "parent": "Machine",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.204,
+          -0.9185,
+          0.001
+        ],
+        [
+          1.204,
+          0.9165,
+          2.73854
+        ]
+      ],
+      "materials": [
+        "Base.Patina",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Tarnish",
+        "Base.Coal",
+        "Base.Brassy",
+        "Base.Soot",
+        "Base.Rafter",
+        "Base.Stripe",
+        "Base.SteelBlue",
+        "Base.Filament",
+        "Base.Circus"
+      ],
+      "verts": 3628,
+      "triangles": 6620,
+      "groups": []
+    },
+    {
+      "name": "Machine.Platen",
+      "type": "EMPTY",
+      "parent": "Machine",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.526
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.526
+      ]
+    },
+    {
+      "name": "Machine.Platen.Geo",
+      "type": "MESH",
+      "parent": "Machine.Platen",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.526
+      ],
+      "bounds": [
+        [
+          -0.628,
+          -0.62076,
+          1.527
+        ],
+        [
+          0.628,
+          0.5905,
+          2.6605
+        ]
+      ],
+      "materials": [
+        "Base.SteelBlue",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Tarnish",
+        "Base.Rafter"
+      ],
+      "verts": 416,
+      "triangles": 768,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "90d710dff7fadec42777230798eeaf78db68d16f94ed750383bdde0791dbed89"
+}

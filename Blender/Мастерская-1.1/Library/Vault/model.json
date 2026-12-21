@@ -1,0 +1,295 @@
+{
+  "name": "Vault",
+  "sheet": "Подвал/Стрельбище-статичное.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 71676,
+  "triangles": 95224,
+  "parts": 11,
+  "nodes": [
+    {
+      "name": "Vault",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Arch",
+      "type": "EMPTY",
+      "parent": "Vault",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Arch.Geo",
+      "type": "MESH",
+      "parent": "Vault.Arch",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -3.0725,
+          6.02413,
+          -4.399
+        ],
+        [
+          3.0725,
+          6.97587,
+          -0.272
+        ]
+      ],
+      "materials": [
+        "Base.InnBasalt",
+        "Base.InnArch",
+        "Base.InnGrout"
+      ],
+      "verts": 1176,
+      "triangles": 2160,
+      "groups": []
+    },
+    {
+      "name": "Vault.Flags",
+      "type": "EMPTY",
+      "parent": "Vault",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Flags.Geo",
+      "type": "MESH",
+      "parent": "Vault.Flags",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.6,
+          -6.5,
+          -4.597
+        ],
+        [
+          9.6,
+          17.4,
+          -4.4
+        ]
+      ],
+      "materials": [
+        "Base.InnMortar",
+        "Base.InnPaver",
+        "Base.InnBasalt"
+      ],
+      "verts": 7952,
+      "triangles": 14904,
+      "groups": []
+    },
+    {
+      "name": "Vault.Sconces",
+      "type": "EMPTY",
+      "parent": "Vault",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Sconces.Geo",
+      "type": "MESH",
+      "parent": "Vault.Sconces",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.58696,
+          -6.47448,
+          -2.98342
+        ],
+        [
+          9.58696,
+          14.38943,
+          -0.52473
+        ]
+      ],
+      "materials": [
+        "Base.InnStrap",
+        "Base.InnBand",
+        "Base.InnLatten",
+        "Base.InnPane"
+      ],
+      "verts": 16154,
+      "triangles": 30400,
+      "groups": []
+    },
+    {
+      "name": "Vault.Trusses",
+      "type": "EMPTY",
+      "parent": "Vault",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Trusses.Geo",
+      "type": "MESH",
+      "parent": "Vault.Trusses",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.6,
+          -6.5,
+          -4.4
+        ],
+        [
+          9.6,
+          17.4,
+          -0.055
+        ]
+      ],
+      "materials": [
+        "Base.InnGrout",
+        "Base.InnLintel",
+        "Base.InnElm",
+        "Base.InnStrap",
+        "Base.InnHoney",
+        "Base.InnBand",
+        "Base.InnLatten"
+      ],
+      "verts": 3656,
+      "triangles": 6840,
+      "groups": []
+    },
+    {
+      "name": "Vault.Walls",
+      "type": "EMPTY",
+      "parent": "Vault",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vault.Walls.Geo",
+      "type": "MESH",
+      "parent": "Vault.Walls",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.778,
+          -6.678,
+          -4.4
+        ],
+        [
+          9.778,
+          17.578,
+          -0.28
+        ]
+      ],
+      "materials": [
+        "Base.InnMortar",
+        "Base.InnAshlar",
+        "Base.InnPaver",
+        "Base.InnGrout"
+      ],
+      "verts": 21840,
+      "triangles": 40920,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "2dead3ab69406b83c18f52732c68d1b0b6e7f6fdb6d303cefa1fc8205ab3f674"
+}

@@ -246,8 +246,9 @@ namespace Abyss
             }
             int cost=Sim.ForgeCost(chosen);
             int level=chosen.weapon.level;
-            int next=level<10?10:level<20?20:30;
-            string label=next==10?"Особенность школы":next==20?Rules.staff.Ultimate(chosen.weapon.school):"Усиление школы";
+            int next=level<Rules.staff.levels[1]?Rules.staff.levels[1]:
+                level<Rules.staff.levels[2]?Rules.staff.levels[2]:Rules.staff.levels[3];
+            string label=Talent(chosen.weapon.school,chosen.weapon.rarity,next);
             ink.Text(chosen.Name(Rules),x+395,y+220,367,41,25,honey,C,true,ink.Title);
             if(cost==0){ink.Text("Высший уровень",x+395,y+278,367,73,21,green);return;}
             bool funds=Me.record.seals>=cost;

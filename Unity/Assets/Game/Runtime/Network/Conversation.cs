@@ -85,7 +85,7 @@ namespace Abyss
         {
             EndMicrophoneCheck();
             foreach(var part in speakers.Values)part.Dispose();
-            speakers.Clear();voiceSerial=0;
+            speakers.Clear();voiceSerial=0;demoSpeech=0;
         }
     }
 }

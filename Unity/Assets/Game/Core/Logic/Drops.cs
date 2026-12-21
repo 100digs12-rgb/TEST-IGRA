@@ -18,7 +18,8 @@ namespace Abyss.Core
         {
             var bottle=new EmptyBottle
             {
-                p=p.Eye(rules)+new V(.362f,-.075f,.59f).Turn(p.yaw),
+                p=p.poseArg==p.Id?p.Eye(rules)+new V(.362f,-.075f,.59f).Turn(p.yaw):
+                    p.aimTarget+new V(.151f,.332f,-.096f).Turn(p.yaw),
                 velocity=new V(1.63f,.38f,2.77f).Turn(p.yaw),
                 owner=p.Id,level=state.levelSerial,expire=Now+Ticks(1.91f)
             };
@@ -57,25 +58,32 @@ namespace Abyss.Core
         {
             var d=new Drop{item=item,p=point,velocity=velocity,yaw=heading,
                 wait=source==null?0:rules.test.dropDelay,source=source?.Id??0,resting=staticItem};
+            StartMotion(d,!staticItem);
             Drops.Add(d);
             Mark();
             return d;
         }
-        void PickUp(PlayerState p,int id)
+        bool PickUp(PlayerState p,int id,bool beam=false)
         {
             var d=FindDrop(id);
-            if(d==null || d.source==p.Id && d.wait>0 || d.item.Cursed && p.Bag.HasStarter)
+            if(d==null || d.grabber!=(beam?p.Id:0) || d.source==p.Id && d.wait>0 || d.item.Cursed && p.Bag.HasStarter)
             {
                 if(d?.item.Cursed==true)p.Tell("У вас уже есть проклятый посох");
-                return;
+                return false;
             }
-            if(!p.Bag.Add(d.item,StackSize)){p.Tell("Инвентарь заполнен");Cue("full",p.p,p);return;}
+            if(!p.Bag.Add(d.item,StackSize)){p.Tell("Инвентарь заполнен");Cue("full",p.p,p);return false;}
+            RemoveSupport(d);
             Drops.Remove(d);
             p.from=d.p;
             p.itemTime=0;
-            if(d.item.Special) SpecialPickup(p,d.item);
-            else p.Begin(Pose.Catch,rules.test.pickupSeconds,0,d.item);
+            if(d.item.Special && !beam) SpecialPickup(p,d.item);
+            else
+            {
+                p.Begin(Pose.Catch,rules.test.pickupSeconds,beam?1:0,d.item);
+                p.catchAxis=d.axis;p.catchAhead=d.ahead;
+            }
             Cue("pickup",d.p,p,(int)d.item.kind);Mark();
+            return true;
         }
         public void Toss(PlayerState p)
         {
@@ -96,54 +104,7 @@ namespace Abyss.Core
         partial void MoveDrops(float dt)
         {
             Glass(dt);
-            for(int i=Drops.Count-1;i>=0;i--)
-            {
-                var d=Drops[i];
-                d.wait=Dec(d.wait,dt);
-                if(d.resting)continue;
-                float r=ItemRadius(d.item),h=ItemHeight(d.item);
-                V feet=d.p-V.Up*h;
-                // Keep velocity separate from spin. A low bounce cannot tunnel through a counter.
-                V delta=d.velocity*dt;
-                V move=map.Slide(feet,delta,h*2,r,false);
-                if(Abs(move.x-feet.x-delta.x)>.00001f)d.velocity.x*=-.28f;
-                if(Abs(move.z-feet.z-delta.z)>.00001f)d.velocity.z*=-.28f;
-                float floor=map.FloorAt(move,r);
-                float ceiling=map.Ceiling(move,h*2,r);
-                float gravity=rules.test.dropGravity;
-                move.y+=delta.y-gravity*dt*dt*.5f;
-                d.velocity.y-=gravity*dt;
-                if(move.y>=ceiling && d.velocity.y>0)
-                {
-                    move.y=ceiling;
-                    d.velocity.y*=-.28f;
-                }
-                if(move.y<=floor+.00005f)
-                {
-                    move.y=floor;
-                    float speed=-d.velocity.y;
-                    d.velocity.y=Max(0,speed*.17f);
-                    d.velocity.x*=.54f;d.velocity.z*=.54f;
-                    if(speed>1.6f)
-                    {
-                        Cue("fallItem",move,null,(int)d.item.kind);
-                        Noise(move,rules.test.hearing[5],-Math.Max(1,d.source));
-                    }
-                    if(speed<.83f && d.velocity.Flat.Sqr<.22f)
-                    {
-                        d.resting=true;d.velocity=default;
-                        if(!Away)Mark();
-                    }
-                }
-                d.p=move+V.Up*h;
-                if(!d.resting)d.yaw=V.Wrap(d.yaw+dt*156);
-                if(!d.p.Finite || d.p.y<Layout.lower-3 || Abs(d.p.x)>145 || Abs(d.p.z)>145)
-                {
-                    d.p=Away?Layout.Gate+V.Up:V.FromBlender(Layout.start)+V.Up;
-                    d.velocity=default;
-                    RestoreDrop(d);
-                }
-            }
+            PhysicsStep(dt);
         }
     }
 }

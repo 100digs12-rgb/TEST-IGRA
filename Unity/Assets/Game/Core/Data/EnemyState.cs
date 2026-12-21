@@ -15,6 +15,7 @@ namespace Abyss.Core
         [JsonIgnore] public int source,previousCell=-1;
         [JsonIgnore] public V heard,destination,last,step,begin,lunge,heldFrom;
         [JsonIgnore] public long audible, reconsider, routeTime, progressAt, nextLife;
+        [JsonIgnore] internal bool trialSpawn;
         [JsonIgnore] public int pathRevision=-1, cursor;
         [JsonIgnore] public readonly List<V> route=new List<V>();
         [JsonIgnore] public readonly HashSet<int> contacts=new HashSet<int>();

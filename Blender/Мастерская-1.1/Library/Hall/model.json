@@ -1,0 +1,232 @@
+{
+  "name": "Hall",
+  "sheet": "База-обзор/02-Зал-к-лифту.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 73008,
+  "triangles": 92000,
+  "parts": 8,
+  "nodes": [
+    {
+      "name": "Hall",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hall.Floor",
+      "type": "EMPTY",
+      "parent": "Hall",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hall.Floor.Geo",
+      "type": "MESH",
+      "parent": "Hall.Floor",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.6,
+          -6.5,
+          -0.297
+        ],
+        [
+          9.6,
+          6.5,
+          0.0017
+        ]
+      ],
+      "materials": [
+        "Base.InnSplit",
+        "Base.InnSeat",
+        "Base.InnBoard",
+        "Base.InnWax",
+        "Base.InnBand",
+        "Base.InnLintel"
+      ],
+      "verts": 15624,
+      "triangles": 28392,
+      "groups": []
+    },
+    {
+      "name": "Hall.Geo",
+      "type": "MESH",
+      "parent": "Hall",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -10.50276,
+          -7.29276,
+          -0.015
+        ],
+        [
+          10.50276,
+          7.27276,
+          4.65
+        ]
+      ],
+      "materials": [
+        "Base.InnPlaster",
+        "Base.InnSplit",
+        "Base.InnElm",
+        "Base.InnLintel",
+        "Base.InnTread",
+        "Base.InnStrap",
+        "Base.InnLatten",
+        "Base.InnHoney",
+        "Base.InnBand"
+      ],
+      "verts": 18624,
+      "triangles": 34752,
+      "groups": []
+    },
+    {
+      "name": "Hall.Roof",
+      "type": "EMPTY",
+      "parent": "Hall",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hall.Roof.Geo",
+      "type": "MESH",
+      "parent": "Hall.Roof",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.6,
+          -6.5,
+          4.126
+        ],
+        [
+          9.6,
+          6.5,
+          4.752
+        ]
+      ],
+      "materials": [
+        "Base.InnElm",
+        "Base.InnLintel",
+        "Base.InnBand",
+        "Base.InnStrap"
+      ],
+      "verts": 3068,
+      "triangles": 5712,
+      "groups": []
+    },
+    {
+      "name": "Hall.Sconces",
+      "type": "EMPTY",
+      "parent": "Hall",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hall.Sconces.Geo",
+      "type": "MESH",
+      "parent": "Hall.Sconces",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -9.62681,
+          -6.52381,
+          1.04375
+        ],
+        [
+          9.62718,
+          6.25577,
+          4.1908
+        ]
+      ],
+      "materials": [
+        "Base.InnStrap",
+        "Base.InnBand",
+        "Base.InnLatten",
+        "Base.InnPane"
+      ],
+      "verts": 12310,
+      "triangles": 23144,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "ff1c56b2900ceb3fdb7f562c8e3d3753716434d00d8313acc3817e98c75e4e6c"
+}

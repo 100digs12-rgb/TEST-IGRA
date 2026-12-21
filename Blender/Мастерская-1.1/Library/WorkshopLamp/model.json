@@ -1,0 +1,120 @@
+{
+  "name": "WorkshopLamp",
+  "sheet": "Фабрика-игрушек/05-Оборудование.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 794,
+  "triangles": 4312,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "WorkshopLamp",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "WorkshopLamp.Chain",
+      "type": "EMPTY",
+      "parent": "WorkshopLamp",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.415
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.415
+      ]
+    },
+    {
+      "name": "WorkshopLamp.Chain.Geo",
+      "type": "MESH",
+      "parent": "WorkshopLamp.Chain",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.415
+      ],
+      "bounds": [
+        [
+          -0.065,
+          -0.0497,
+          0.38825
+        ],
+        [
+          0.065,
+          0.0497,
+          1.86622
+        ]
+      ],
+      "materials": [
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Rafter"
+      ],
+      "verts": 560,
+      "triangles": 1120,
+      "groups": []
+    },
+    {
+      "name": "WorkshopLamp.Geo",
+      "type": "MESH",
+      "parent": "WorkshopLamp",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.377,
+          -0.377,
+          -0.3975
+        ],
+        [
+          0.377,
+          0.377,
+          0.46075
+        ]
+      ],
+      "materials": [
+        "Base.Filament",
+        "Base.Oxide",
+        "Base.Patina",
+        "Base.Glaze",
+        "Base.Rust",
+        "Base.Rafter"
+      ],
+      "verts": 1642,
+      "triangles": 3192,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "504219c1de343e6f611c29e873384455d5ff4792b845e487f7b852033b8e164d"
+}

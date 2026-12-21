@@ -12,16 +12,17 @@ namespace Abyss
     {
         public Vector3 pos,touch;
         public Quaternion rot;
-        public float flex,thumb,contact;
-        public bool visible,point;
+        public float flex,thumb,contact,spread;
+        public bool visible,point,shaft;
         public Palm(Vector3 position,Quaternion orientation,float flex,float thumb=0)
         {
-            pos=position;rot=orientation;this.flex=flex;this.thumb=thumb;visible=true;point=false;touch=default;contact=0;
+            pos=position;rot=orientation;this.flex=flex;this.thumb=thumb;visible=true;point=false;shaft=false;touch=default;contact=spread=0;
         }
         public Palm Local(Vector3 origin,Quaternion orientation,float scale) =>
-            new Palm(origin+orientation*(pos*scale),orientation*rot,flex,thumb){visible=visible};
+            new Palm(origin+orientation*(pos*scale),orientation*rot,flex,thumb){visible=visible,spread=spread};
         public static Palm Blend(Palm a,Palm b,float t) => new Palm(
-            Vector3.Lerp(a.pos,b.pos,t),Quaternion.Slerp(a.rot,b.rot,t),Lerp(a.flex,b.flex,t),Lerp(a.thumb,b.thumb,t));
+            Vector3.Lerp(a.pos,b.pos,t),Quaternion.Slerp(a.rot,b.rot,t),Lerp(a.flex,b.flex,t),Lerp(a.thumb,b.thumb,t))
+            {spread=Lerp(a.spread,b.spread,t)};
     }
 
     sealed class HoldPose
@@ -30,7 +31,7 @@ namespace Abyss
         public Quaternion rot;
         public Palm left,right;
         public bool show,stream;
-        public float scale,fill;
+        public float scale,fill,beam;
         public Item item;
         public float time;
         public bool first;
@@ -44,7 +45,7 @@ namespace Abyss
             return p.pose switch {
                 Pose.Drink=>7*Arch(t,.28f,.8f,.88f,1.22f),
                 Pose.Toss when p.poseArg==1=>7*Arch(t+1,.28f,.8f,.88f,1.22f),
-                Pose.Pour=> (p.poseArg==p.Id?68:13)*Arch(t,.21f,.54f,1.04f,1.37f),_=>0};
+                Pose.Pour=> (p.poseArg==p.Id?68:7)*Arch(t,.21f,.54f,1.04f,1.37f),_=>0};
         }
         public static Palm Rest(int s,float wave,float height)
         {
@@ -52,12 +53,12 @@ namespace Abyss
                 Quaternion.Euler(-17,-s*14,8*s),.27f,.15f);
         }
         public void Build(PlayerState p,Rules rules,bool near,float breath,float gait,float aspect,
-            Vector3 otherHead,float aimTime)
+            Vector3 otherHead,Delivery gesture)
         {
-            first=near;
+            first=near;beam=0;
             item=p.visual??p.Held;
             time=p.poseTime;
-            show=item!=null && !p.Seated && p.pose!=Pose.Stand && !p.Emoting && p.pose!=Pose.Dress &&
+            show=item!=null && p.pose!=Pose.Tether && !p.Seated && p.pose!=Pose.Stand && !p.Emoting && p.pose!=Pose.Dress &&
                 p.pose!=Pose.Press && p.pose!=Pose.Hammer && p.pose!=Pose.Pull && p.pose!=Pose.Pierce && p.liftHold<=0 &&
                 !(p.pose==Pose.Toss && p.poseArg==0);
             scale=1;stream=false;fill=1;pos=aim=Vector3.zero;rot=Quaternion.identity;
@@ -67,18 +68,12 @@ namespace Abyss
             float side=Cos(p.stride*PI*2);
             float aspectFix=Clamp(aspect/1.76f,.72f,1.06f);
             float lowered=p.running?.026f:0;
-            float handWave=breath+.012f*gait*side;
             left=right=default;
-            if(near)
-            {
-                left=Rest(-1,handWave-lowered,-.186f*(1-draw));
-                right=Rest(1,-handWave+breath*2-lowered,-.186f*(1-draw));
-            }
             if(show)
             {
                 switch(item.kind)
                 {
-                    case Kind.Staff:Staff(p,rules,aspectFix,aimTime);break;
+                    case Kind.Staff:Staff(p,aspectFix,gesture);break;
                     case Kind.Potion:Bottle(p,otherHead);break;
                     case Kind.Soup:Meal(p,rules);break;
                     default:Cradle(p);break;
@@ -103,27 +98,49 @@ namespace Abyss
             pos+=drift;left.pos+=drift;right.pos+=drift;aim+=drift;
         }
 
-        void Staff(PlayerState p,Rules r,float aspect,float aimTime)
+        void Staff(PlayerState p,float aspect,Delivery gesture)
         {
-            Vector3 grip=first?new Vector3(.428f*aspect,-.247f,.673f):new Vector3(.342f,-.344f,.349f);
-            scale=first?.806f:1;
-            float back=0,send=0,lift=0;
-            if(p.pose==Pose.Shoot || p.pose==Pose.Ultimate)
+            scale=first?.73f:1;
+            var angle=gesture.angle;
+            var displacement=gesture.grip;
+            Vector3 grip;
+            if(first)
             {
-                back=Arch(p.Phase,0,.52f,.54f,.93f);
-                send=Ease(p.Phase,.51f,1);
-                lift=p.pose==Pose.Ultimate?Arch(p.Phase,.04f,.46f,.64f,1):0;
+                grip=new Vector3(.457f*aspect,-.268f,.689f);
+                grip+=Vector3.Scale(displacement,new Vector3(.65f,.50f,.65f));
+                // Keep the butt behind the hand and the enamel bowl below
+                // the top edge of the first-person lens during the backswing.
+                float carry=angle.x-17;
+                angle.x=13+carry*(carry<0?.29f:.85f);
+                angle.y=-8+(angle.y+7)*.57f;
+                angle.z=9+(angle.z+8)*.46f-9*gesture.Aim;
+                float inward=Max(0,-angle.z-1)+Max(0,angle.y-1)*.52f;
+                angle.z+=inward*.69f;
+                angle.y-=inward*.32f;
+                grip.x-=inward*.0025f;
+                rot=Quaternion.Euler(angle);
             }
-            if(p.pose==Pose.Summon)lift=Arch(p.Phase,0,.105f,.94f,1.1f);
-            float kick=aimTime;
-            if(aimTime>0 && p.pose!=Pose.Shoot && p.pose!=Pose.Ultimate)
-                send=Max(send,kick);
-            grip+=new Vector3(.057f*back-.091f*send,.083f*back+.124f*send+(first?.125f:.458f)*lift,
-                -.067f*back+.132f*send+.077f*lift);
-            rot=Quaternion.Euler(12-23*back+57*send+14*lift,-9,first?10+19*back-14*send:-10+19*back+7*send-11*lift);
-            pos=grip-rot*Vector3.up*.264f*scale;
-            right=new Palm(new Vector3(.067f,.265f,-.03f),Quaternion.Euler(-3,-8,3),1,.97f).Local(pos,rot,scale);
-            left=default;
+            else
+            {
+                grip=new Vector3(.356f,-.35f,.326f)+displacement;
+                {
+                    float moving=13*p.motion+(p.running?17:0)+20*p.low;
+                    angle.x+=(5+moving)*(1-SmoothStep(0,1,gesture.guide.x*2.35f+gesture.Aim));
+                }
+                var aim=Quaternion.Euler(-Clamp(p.pitch,-74,74)*gesture.Aim,0,0);
+                rot=aim*Quaternion.Euler(angle);
+                grip=aim*(grip+Vector3.up*.218f)-Vector3.up*.218f;
+                grip.x+=.151f*StaffPath.Lead(rot*Vector3.up,gesture.Aim);
+                float lift=gesture.guide.x;
+                if(lift>.001f)
+                {
+                    float open=gesture.guide.y;
+                    Vector3 palm=new(-.322f+lift*.047f,-.561f+lift*.382f,.167f+lift*.193f);
+                    left=new Palm(palm,Quaternion.Euler(-2-lift*43,9+lift*24,16+lift*43),
+                        .28f-.18f*open,.27f-.19f*open){spread=open*1.35f};
+                }
+            }
+            StaffPath.Set(this,grip,rot,first?11+49*gesture.Aim:0);
         }
 
         void Meal(PlayerState p,Rules rules)
@@ -179,6 +196,8 @@ namespace Abyss
             var nozzle=aim+(self ? (first?new Vector3(.089f,.476f,-.062f):new Vector3(.127f,.165f,.046f)):
                 new Vector3(.044f,.19f,-.047f));
             if(!first && !self) nozzle=new Vector3(.05f,.385f,.526f);
+            if(first && !self)
+                nozzle=Vector3.ClampMagnitude(aim,.704f)+new Vector3(.073f,.18f,-.014f);
             if(first && self)
             {
                 nozzle=frame*nozzle;
@@ -200,8 +219,14 @@ namespace Abyss
             }
             // Slide to the outside of the glass as the bottle turns. Leave the neck visible.
             Vector3 bulb=Point(new Vector3(0,.13f,0));
-            var palm=new Palm(bulb+new Vector3(.142f,-.021f*raise,-.033f)*scale,
+            var palm=new Palm(bulb+new Vector3(.139f,-.021f*raise,-.056f)*scale,
                 Quaternion.Euler(-10-18*raise,-13-22*raise,4-66*raise),.54f,.42f);
+            if(first)
+            {
+                var hold=new Palm(bulb+new Vector3(.098f,-.026f,-.081f)*scale,
+                    Quaternion.Euler(-7,-48,-32),.47f,.59f);
+                palm=Palm.Blend(palm,hold,raise);
+            }
             if(!first)
             {
                 var grip=new Palm(Neck+new Vector3(.126f,.004f,-.051f),Quaternion.Euler(-79,13,-56),.82f,.81f);
@@ -210,7 +235,7 @@ namespace Abyss
             right=palm;
             if(first)right=Palm.Blend(palm,Rest(1,0,-.19f),fling);
             else if(fling>.45f)right=default;
-            var guide=new Palm(new Vector3(-.133f,.144f,-.021f),Quaternion.Euler(-8,12,6),.5f,.64f).Local(pos,rot,scale);
+            var guide=new Palm(new Vector3(-.142f,.141f,-.049f),Quaternion.Euler(-8,12,6),.48f,.57f).Local(pos,rot,scale);
             var plug=new Palm(new Vector3(-.062f,.391f,-.019f),Quaternion.Euler(4,24,18),.86f,.79f).Local(pos,rot,scale);
             float grab=Ease(t,0,.103f), open=Ease(t,.099f,.213f),release=Ease(t,.21f,.39f);
             cork.y+=open*.118f;

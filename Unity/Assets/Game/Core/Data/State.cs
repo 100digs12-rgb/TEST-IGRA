@@ -7,7 +7,7 @@ namespace Abyss.Core
     public enum School : byte { Fire, Frost, Poison, Rage, Heal }
     public enum Kind : byte { Staff, Potion, Soup, Relic, Soul, Toy }
     public enum Panel : byte { None, Closet, Arsenal, Forge }
-    public enum Pose : byte { Idle, Sit, Stand, Dress, Pour, Drink, Shoot, Ultimate, Summon, Pierce, Insert, Hammer, Press, Catch, Toss, Wave, Laugh, Yawn, Cheer, Dead, Pull }
+    public enum Pose : byte { Idle, Sit, Stand, Dress, Pour, Drink, Shoot, Ultimate, Summon, Pierce, Insert, Hammer, Press, Catch, Toss, Wave, Laugh, Yawn, Cheer, Dead, Pull, Tether }
     public enum Passage : byte { Ground, Announcing, Countdown, Pull, Closing, Travel, Opening, Failed, Recall }
     public enum ActionId : byte { None, Seat, Closet, Lift, Resurrect, Meal, Soup, Bottle, Relic, Shelf, Charms,
         Arsenal, Forge, Lever, Press, TakePress, Pickup, Toy, Pedestal, Treasure, Radio, ReturnStaff, Player }
@@ -19,12 +19,13 @@ namespace Abyss.Core
         public float strafe, forward, yaw, pitch;
         public Buttons held, down;
         public Choice choice;
-        public int arg, arg2, item;
+        public int arg, arg2, item, wheel;
         public bool Press(Buttons b) => (down&b)!=0;
         public bool Hold(Buttons b) => (held&b)!=0;
         public bool Valid() => float.IsFinite(yaw)&&float.IsFinite(pitch)&&float.IsFinite(strafe)&&float.IsFinite(forward)
-            && Math.Abs(strafe)<=1.01f && Math.Abs(forward)<=1.01f && Math.Abs(yaw)<=3600 && Math.Abs(pitch)<=90;
-        public void ClearEdges() { down=0; choice=0; arg=arg2=item=0; }
+            && Math.Abs(strafe)<=1.01f && Math.Abs(forward)<=1.01f && Math.Abs(yaw)<=3600 && Math.Abs(pitch)<=90
+            && wheel>=-12 && wheel<=12;
+        public void ClearEdges() { down=0; choice=0; arg=arg2=item=wheel=0; }
     }
 
     [Serializable] public sealed class WeaponInstance
@@ -32,6 +33,7 @@ namespace Abyss.Core
         public School school;
         public int rarity, level=1;
         public bool Cursed => rarity<0;
+        [JsonIgnore] public bool FireStaff => school==School.Fire && !Cursed;
     }
     [Serializable] public sealed class Item
     {
@@ -112,10 +114,17 @@ namespace Abyss.Core
         public int skins, jumps, seat=-1, lockId=-1, grabbedBy=-1, handType, gesture, combo=1, poseArg,
             noticeId, reward, raidSeals, revivals, delivered, seenRoom=-1, holdTicks;
         public V p, knock, from, destination, lastLook, aimTarget;
+        public V catchAxis,catchAhead;
         public float yaw, pitch, velocityY, apex, low, stride, speed, timeMoving, tiredTime, sinceShot, stepDistance,
             comboTime, attackCooldown, liftHold, stun, hurt, voiceTimer, lastDelta, poseTime, duration, noticeTime,
             balanceTime, lastStep, itemTime, motion, crouch, mouseMove, progress, lockAngle, seatYaw, loading;
         public double dealt, helped, recovered, missingInBattle, merit, share;
+        public double mana;
+        public float beamDistance;
+        [JsonIgnore] public long manaRest, nextFlame, nextCombo;
+        [JsonIgnore] public bool releaseFire;
+        [JsonIgnore] public bool CastingFlame => pose==Pose.Shoot && visual?.weapon?.FireStaff==true;
+        [JsonIgnore] public bool Streaming => CastingFlame && committed;
         public long toppled;
         public float prone;
         public V thrown;
@@ -150,9 +159,14 @@ namespace Abyss.Core
         public void Begin(Pose action,float time,int arg=0,Item held=null)
         {
             pose=action; poseTime=0; duration=time; poseArg=arg; visual=held;committed=false;
+            catchAxis=catchAhead=default;
         }
+        // Local discontinuity for the pose solver. Never stored in a run or used as a rule of play.
+        [JsonIgnore] public int placement;
         public void Warp(V pos, float heading, float pitchDeg=0)
         {
+            placement++;
+            releaseFire=false;
             p=pos; yaw=heading; pitch=pitchDeg; velocityY=0; apex=p.y; grounded=true; jumps=0;
             low=0; motion=speed=0; knock=default; stepDistance=0; seat=-1; stun=0; hurt=0;
             panel=Panel.None; lockId=grabbedBy=-1; liftHold=0; holdTicks=0; Begin(Pose.Idle,0); input=pending=new Intent{yaw=yaw,pitch=pitch};
@@ -164,6 +178,11 @@ namespace Abyss.Core
         public bool found;
         public Item item;
         public V p, velocity;
+        public V axis, ahead, spin;
+        [JsonIgnore] public int grabber;
+        [JsonIgnore] public float quiet, soundDelay;
+        [JsonIgnore] public bool supported;
+        [JsonIgnore] internal PropHull hull;
         public float wait, yaw;
         public int source;
         public bool resting;
@@ -239,6 +258,8 @@ namespace Abyss.Core
         [JsonIgnore] public float Fraction => duration>0 ? Math.Clamp(time/duration,0,1) : 0;
         [JsonIgnore] public float Left => Math.Max(0,duration-time);
         [JsonIgnore] public bool Locked => stage>=Passage.Pull;
+        [JsonIgnore] public bool Riding => stage==Passage.Travel && !failure;
+        [JsonIgnore] public bool LockMovement => Locked && !Riding;
     }
     [Serializable] public sealed class Target
     {

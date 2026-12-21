@@ -17,6 +17,7 @@ namespace Abyss
         partial void OverlayQA()
         {
             if(IsQA && landscape)ink.Img(landscape,0,0,ink.W,ink.H);
+            if(suite=="shaders" && previewHeld && frame is 4 or 34)ink.available=ink.down=true;
             if(!IsQA || !clickNow)return;
             ink.MX=ink.X+clickOffset.x;ink.MY=ink.Y+clickOffset.y;
             ink.available=ink.pressed=ink.down=true;clickNow=false;

@@ -1,0 +1,194 @@
+{
+  "name": "Drummer",
+  "sheet": "Фабрика-игрушек/Монстры/Грохотун.png",
+  "source": "Blender/Вылазка/Library/monsters.blend",
+  "sourceSHA256": "6c4ec944066e4b179991e929d0caff2291bd74aa3db73d460da2b497c179fd50",
+  "originalTriangles": 12114,
+  "triangles": 22522,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Drummer",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Drummer.Rig",
+      "type": "ARMATURE",
+      "parent": "Drummer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Boot0": [
+          -0.124,
+          0.0,
+          0.311
+        ],
+        "J.Rod0": [
+          -0.124,
+          0.0,
+          0.389
+        ],
+        "J.Boot1": [
+          0.124,
+          0.0,
+          0.311
+        ],
+        "J.Rod1": [
+          0.124,
+          0.0,
+          0.389
+        ],
+        "J.Kettle": [
+          0.0,
+          0.0,
+          0.541
+        ],
+        "J.Kettle.Arm0": [
+          -0.298,
+          0.002,
+          0.632
+        ],
+        "J.Kettle.Arm0.Elbow": [
+          -0.417,
+          -0.04,
+          0.488
+        ],
+        "J.Kettle.Arm0.Elbow.Stick": [
+          -0.435,
+          -0.111,
+          0.334
+        ],
+        "J.Kettle.Arm1": [
+          0.298,
+          0.002,
+          0.632
+        ],
+        "J.Kettle.Arm1.Elbow": [
+          0.417,
+          -0.04,
+          0.488
+        ],
+        "J.Kettle.Arm1.Elbow.Stick": [
+          0.435,
+          -0.111,
+          0.334
+        ],
+        "J.Kettle.Head": [
+          0.0,
+          0.031,
+          0.859
+        ],
+        "J.Kettle.Head.Jaw": [
+          0.0,
+          0.02,
+          0.911
+        ],
+        "J.Kettle.Head.Plume": [
+          0.07281,
+          0.06804,
+          1.28782
+        ]
+      }
+    },
+    {
+      "name": "Drummer.Skin",
+      "type": "MESH",
+      "parent": "Drummer.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.503,
+          -0.5135,
+          0.0
+        ],
+        [
+          0.503,
+          0.36017,
+          1.48058
+        ]
+      ],
+      "materials": [
+        "Base.Cap",
+        "Base.Bronze",
+        "Base.Gilt",
+        "Base.Iron",
+        "Base.Tarnish",
+        "Base.Brassy",
+        "Base.Soot",
+        "Base.Coal",
+        "Base.Burnish",
+        "Base.Teddy",
+        "Base.Scar",
+        "Base.Elm",
+        "Base.Porcelain",
+        "Base.Glaze",
+        "Base.Ivory",
+        "Base.ToyLight",
+        "Base.Circus",
+        "Base.Cherry",
+        "Base.Edge",
+        "Base.Thread",
+        "Base.Night",
+        "Base.Blood",
+        "Base.Hex",
+        "Base.Filament",
+        "Base.Tooth"
+      ],
+      "verts": 11935,
+      "triangles": 22522,
+      "groups": [
+        "J.Boot0",
+        "J.Rod0",
+        "J.Boot1",
+        "J.Rod1",
+        "J.Kettle.Arm0.Elbow.Stick",
+        "J.Kettle.Arm0.Elbow",
+        "J.Kettle.Arm0",
+        "J.Kettle.Arm1.Elbow.Stick",
+        "J.Kettle.Arm1.Elbow",
+        "J.Kettle.Arm1",
+        "J.Kettle.Head.Jaw",
+        "J.Kettle.Head.Plume",
+        "J.Kettle.Head",
+        "J.Kettle"
+      ]
+    }
+  ],
+  "exportSHA256": "c9ce72fefea7713196ce406e455aaaafd38a3b4ec2ebffa5d7f0c04aadb1f8ee"
+}

@@ -14,6 +14,10 @@ namespace Abyss
         readonly AudioClip ring;
         readonly AudioSource source;
         readonly GameApp app;
+        // Match the exact ring slot being heard, including radio delay and packet gaps.
+        readonly Vector2[] mouths=new Vector2[Speech.Hz/Speech.Samples];
+        public Vector2 Shape=>playing && source && source.isPlaying?
+            mouths[(source.timeSamples/Speech.Samples)%mouths.Length]:Vector2.zero;
         int write;
         bool playing,radio;
         float low,high,amplification=1;
@@ -43,11 +47,15 @@ namespace Abyss
             if(start)
             {
                 source.Stop();
+                Array.Clear(mouths,0,mouths.Length);
                 ring.SetData(Quiet,0);write=Speech.Samples*3;
                 radio=portable;
                 source.spatialBlend=radio?0:1;
                 low=high=0;amplification=1;
             }
+            int slot=write/Speech.Samples;
+            mouths[slot]=app.MouthShape(values,rms);
+            for(int i=1;i<=Padding.Length/Speech.Samples;i++)mouths[(slot+i)%mouths.Length]=Vector2.zero;
             float target=Mathf.Clamp(.118f/Mathf.Max(.014f,rms),.32f,3.8f);
             amplification=Mathf.Lerp(amplification,target,target<amplification?.8f:.07f);
             for(int i=0;i<values.Length;i++)

@@ -5,6 +5,18 @@ using Abyss.Core;
 
 namespace Abyss
 {
+    public sealed partial class WorldView
+    {
+        internal (float ground,float pin,float angle) HingeCheck(Treasure c)
+        {
+            var a=hoard[c.id].actor;
+            var latch=a["Clasp"];
+            var hinge=a["Cover"];
+            float error=Vector3.Distance(a.root.TransformPoint(latch.at),latch.bone.position);
+            return (a.soles.Lowest()-c.p.y,error,Quaternion.Angle(a.root.rotation,hinge.Rotation));
+        }
+    }
+
     public sealed partial class GameApp
     {
         static readonly int[] granted={1,0,2,7,5};
@@ -79,8 +91,18 @@ namespace Abyss
                     Warp(c.p+c.Front*2.19f,c.yaw+180);
                     AimAt(c.p+V.Up*.764f);
                 }
+                if(age<1.6f)
+                {
+                    var metrics=Stage.HingeCheck(c);
+                    Require(metrics.ground>-.008f && metrics.pin<.005f,"Опора или штифт крышки "+n);
+                    if(age>.62f && age<1.17f)Require(metrics.angle>94,"Неполное открытие "+n);
+                }
                 Frames("Reward"+n,.13f,.42f,.66f,.94f,1.18f,1.36f,1.59f,1.86f,2.19f,2.44f,2.71f,3.04f);
-                if(age>3.32f){chapter=2;Phase();}
+                if(age>3.32f)
+                {
+                    Require(c.paid && (c.result!=Prize.Trick || c.bit),"Доставка приза "+n);
+                    chapter=2;Phase();
+                }
             }
         }
     }

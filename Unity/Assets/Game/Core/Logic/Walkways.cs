@@ -109,7 +109,12 @@ namespace Abyss.Core
             foreach(var r in space.Ramps)
             {
                 if(!Project(r.start+r.dir*.47f,.89f,out _))return false;
-                if(!Project(r.end-r.dir*.89f,.89f,out _))return false;
+                // The last metres of a dead-end deck may be occupied by a chest.
+                // Its interaction point is checked independently by DesignFloor.
+                V to=r.end-r.dir*.89f;
+                if(r.start.y==r.end.y && r.length>GalleryLayout.Span && space.Blocked(to,2.6f,Clearance))
+                    to=r.start+r.dir*(r.length*.5f);
+                if(!Project(to,.89f,out _))return false;
             }
             if(!Project(plan.toy.WithY(0)+plan.ToyLook*1.35f,.86f,out _))return false;
             if(!Project(plan.pedestal-V.Look(plan.frame*90)*1.8f,.86f,out _))return false;

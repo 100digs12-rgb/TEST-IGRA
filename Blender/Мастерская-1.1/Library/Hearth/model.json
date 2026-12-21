@@ -1,0 +1,758 @@
+{
+  "name": "Hearth",
+  "sheet": "Каминный-уголок/08-Камин.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 15198,
+  "triangles": 38776,
+  "parts": 28,
+  "nodes": [
+    {
+      "name": "Hearth",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hearth.Fire0",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -0.745,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        -0.745,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire0.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.745,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.88492,
+          -0.27946,
+          0.34149
+        ],
+        [
+          -0.60244,
+          -0.05239,
+          0.79685
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire1",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -0.447,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        -0.447,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire1.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.447,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.64165,
+          -0.32429,
+          0.33365
+        ],
+        [
+          -0.25411,
+          -0.02262,
+          1.20863
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 256,
+      "triangles": 496,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire10",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.524,
+        -0.41,
+        0.35
+      ],
+      "origin": [
+        0.524,
+        -0.41,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire10.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire10",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.524,
+        -0.41,
+        0.35
+      ],
+      "bounds": [
+        [
+          0.40149,
+          -0.49542,
+          0.34165
+        ],
+        [
+          0.64652,
+          -0.30922,
+          0.78884
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire2",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -0.149,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        -0.149,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire2.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.149,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.3403,
+          -0.31649,
+          0.3322
+        ],
+        [
+          0.04229,
+          -0.0278,
+          1.32378
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 256,
+      "triangles": 496,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire3",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.149,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        0.149,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire3.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.149,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.0779,
+          -0.34183,
+          0.3322
+        ],
+        [
+          0.374,
+          -0.01097,
+          1.54378
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 256,
+      "triangles": 496,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire4",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.447,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        0.447,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire4.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.447,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          0.25454,
+          -0.32721,
+          0.33301
+        ],
+        [
+          0.6359,
+          -0.02068,
+          1.2427
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 256,
+      "triangles": 496,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire5",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.745,
+        -0.143,
+        0.35
+      ],
+      "origin": [
+        0.745,
+        -0.143,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire5.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire5",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.745,
+        -0.143,
+        0.35
+      ],
+      "bounds": [
+        [
+          0.60163,
+          -0.27653,
+          0.34008
+        ],
+        [
+          0.88708,
+          -0.05433,
+          0.87099
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire6",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -0.524,
+        -0.41,
+        0.35
+      ],
+      "origin": [
+        -0.524,
+        -0.41,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire6.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire6",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.524,
+        -0.41,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.6347,
+          -0.49239,
+          0.34292
+        ],
+        [
+          -0.41331,
+          -0.31634,
+          0.72171
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire7",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -0.262,
+        -0.41,
+        0.35
+      ],
+      "origin": [
+        -0.262,
+        -0.41,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire7.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire7",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.262,
+        -0.41,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.39992,
+          -0.49817,
+          0.33867
+        ],
+        [
+          -0.12524,
+          -0.30275,
+          0.94513
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire8",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.41,
+        0.35
+      ],
+      "origin": [
+        0.0,
+        -0.41,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire8.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire8",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.41,
+        0.35
+      ],
+      "bounds": [
+        [
+          -0.15192,
+          -0.50589,
+          0.33413
+        ],
+        [
+          0.15478,
+          -0.28462,
+          1.18359
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Fire9",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.262,
+        -0.41,
+        0.35
+      ],
+      "origin": [
+        0.262,
+        -0.41,
+        0.35
+      ]
+    },
+    {
+      "name": "Hearth.Fire9.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Fire9",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.262,
+        -0.41,
+        0.35
+      ],
+      "bounds": [
+        [
+          0.15107,
+          -0.49321,
+          0.33819
+        ],
+        [
+          0.37193,
+          -0.3144,
+          0.97018
+        ]
+      ],
+      "materials": [
+        "Base.SnugFlame",
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 192,
+      "triangles": 372,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Geo",
+      "type": "MESH",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.64947,
+          -0.81865,
+          -0.00867
+        ],
+        [
+          2.015,
+          0.616,
+          4.6665
+        ]
+      ],
+      "materials": [
+        "Base.SnugAsh",
+        "Base.SnugBlue",
+        "Base.SnugSlate",
+        "Base.SnugSoot",
+        "Base.SnugElm",
+        "Base.SnugChip",
+        "Base.SnugOak",
+        "Base.SnugIron",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortBlaze",
+        "Base.SnugBark",
+        "Base.SnugBlack",
+        "Base.Void",
+        "Base.PortBlue",
+        "Base.Star",
+        "Base.SnugPine",
+        "Base.SnugAshes",
+        "Base.SnugEmber",
+        "Base.SnugEdge",
+        "Base.SnugWax",
+        "Base.SnugDrop"
+      ],
+      "verts": 18694,
+      "triangles": 33692,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Wick-1",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        -1.592,
+        -0.35,
+        2.629
+      ],
+      "origin": [
+        -1.592,
+        -0.35,
+        2.629
+      ]
+    },
+    {
+      "name": "Hearth.Wick-1.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Wick-1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -1.592,
+        -0.35,
+        2.629
+      ],
+      "bounds": [
+        [
+          -1.64071,
+          -0.38516,
+          2.63883
+        ],
+        [
+          -1.5388,
+          -0.31829,
+          2.80832
+        ]
+      ],
+      "materials": [
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 128,
+      "triangles": 248,
+      "groups": []
+    },
+    {
+      "name": "Hearth.Wick1",
+      "type": "EMPTY",
+      "parent": "Hearth",
+      "bone": "",
+      "local": [
+        1.592,
+        -0.35,
+        2.629
+      ],
+      "origin": [
+        1.592,
+        -0.35,
+        2.629
+      ]
+    },
+    {
+      "name": "Hearth.Wick1.Geo",
+      "type": "MESH",
+      "parent": "Hearth.Wick1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        1.592,
+        -0.35,
+        2.629
+      ],
+      "bounds": [
+        [
+          1.5428,
+          -0.38516,
+          2.63883
+        ],
+        [
+          1.64471,
+          -0.31829,
+          2.80832
+        ]
+      ],
+      "materials": [
+        "Base.SnugLight",
+        "Base.SnugWhite"
+      ],
+      "verts": 128,
+      "triangles": 248,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "6b1b1f6ea2e801971c4c2455284dfb750571838dc013159ac4a1855ec3ed6ec8"
+}

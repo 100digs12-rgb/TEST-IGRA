@@ -18,7 +18,7 @@ namespace Abyss.Core
     // The returned slice is valid until the next call on that instance.
     public sealed partial class Wire
     {
-        public const ushort Protocol=1031;
+        public const ushort Protocol=1100;
         public const int Limit=256*1024;
         const int Threshold=1600;
         static readonly UTF8Encoding Utf=new UTF8Encoding(false,true);
@@ -194,7 +194,7 @@ namespace Abyss.Core
             Check(held>=0 && held<16384 && down>=0 && down<16384);
             i.held=(Buttons)held;i.down=(Buttons)down;
             i.choice=(Choice)Tag((byte)i.choice,(byte)Choice.Replace);
-            Field(ref i.arg);Field(ref i.arg2);Field(ref i.item);
+            Field(ref i.arg);Field(ref i.arg2);Field(ref i.item);Field(ref i.wheel);
             Check(i.Valid() && i.pitch>=-81.001f && i.pitch<=82.001f &&
                 i.arg>=-1 && i.arg<=128 && i.arg2>=-1 && i.arg2<=128 && i.item>=0);
             i.yaw=V.Wrap(i.yaw);

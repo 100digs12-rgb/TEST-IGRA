@@ -1,0 +1,211 @@
+{
+  "name": "hand0",
+  "sheet": "Душа-игрока.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 1008,
+  "triangles": 3964,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "hand0",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "hand0.Rig",
+      "type": "ARMATURE",
+      "parent": "hand0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Finger0": [
+          0.078,
+          0.0,
+          0.209
+        ],
+        "J.Finger0.B": [
+          0.09282,
+          -0.008,
+          0.29189
+        ],
+        "J.Finger0.B.C": [
+          0.10195,
+          -0.018,
+          0.35091
+        ],
+        "J.Finger1": [
+          0.025,
+          0.0,
+          0.219
+        ],
+        "J.Finger1.B": [
+          0.02975,
+          -0.008,
+          0.31144
+        ],
+        "J.Finger1.B.C": [
+          0.03268,
+          -0.018,
+          0.37726
+        ],
+        "J.Finger2": [
+          -0.033,
+          0.0,
+          0.209
+        ],
+        "J.Finger2.B": [
+          -0.03927,
+          -0.008,
+          0.29406
+        ],
+        "J.Finger2.B.C": [
+          -0.04313,
+          -0.018,
+          0.35463
+        ],
+        "J.Finger3": [
+          -0.083,
+          0.0,
+          0.187
+        ],
+        "J.Finger3.B": [
+          -0.09877,
+          -0.008,
+          0.25557
+        ],
+        "J.Finger3.B.C": [
+          -0.10848,
+          -0.018,
+          0.30439
+        ],
+        "J.Thumb": [
+          0.071,
+          -0.016,
+          0.075
+        ],
+        "J.Thumb.B": [
+          0.158,
+          -0.064,
+          0.144
+        ],
+        "J.Trail0": [
+          -0.046,
+          0.003,
+          0.021
+        ],
+        "J.Trail0.Tip": [
+          -0.03,
+          0.042,
+          -0.189
+        ],
+        "J.Trail1": [
+          0.0,
+          0.003,
+          0.021
+        ],
+        "J.Trail1.Tip": [
+          0.031,
+          0.042,
+          -0.163
+        ],
+        "J.Trail2": [
+          0.046,
+          0.003,
+          0.021
+        ],
+        "J.Trail2.Tip": [
+          0.092,
+          0.042,
+          -0.137
+        ]
+      }
+    },
+    {
+      "name": "hand0.Skin",
+      "type": "MESH",
+      "parent": "hand0.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.13168,
+          -0.14029,
+          -0.4636
+        ],
+        [
+          0.23268,
+          0.08859,
+          0.45309
+        ]
+      ],
+      "materials": [
+        "Base.Phantom",
+        "Base.Sky",
+        "Base.Frost",
+        "Base.SoulGlass",
+        "Base.Cobalt"
+      ],
+      "verts": 2130,
+      "triangles": 3964,
+      "groups": [
+        "J.Finger0.B.C",
+        "J.Finger0.B",
+        "J.Finger0",
+        "J.Finger1.B.C",
+        "J.Finger1.B",
+        "J.Finger1",
+        "J.Finger2.B.C",
+        "J.Finger2.B",
+        "J.Finger2",
+        "J.Finger3.B.C",
+        "J.Finger3.B",
+        "J.Finger3",
+        "J.Thumb.B",
+        "J.Thumb",
+        "J.Trail0.Tip",
+        "J.Trail0",
+        "J.Trail1.Tip",
+        "J.Trail1",
+        "J.Trail2.Tip",
+        "J.Trail2",
+        "J.Origin"
+      ]
+    }
+  ],
+  "exportSHA256": "bd1600d10bfe57cc1be31d08243829f7f4aed4c88bde0c35dfaf5b00af21c8bf"
+}

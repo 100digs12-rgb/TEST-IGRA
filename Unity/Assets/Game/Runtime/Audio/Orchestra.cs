@@ -50,6 +50,7 @@ namespace Abyss
         {
             foreach(var p in players)if(p.key==name && p.output.isPlaying)return true;
             foreach(var p in bands)if(p!=null && p.key==name && p.output.isPlaying)return true;
+            foreach(var p in flameChannels)if(p!=null && p.key==name && p.output.isPlaying)return true;
             return false;
         }
         Layout layout=>app.Rules.layout;
@@ -231,6 +232,7 @@ namespace Abyss
                 src.volume=p.gain*Gain(p.bus);
             }
             MoveSounds();
+            FlameSounds(dt);
             Scene(dt);
         }
         bool SomeoneTalking()
@@ -241,6 +243,7 @@ namespace Abyss
         }
         public void Reset()
         {
+            SilenceFire();
             SilenceBand();
             foreach(var p in players){p.output.Stop();p.key=null;}
             limit.Clear();flights.Clear();radios.Clear();breathe.Clear();
@@ -248,6 +251,7 @@ namespace Abyss
         }
         public void Dispose()
         {
+            SilenceFire();
             SilenceBand();
             foreach(var p in players)p.output.Stop();
             foreach(var p in loops.Values)p.output.Stop();

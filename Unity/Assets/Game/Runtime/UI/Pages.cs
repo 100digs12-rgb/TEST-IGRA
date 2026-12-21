@@ -11,7 +11,7 @@ namespace Abyss
 {
     public sealed partial class GameApp
     {
-        enum Page { Start, Create, Load, Join, Options, Guide, Pause }
+        enum Page { Start, Create, Load, Join, Options, Guide, Pause, Developer }
         enum Question { None, Replace, Retire, Return, Menu, Quit, Swap, Reset, Display }
         enum Field { None, Name, Alias, Host, Port }
         Page page;
@@ -75,7 +75,7 @@ namespace Abyss
             if(bindKey>=0 && question==Question.None){bindKey=-1;return;}
             if(question!=Question.None){Answer(false);return;}
             if(page==Page.Start){Ask(Question.Quit);return;}
-            if(page==Page.Pause){SetPause(false);return;}
+            if(page==Page.Pause || page==Page.Developer){SetPause(false);return;}
             if(page==Page.Options)LeaveOptions();
             Open(Paused?Page.Pause:Page.Start);
         }
@@ -166,6 +166,7 @@ namespace Abyss
             if(bindKey>=0)
             {
                 string key=Input.ReadBinding();
+                if(DeveloperProfile && key=="F1"){Notify("F1 открывает панель разработчика");return;}
                 if(Controls.CanBind(key)){RequestBinding(key);consumePointer=true;}
                 return;
             }
@@ -204,6 +205,9 @@ namespace Abyss
         {
             if(consumePointer){ink.pressed=ink.down=false;consumePointer=false;}
             if(question==Question.Display && Now>=keepDisplayUntil)Answer(false);
+            if(!ink.down || !ink.available)previewHeld=false;
+            if(page==Page.Options && tab==ShaderTab && question==Question.None && ink.available &&
+                (previewHeld || (!IsQA && Keyboard.current?.spaceKey.isPressed==true)))return;
             if(Paused)ink.Rect(0,0,ink.W,ink.H,A(night,.68f));
             bool input=ink.available;
             bool block=question!=Question.None || connecting || bindKey>=0;
@@ -213,6 +217,7 @@ namespace Abyss
             {
                 case Page.Start:FrontPage();break;
                 case Page.Pause:PauseMenu();break;
+                case Page.Developer:DeveloperMenu();break;
                 case Page.Guide:About();break;
                 case Page.Join:JoinPage();break;
                 case Page.Create:case Page.Load:SlotPage();break;

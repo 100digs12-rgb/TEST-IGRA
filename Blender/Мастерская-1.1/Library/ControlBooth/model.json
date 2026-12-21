@@ -1,0 +1,90 @@
+{
+  "name": "ControlBooth",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": "UpperDeck",
+  "originalTriangles": 0,
+  "triangles": 14720,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "ControlBooth",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ControlBooth.Bulb",
+      "type": "EMPTY",
+      "parent": "ControlBooth",
+      "bone": "",
+      "local": [
+        -0.24659,
+        0.70828,
+        1.22663
+      ],
+      "origin": [
+        -0.24659,
+        0.70828,
+        1.22663
+      ]
+    },
+    {
+      "name": "ControlBooth.Geo",
+      "type": "MESH",
+      "parent": "ControlBooth",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.543,
+          -1.37377,
+          -0.0015
+        ],
+        [
+          1.543,
+          1.359,
+          2.9235
+        ]
+      ],
+      "materials": [
+        "Base.Patina",
+        "Base.Rust",
+        "Base.Workshop",
+        "Base.Rafter",
+        "Base.Glaze",
+        "Base.Oxide",
+        "Base.WorkshopB",
+        "Base.Porcelain",
+        "Base.Tarnish",
+        "Base.Scar",
+        "Base.Soot",
+        "Base.Filament"
+      ],
+      "verts": 8066,
+      "triangles": 14720,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "f124f348352cfb343eef0a8e7564f93b6b18f51de0be93588899d83682c12af1"
+}

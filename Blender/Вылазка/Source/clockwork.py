@@ -6,12 +6,12 @@ import bpy
 import math
 from mathutils import Vector
 
-def skeleton(key,root,collection):
+def skeleton(key,root,collection,independent=()):
     generated=list(collection.all_objects)
     markers=[o for o in generated if o.type=='EMPTY']
     geometry=[o for o in generated if o.type=='MESH']
     assert geometry and root in markers and len(markers)>2
-    unit=0.052 if key=='Mouse' else .12 if key in ('Drummer','Jester','Carillon','Prize') else .24
+    unit=0.052 if key in ('Mouse','Medic','spirit0','hand0','hand1','soul0') else .12 if key in ('Drummer','Jester','Carillon','Prize') else .24
     labels={o:('J.'+('Origin' if o==root else o.name[len(key)+1:])) for o in markers}
     assert len(set(labels.values()))==len(markers)
     positions={marker:marker.matrix_world.translation.copy() for marker in markers}
@@ -34,7 +34,7 @@ def skeleton(key,root,collection):
         b.roll=0
         joints[marker]=b
     for marker,j in joints.items():
-        if marker!=root:j.parent=joints[marker.parent]
+        if marker!=root:j.parent=joints[root if marker.name.endswith(independent) else marker.parent]
     bpy.ops.object.mode_set(mode='OBJECT')
     arm.select_set(False)
     # Merge only transient pieces generated in this background process.

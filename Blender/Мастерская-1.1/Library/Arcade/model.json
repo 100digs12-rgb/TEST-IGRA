@@ -1,0 +1,443 @@
+{
+  "name": "Arcade",
+  "sheet": "Автомат-воскрешения.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 15132,
+  "triangles": 19748,
+  "parts": 16,
+  "nodes": [
+    {
+      "name": "Arcade",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Arcade.Drawer",
+      "type": "EMPTY",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        0.232,
+        -0.406,
+        1.101
+      ],
+      "origin": [
+        0.232,
+        -0.406,
+        1.101
+      ]
+    },
+    {
+      "name": "Arcade.Drawer.Geo",
+      "type": "MESH",
+      "parent": "Arcade.Drawer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.232,
+        -0.406,
+        1.101
+      ],
+      "bounds": [
+        [
+          -0.0,
+          -0.6815,
+          1.0615
+        ],
+        [
+          0.464,
+          -0.211,
+          1.2105
+        ]
+      ],
+      "materials": [
+        "Base.Gunmetal",
+        "Base.Cobalt",
+        "Base.Sky",
+        "Base.Iron",
+        "Base.Brassy",
+        "Base.Gilt",
+        "Base.Edge",
+        "Base.Bronze",
+        "Base.Star"
+      ],
+      "verts": 904,
+      "triangles": 1716,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Drawer.Seat",
+      "type": "EMPTY",
+      "parent": "Arcade.Drawer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.146
+      ],
+      "origin": [
+        0.232,
+        -0.406,
+        1.247
+      ]
+    },
+    {
+      "name": "Arcade.Geo",
+      "type": "MESH",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.82004,
+          -0.809,
+          0.001
+        ],
+        [
+          0.82004,
+          0.55301,
+          2.46205
+        ]
+      ],
+      "materials": [
+        "Base.VioletWood",
+        "Base.Iron",
+        "Base.Purple",
+        "Base.Pink",
+        "Base.Gilt",
+        "Base.Skull",
+        "Base.Void",
+        "Base.Glow",
+        "Base.Sky",
+        "Base.Night",
+        "Base.Edge",
+        "Base.Brassy",
+        "Base.Chain",
+        "Base.Bronze",
+        "Base.LED",
+        "Base.Cobalt",
+        "Base.Star",
+        "Base.CyanText",
+        "Base.Burnish",
+        "Base.SteelBlue",
+        "Base.RedD"
+      ],
+      "verts": 8403,
+      "triangles": 15734,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Header",
+      "type": "MESH",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.591,
+        2.234
+      ],
+      "origin": [
+        0.0,
+        -0.591,
+        2.234
+      ],
+      "bounds": [
+        [
+          -0.34916,
+          -0.592,
+          2.19724
+        ],
+        [
+          0.35183,
+          -0.59,
+          2.27067
+        ]
+      ],
+      "materials": [
+        "Base.Night"
+      ],
+      "verts": 1244,
+      "triangles": 1216,
+      "groups": []
+    },
+    {
+      "name": "Arcade.HP",
+      "type": "MESH",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        -0.293,
+        -0.34393,
+        1.87993
+      ],
+      "origin": [
+        -0.293,
+        -0.34393,
+        1.87993
+      ],
+      "bounds": [
+        [
+          -0.35355,
+          -0.34741,
+          1.85403
+        ],
+        [
+          -0.22949,
+          -0.34044,
+          1.90593
+        ]
+      ],
+      "materials": [
+        "Base.LED"
+      ],
+      "verts": 576,
+      "triangles": 564,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Needle",
+      "type": "EMPTY",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        -0.25,
+        -0.467,
+        1.135
+      ],
+      "origin": [
+        -0.25,
+        -0.467,
+        1.135
+      ]
+    },
+    {
+      "name": "Arcade.Needle.Contact",
+      "type": "EMPTY",
+      "parent": "Arcade.Needle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.198
+      ],
+      "origin": [
+        -0.25,
+        -0.467,
+        1.333
+      ]
+    },
+    {
+      "name": "Arcade.Needle.Geo",
+      "type": "MESH",
+      "parent": "Arcade.Needle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.25,
+        -0.467,
+        1.135
+      ],
+      "bounds": [
+        [
+          -0.28101,
+          -0.4995,
+          0.916
+        ],
+        [
+          -0.217,
+          -0.4345,
+          1.333
+        ]
+      ],
+      "materials": [
+        "Base.Iron",
+        "Base.SteelBlue",
+        "Base.Silver",
+        "Base.Gilt"
+      ],
+      "verts": 179,
+      "triangles": 338,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Pixel0",
+      "type": "EMPTY",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        -0.231,
+        -0.366,
+        1.734
+      ],
+      "origin": [
+        -0.231,
+        -0.366,
+        1.734
+      ]
+    },
+    {
+      "name": "Arcade.Pixel0.Geo",
+      "type": "MESH",
+      "parent": "Arcade.Pixel0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.231,
+        -0.366,
+        1.734
+      ],
+      "bounds": [
+        [
+          -0.244,
+          -0.3755,
+          1.721
+        ],
+        [
+          -0.218,
+          -0.3565,
+          1.747
+        ]
+      ],
+      "materials": [
+        "Base.LED"
+      ],
+      "verts": 32,
+      "triangles": 60,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Pixel1",
+      "type": "EMPTY",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        0.231,
+        -0.366,
+        1.734
+      ],
+      "origin": [
+        0.231,
+        -0.366,
+        1.734
+      ]
+    },
+    {
+      "name": "Arcade.Pixel1.Geo",
+      "type": "MESH",
+      "parent": "Arcade.Pixel1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.231,
+        -0.366,
+        1.734
+      ],
+      "bounds": [
+        [
+          0.218,
+          -0.3755,
+          1.721
+        ],
+        [
+          0.244,
+          -0.3565,
+          1.747
+        ]
+      ],
+      "materials": [
+        "Base.Sky"
+      ],
+      "verts": 32,
+      "triangles": 60,
+      "groups": []
+    },
+    {
+      "name": "Arcade.Pixel2",
+      "type": "EMPTY",
+      "parent": "Arcade",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.39,
+        1.496
+      ],
+      "origin": [
+        0.0,
+        -0.39,
+        1.496
+      ]
+    },
+    {
+      "name": "Arcade.Pixel2.Geo",
+      "type": "MESH",
+      "parent": "Arcade.Pixel2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.39,
+        1.496
+      ],
+      "bounds": [
+        [
+          -0.013,
+          -0.3995,
+          1.483
+        ],
+        [
+          0.013,
+          -0.3805,
+          1.509
+        ]
+      ],
+      "materials": [
+        "Base.Glow"
+      ],
+      "verts": 32,
+      "triangles": 60,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "e178b3b69f066f965152da6ec9f5bb8a7d2eba418e3d266fea639c4d3663db28"
+}

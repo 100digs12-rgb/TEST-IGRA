@@ -25,6 +25,10 @@ namespace Abyss
         long memoryAtStart;
         partial void SampleFrame(int boundary,ref float dt)
         {
+            if(suite=="showcase" && boundary==0)dt=1f/ReelFPS;
+            // Keep close-ups on consecutive action frames even when saving an
+            // uncompressed 1080p buffer takes longer than the gesture itself.
+            if(boundary==0 && suite is "sun" or "canes" or "grips" or "stations" or "observer" or "smith" or "press")dt=1f/Config.fpsLimit;
             if(suite!="bench")return;
             if(boundary==0)dt=1f/60;
             ticks[boundary]=Stopwatch.GetTimestamp();

@@ -1,0 +1,69 @@
+{
+  "name": "Calm2",
+  "sheet": "Фабрика-игрушек/14-Слонёнок.png",
+  "source": "Blender/Вылазка/Library/clues.blend",
+  "sourceSHA256": "d7c220fa201357f689eaeefa571bc21660516214ae6c263231e96b4322b1e8b6",
+  "originalTriangles": 3818,
+  "triangles": 22338,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Calm2",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Calm2.Geo",
+      "type": "MESH",
+      "parent": "Calm2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.33942,
+          -0.30755,
+          0.0002
+        ],
+        [
+          0.33942,
+          0.16389,
+          0.61465
+        ]
+      ],
+      "materials": [
+        "Base.Lichen",
+        "Base.Tar",
+        "Base.PlushCord",
+        "Base.Hemp",
+        "Base.Char",
+        "Base.Wheat",
+        "Base.Biscuit",
+        "Base.Linen"
+      ],
+      "verts": 11936,
+      "triangles": 22338,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "f6493d7769adc378fb090e0c6765b3af56deb8e68d1f450a937c090efb5aba3a"
+}

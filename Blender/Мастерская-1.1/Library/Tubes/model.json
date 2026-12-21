@@ -1,0 +1,193 @@
+{
+  "name": "Tubes",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 1556,
+  "triangles": 10688,
+  "parts": 7,
+  "nodes": [
+    {
+      "name": "Tubes",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Tubes.Geo",
+      "type": "MESH",
+      "parent": "Tubes",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.17911,
+          -0.844,
+          0.0
+        ],
+        [
+          1.16542,
+          0.63267,
+          2.493
+        ]
+      ],
+      "materials": [
+        "Base.Rust",
+        "Base.Oxide",
+        "Base.Glaze",
+        "Base.Rafter",
+        "Base.Tarnish",
+        "Base.Porcelain",
+        "Base.Brassy",
+        "Base.Thread",
+        "Base.Scar",
+        "Base.Circus"
+      ],
+      "verts": 5466,
+      "triangles": 9860,
+      "groups": []
+    },
+    {
+      "name": "Tubes.Pointer",
+      "type": "EMPTY",
+      "parent": "Tubes",
+      "bone": "",
+      "local": [
+        0.425,
+        -0.451,
+        1.399
+      ],
+      "origin": [
+        0.425,
+        -0.451,
+        1.399
+      ]
+    },
+    {
+      "name": "Tubes.Pointer.Geo",
+      "type": "MESH",
+      "parent": "Tubes.Pointer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.425,
+        -0.451,
+        1.399
+      ],
+      "bounds": [
+        [
+          0.40077,
+          -0.4795,
+          1.32237
+        ],
+        [
+          0.44923,
+          -0.4455,
+          1.53385
+        ]
+      ],
+      "materials": [
+        "Base.Thread",
+        "Base.Coal",
+        "Base.Glaze"
+      ],
+      "verts": 46,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Tubes.Vent",
+      "type": "EMPTY",
+      "parent": "Tubes",
+      "bone": "",
+      "local": [
+        0.183,
+        -0.039,
+        2.328
+      ],
+      "origin": [
+        0.183,
+        -0.039,
+        2.328
+      ]
+    },
+    {
+      "name": "Tubes.Wheel",
+      "type": "EMPTY",
+      "parent": "Tubes",
+      "bone": "",
+      "local": [
+        0.081,
+        -0.829,
+        0.995
+      ],
+      "origin": [
+        0.081,
+        -0.829,
+        0.995
+      ]
+    },
+    {
+      "name": "Tubes.Wheel.Geo",
+      "type": "MESH",
+      "parent": "Tubes.Wheel",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.081,
+        -0.829,
+        0.995
+      ],
+      "bounds": [
+        [
+          -0.32009,
+          -0.938,
+          0.59391
+        ],
+        [
+          0.48209,
+          -0.765,
+          1.39609
+        ]
+      ],
+      "materials": [
+        "Base.Circus",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Brassy"
+      ],
+      "verts": 404,
+      "triangles": 748,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "d77a75b9e1c4e7e417ba2f2e118b6753713626cc806acc4459c97053880c58b4"
+}

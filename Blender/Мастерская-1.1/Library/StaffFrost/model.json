@@ -1,0 +1,217 @@
+{
+  "name": "StaffFrost",
+  "sheet": "Оружие/Посох-огня/01-Обычный.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Common.blend",
+  "sourceSHA256": "b80532a8d1d016e64473d3f2898b95d526de82003ac6d5fd53743363670ecec2",
+  "companion": null,
+  "originalTriangles": 15084,
+  "triangles": 13760,
+  "parts": 9,
+  "nodes": [
+    {
+      "name": "StaffFrost",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffFrost.Cast",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.20023
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.20023
+      ]
+    },
+    {
+      "name": "StaffFrost.Core",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffFrost.Geo",
+      "type": "MESH",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.14904,
+          -0.09615,
+          0.79723
+        ],
+        [
+          0.14904,
+          0.09128,
+          1.20604
+        ]
+      ],
+      "materials": [
+        "Base.RodSable",
+        "Base.RodEdged",
+        "Base.RodZinc",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodBoreal",
+        "Base.RodRill",
+        "Base.RodIceEdge",
+        "Base.RodGlacier",
+        "Base.RodCrystal",
+        "Base.RodSilverRim",
+        "Base.RodGlimmer"
+      ],
+      "verts": 2770,
+      "triangles": 5144,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost.Grip",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffFrost.Haft",
+      "type": "MESH",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.08041,
+          -0.06705,
+          -0.74177
+        ],
+        [
+          0.08041,
+          0.06705,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneFireGemDeep",
+        "Base.CaneFireGem0",
+        "Base.CaneFireRim0",
+        "Base.CaneFireGlint",
+        "Base.CaneFireAsh",
+        "Base.CaneFireSeam",
+        "Base.CaneFireHideEdge",
+        "Base.CaneFireHide",
+        "Base.CaneFireSteel",
+        "Base.CaneFireSteelEdge"
+      ],
+      "verts": 4390,
+      "triangles": 8616,
+      "groups": []
+    },
+    {
+      "name": "StaffFrost.Heel",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffFrost.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffFrost.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffFrost",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "b75f60acba3ed841b9a676dfceb454d8d337d5c108a0cd43f614e345f89b1049"
+}

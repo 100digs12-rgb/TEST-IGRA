@@ -1,0 +1,198 @@
+{
+  "name": "Boiler",
+  "sheet": "Фабрика-игрушек/04-Переходы.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": null,
+  "originalTriangles": 3132,
+  "triangles": 10772,
+  "parts": 7,
+  "nodes": [
+    {
+      "name": "Boiler",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Boiler.Geo",
+      "type": "MESH",
+      "parent": "Boiler",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.1975,
+          -0.8865,
+          -0.0
+        ],
+        [
+          1.1785,
+          0.967,
+          3.147
+        ]
+      ],
+      "materials": [
+        "Base.Patina",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Rafter",
+        "Base.Brassy",
+        "Base.Tarnish",
+        "Base.Circus",
+        "Base.Coal",
+        "Base.RedHot",
+        "Base.Blaze",
+        "Base.Filament",
+        "Base.Porcelain",
+        "Base.Thread",
+        "Base.Scar"
+      ],
+      "verts": 5442,
+      "triangles": 9944,
+      "groups": []
+    },
+    {
+      "name": "Boiler.Pointer",
+      "type": "EMPTY",
+      "parent": "Boiler",
+      "bone": "",
+      "local": [
+        0.129,
+        -0.785,
+        2.006
+      ],
+      "origin": [
+        0.129,
+        -0.785,
+        2.006
+      ]
+    },
+    {
+      "name": "Boiler.Pointer.Geo",
+      "type": "MESH",
+      "parent": "Boiler.Pointer",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.129,
+        -0.785,
+        2.006
+      ],
+      "bounds": [
+        [
+          0.09734,
+          -0.8135,
+          1.90588
+        ],
+        [
+          0.16066,
+          -0.7795,
+          2.18218
+        ]
+      ],
+      "materials": [
+        "Base.Thread",
+        "Base.Coal",
+        "Base.Glaze"
+      ],
+      "verts": 46,
+      "triangles": 80,
+      "groups": []
+    },
+    {
+      "name": "Boiler.Vent",
+      "type": "EMPTY",
+      "parent": "Boiler",
+      "bone": "",
+      "local": [
+        0.457,
+        -0.095,
+        2.986
+      ],
+      "origin": [
+        0.457,
+        -0.095,
+        2.986
+      ]
+    },
+    {
+      "name": "Boiler.Wheel",
+      "type": "EMPTY",
+      "parent": "Boiler",
+      "bone": "",
+      "local": [
+        0.492,
+        -0.868,
+        1.414
+      ],
+      "origin": [
+        0.492,
+        -0.868,
+        1.414
+      ]
+    },
+    {
+      "name": "Boiler.Wheel.Geo",
+      "type": "MESH",
+      "parent": "Boiler.Wheel",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.492,
+        -0.868,
+        1.414
+      ],
+      "bounds": [
+        [
+          0.08378,
+          -0.977,
+          1.00578
+        ],
+        [
+          0.90022,
+          -0.804,
+          1.82222
+        ]
+      ],
+      "materials": [
+        "Base.Circus",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Brassy"
+      ],
+      "verts": 404,
+      "triangles": 748,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "4ba3fc9fc8caa91f070c5f6ca9d333980dc6218e4fcb6c4c65b72da230ea770a"
+}

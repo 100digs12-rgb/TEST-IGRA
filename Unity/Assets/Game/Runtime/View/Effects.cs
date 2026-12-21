@@ -25,7 +25,6 @@ namespace Abyss
         readonly List<Debris> debris=new List<Debris>();
         readonly Dictionary<int,Transform> contacts=new Dictionary<int, Transform>();
         Dice effects=new Dice(41278);
-        Light closeLight;
         Material contactMat;
         Texture2D penumbra;
         Mesh footPlane;
@@ -43,11 +42,17 @@ namespace Abyss
                     size*Random(.52f,1.3f),Random(.62f,1.17f)*lifetime,gravity,Random(.76f,2.4f));
         }
 
+        Brushwork stroke;
+        Plumes dust;
+        Figures cameos;
         partial void InitVisuals()
         {
+            LoadFire();
             sparks=new Flecks(environment.transform,art);
-            closeLight=Lamp(eye.transform,new Vector3(-.12f,.064f,.079f),"ffe6c2",.038f,.74f);
-            closeLight.enabled=false;
+            stroke=new Brushwork(environment.transform);
+            dust=new Plumes(environment.transform);
+            cameos=new Figures(environment.transform);
+            InitThreads();
             footPlane=new Mesh{name="Пятно опоры",
                 vertices=new[]{new Vector3(-1,0,-1),new Vector3(-1,0,1),new Vector3(1,0,1),new Vector3(1,0,-1)},
                 uv=new[]{new Vector2(0,0),new Vector2(0,1),new Vector2(1,1),new Vector2(1,0)},
@@ -159,8 +164,8 @@ namespace Abyss
         {
             var it=drop.item;
             if(it.kind==Kind.Toy)ToySmoke(drop.p.U(),app.Frame);
-            if(it.Staff && piece.crystal && Chance(1.7f+it.weapon.rarity*3,app.Frame))
-                sparks.Add(it.Cursed?"LED":"Rim"+it.weapon.rarity,piece.crystal.position+Scatter(.061f),Vector3.up*Random(.16f,.372f),.009f,.61f,-.34f,1.52f);
+            if(it.Staff && !it.Cursed && piece.crystal && Chance(1.7f+it.weapon.rarity*3,app.Frame))
+                sparks.Add("Rim"+it.weapon.rarity,piece.crystal.position+Scatter(.061f),Vector3.up*Random(.16f,.372f),.009f,.61f,-.34f,1.52f);
         }
         void Aura(Equipment gear,float dt,float scale)
         {
@@ -190,7 +195,6 @@ namespace Abyss
         }
         partial void EffectsFrame(float dt)
         {
-            closeLight.enabled=FirstPerson && me.Alive && !me.Seated;
             DebrisFrame(dt);
             motionShake=Max(0,motionShake-dt*1.72f);
             Aura(hands,dt,CameraScale);
@@ -208,28 +212,45 @@ namespace Abyss
                     var around=eye.transform.position+eye.transform.forward*Random(1.9f,5.3f)+Scatter(2.2f);
                     sparks.Add("Mist",around,new Vector3(.026f,-.115f,.035f),.006f,Random(2,5),0);
                 }
-                if(hearthTimer<=0)
+                if(hearthTimer<=0 && app.Config.particles>0 && (eye.transform.position-hearthPosition).sqrMagnitude<114)
                 {
-                    hearthTimer=.071f;
-                    var c=layout.At("Hearth",Random(-.6f,.6f),-.42f,.75f).U();
-                    sparks.Add("Glow",c,Vector3.up*Random(.41f,.84f),.013f,.95f,-.53f,2);
+                    hearthTimer=Random(.039f,.114f)/app.Config.particles;
+                    float x=Random(-.691f,.691f);
+                    var c=layout.At("Hearth",x,Random(-.549f,-.239f),Random(.531f,.844f)).U();
+                    float lift=Random(.572f,1.094f);
+                    var wind=new Vector3(.143f*Mathf.Sin(3.21f*elapsed)-.136f*x,lift,-.137f);
+                    sparks.Add(effects.Roll(3)==1?"Flame":"Glow",c,wind,Random(.009f,.023f),
+                        Random(.541f,.897f)-.184f*Mathf.Abs(x),-.183f,2.1f);
                 }
             }
+            DrawBeams();
+            grading.BeginMagic(app.Config.lighting);
+            if(!Factory)HomeGlow();
             MoreEffects(dt);
-            sparks.Tick(dt);
+            grading.EndMagic();
+            cameos.Draw();
+            stroke.Draw();
+            dust.Draw(eye,dt);
+            sparks.Tick(dt,eye.transform.position);
         }
         partial void MoreEffects(float dt);
         partial void ClearDynamic()
         {
-            sparks.Clear();debris.Clear();contacts.Clear();
-            closeLight.enabled=false;motionShake=0;
+            dust.Clear();stroke.Hide();cameos.Hide();sparks.Clear();debris.Clear();contacts.Clear();
+            threads?.Hide();BeamCount=0;
+            motionShake=0;
             ReturnFromCloset();
+            grading.BeginMagic(0);grading.EndMagic();
             ClearRoomEffects();
         }
         partial void ClearRoomEffects();
         partial void Release()
         {
+            DisposeFire();
+            threads?.Release();
+            left?.Release();right?.Release();
             sparks?.Dispose();
+            dust?.Dispose();stroke?.Dispose();cameos?.Dispose();
             if(contactMat)Object.Destroy(contactMat);
             if(penumbra)Object.Destroy(penumbra);
             if(footPlane)Object.Destroy(footPlane);

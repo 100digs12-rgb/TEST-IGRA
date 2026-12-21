@@ -56,6 +56,8 @@ namespace Abyss
                 if(frame==64)Warp(f.Start.p,0,9);
                 if(frame==79)Shot("Gate");
                 if(frame==80){Warp(f.Start.p+V.Forward*1,180,7);AimAt(f.Start.Rim(2,f.Start.Has(2)?4.537f:0,2.52f));}
+                if(frame==90){Config.matteMaterials=false;Stage.ApplyFinish();}
+                if(frame==91){Shot("Start-Gloss");Config.matteMaterials=true;Stage.ApplyFinish();}
                 if(frame==92)Shot("Start");
                 if(frame==93) {Warp(f.Start.p,180,5);injected.held=Buttons.Run;injected.forward=1;}
                 if(frame==102)Shot("Walk");
@@ -73,6 +75,16 @@ namespace Abyss
                     if(c.hall==Hall.Gallery)pos=c.p-V.Look(c.ClosedSide(c.design)*90)*4.5f;
                     if(c.hall==Hall.Entrance)pos=c.Rim(1,-2,0,1.85f);
                     if(c.hall==Hall.Toys)pos=c.p;
+                    if(c.hall is Hall.Workshop or Hall.Stockroom or Hall.Stitches or Hall.Boiler)
+                    {
+                        for(int turn=0;turn<16;turn++)
+                        {
+                            V candidate=c.p-V.Look(27+c.design*90+turn*22.5f)*4.37f;
+                            if(Sim.map.Blocked(candidate,2.55f,.5f) ||
+                                !Sim.map.Visible(candidate.WithY(2.23f),c.p.WithY(1.81f)))continue;
+                            pos=candidate;break;
+                        }
+                    }
                     Warp(pos,0,3.8f);
                     if(c.hall==Hall.Toys) AimAt(f.toy.WithY(1.34f));
                     else AimAt(c.p.WithY(1.83f));
@@ -80,6 +92,71 @@ namespace Abyss
                 if(c.hall==Hall.Toys && frame>=18 && frame<67)samples.Add(interval);
                 int snap=c.hall==Hall.Toys?68:9;
                 if(frame==snap){Stats("Toys");Shot($"Room-{n:00}-{c.hall}");}
+                if(f.ThroughGallery(c))
+                {
+                    int s=c.ClosedSide(c.design);
+                    V Deck(float x,float y,float z)=>c.Rim(s,x,Architect.DeckHeight+y,GalleryLayout.Inset-z);
+                    if(frame==11){Warp(c.Rim(s,-2.116f,0,4.087f),0);AimAt(Deck(0,1.139f,-.41f));}
+                    if(frame==22)Shot("ControlBooth");
+                    if(frame==23){Warp(Deck(-1.102f,0,-.441f),0);AimAt(Deck(.107f,1.171f,.734f));}
+                    if(frame==34)Shot("CuttingPatterns");
+                    if(frame==35){Warp(Deck(-.146f,0,-.153f),0);AimAt(c.Local(s,.11f,1.242f,-3.318f));}
+                    if(frame==46)Shot("ThroughWindow");
+                    if(frame==47){Warp(c.Local(s,2.369f,0,-1.23f),0);AimAt(c.Local(s,3.575f,1.251f,-3.024f));}
+                    if(frame==62)Shot("Sewing");
+                    if(frame==63){Warp(c.Local(s,4.492f,0,-1.791f),0);AimAt(c.Local(s,4.119f,1.044f,-3.01f));}
+                    if(frame==79)Shot("Needle");
+                    if(frame==80){Warp(c.Local(s,-4.961f,0,-1.354f),0);AimAt(c.Local(s,-3.466f,.896f,-3.017f));}
+                    if(frame==94)Shot("Conveyor");
+                    if(frame==95){Warp(c.Local(s,-3.234f,0,-1.898f),0);AimAt(c.Local(s,-3.657f,1.1f,-2.959f));}
+                    if(frame==126)Shot("Unfinished");
+                    if(frame==127){Warp(c.Local(s,-4.27f,0,-4.845f),0);AimAt(c.Local(s,-5.7f,1.712f,-6.84f));age=0;}
+                    if(frame<=127)return;
+                    if(stepIndex==0 && age>=.928f){Shot("Boiler");stepIndex++;}
+                    if(stepIndex==1 && age>=1.49f)
+                    {
+                        Warp(c.Local(s,4.545f,0,-4.821f),0);AimAt(c.Local(s,5.7f,1.311f,-6.84f));
+                        age=0;stepIndex++;
+                    }
+                    if(stepIndex==2 && age>=.376f){Shot("Casting");stepIndex++;}
+                    if(stepIndex==3 && age>=.703f){Shot("ForgePress");stepIndex++;}
+                    if(stepIndex<4 || age<1.39f)return;
+                }
+                if(c==f.cells.FirstOrDefault(q=>q.hall==Hall.Boiler))
+                {
+                    if(frame==11)
+                    {
+                        var pipe=Architect.Structure(f).First(b=>b.cell==c.index && b.style==BuildPart.Tubes);
+                        Warp(pipe.Bottom-V.Look(pipe.angle)*2.65f,0);AimAt(pipe.Bottom+V.Up*1.25f); age=0;
+                    }
+                    if(frame<=11 || age<1.067f)return;
+                    Shot("Pipe");
+                }
+                if(c==f.cells.First(o=>o.hall==Hall.Gallery && !f.ThroughGallery(o)))
+                {
+                    int s=c.ClosedSide(c.design);
+                    void Silhouette(float d){Warp(c.Rim(s,-6.368f,0,d),0);AimAt(c.Rim(s,-6.368f,1.62f,.163f));}
+                    if(frame==11)Silhouette(6.432f);
+                    if(frame==23)Shot("Silhouette");
+                    if(frame==24){Silhouette(4.167f);age=0;}
+                    if(frame>24 && age>.225f && stepIndex==0){Shot("PrickEar");stepIndex++;}
+                    if(frame>24 && age>1)Shot("EmptyWall");
+                    else return;
+                }
+                if(f.SortingGallery(c))
+                {
+                    int s=c.ClosedSide(c.design);
+                    V Aisle(float x,float h,float z)=>c.Local(s,x,h,z);
+                    if(frame==11){Warp(Aisle(-.713f,0,2.83f),0);AimAt(Aisle(-1.455f,1.18f,6.85f));}
+                    if(frame==24)Shot("Racks");
+                    if(frame==25){Warp(Aisle(-5.08f,0,.415f),0);AimAt(Aisle(-5.08f,3.027f,6.69f));}
+                    if(frame==39)Shot("FirstFlight");
+                    if(frame==40){Warp(Aisle(-5.08f,Architect.DeckHeight,7.46f),0);AimAt(Aisle(4.812f,3.719f,6.693f));}
+                    if(frame==56)Shot("Crossing");
+                    if(frame==57){Warp(Aisle(5.08f,Architect.DeckHeight,7.46f),0);AimAt(Aisle(5.081f,.667f,1.64f));}
+                    if(frame==66)Shot("ReturnFlight");
+                    if(frame<=66)return;
+                }
                 if(frame>snap)Phase();
                 return;
             }

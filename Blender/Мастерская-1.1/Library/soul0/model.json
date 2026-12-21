@@ -1,0 +1,115 @@
+{
+  "name": "soul0",
+  "sheet": "Душа-игрока.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 738,
+  "triangles": 2676,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "soul0",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "soul0.Geo",
+      "type": "MESH",
+      "parent": "soul0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.14196,
+          -0.14196,
+          -0.143
+        ],
+        [
+          0.14196,
+          0.14196,
+          0.143
+        ]
+      ],
+      "materials": [
+        "Base.SoulGlass",
+        "Base.Frost"
+      ],
+      "verts": 434,
+      "triangles": 840,
+      "groups": []
+    },
+    {
+      "name": "soul0.Heart",
+      "type": "EMPTY",
+      "parent": "soul0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "soul0.Heart.Geo",
+      "type": "MESH",
+      "parent": "soul0.Heart",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.08539,
+          -0.08977,
+          -0.12065
+        ],
+        [
+          0.08592,
+          0.04248,
+          0.12012
+        ]
+      ],
+      "materials": [
+        "Base.Sky",
+        "Base.Star",
+        "Base.Cobalt"
+      ],
+      "verts": 946,
+      "triangles": 1836,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "585f5528de046c02ec499c92c0ad01978c0c8e51c2496f12a350f5419ad3d456"
+}

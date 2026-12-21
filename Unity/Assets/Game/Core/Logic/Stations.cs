@@ -13,9 +13,9 @@ namespace Abyss.Core
                 ActionId.Closet=>Layout.At("Closet",0,-.52f,1.44f),
                 ActionId.Resurrect=>Layout.At("Arcade",0,-.49f,1.21f),
                 ActionId.Arsenal=>Layout.At("Chest",0,-.59f,.646f),
-                ActionId.Forge=>Layout.At("Forge",.69f,-.2f,1.345f),
-                ActionId.Press or ActionId.TakePress=>Layout.At("Large",0,-.076f,.513f),
-                ActionId.Lever=>Layout.At("Large",1.19f,-.159f,1.381f),
+                ActionId.Forge=>Layout.At("Forge",.191f,-.371f,1.126f),
+                ActionId.Press or ActionId.TakePress=>Layout.At("Large",0,-.042f,Layout.Press.Bed+.106f),
+                ActionId.Lever=>Layout.Press.Handle(Layout),
                 ActionId.Bottle=>Layout.At("Vials",Layout.vials_x[j],-.089f,1.235f),
                 ActionId.Relic=>Layout.At("Vials",Layout.relic_x,-.089f,1.234f),
                 ActionId.Radio=>Layout.At("Vials",-.31f,.281f,1.712f),
@@ -77,13 +77,16 @@ namespace Abyss.Core
                     f.Test(ActionId.Charms,j,StationPoint(ActionId.Charms,j),.35f,"Relics",-.23f,other:"Forge");
                 if(Store.press!=null)
                 {
-                    for(int j=0;j<3;j++)
-                        f.Test(ActionId.Lever,0,StationPoint(ActionId.Lever)-V.Up*(j*.28f),.254f,"Large",-.05f,
+                    for(int j=-1;j<=1;j++)
+                        f.Test(ActionId.Lever,0,Layout.Press.Handle(Layout,0,j),.221f,"Large",-.05f,
+                            blocked:state.press.Used,other:"Bench");
+                    f.Test(ActionId.Lever,0,V.Lerp(StationPoint(ActionId.Lever),
+                        Layout.At("Large",Layout.Press.X,Layout.Press.Z,Layout.Press.Height),.56f),.194f,"Large",-.05f,
                             blocked:state.press.Used,other:"Bench");
                 }
                 var press=Store.press==null?ActionId.Press:ActionId.TakePress;
-                for(int j=-1;j<=1;j++)
-                    f.Test(press,0,StationPoint(press)+V.Forward*(j*.505f),Store.press==null?.543f:.348f,"Large",
+                for(int j=-3;j<=3;j++)
+                    f.Test(press,0,StationPoint(press)+V.Forward*(j*.36f),Store.press==null?.464f:.307f,"Large",
                         blocked:state.press.Used,other:"Bench");
             }
         }
@@ -180,7 +183,7 @@ namespace Abyss.Core
             state.smith=new Machine{operatorId=p.Id,weaponId=id,chance=Odds(),quote=cost};
             p.record.seals-=cost;
             p.Begin(Pose.Hammer,Seconds("forge"),0,weapon);
-            Stance(p,Layout.At("Forge",.627f,-1.082f));
+            Stance(p,Layout.At("Forge",.079f,-1.106f));
             Close(p);Cue("forge",StationPoint(ActionId.Forge),p);
             Mark();
         }
@@ -230,14 +233,14 @@ namespace Abyss.Core
             if(t.key==ActionId.TakePress)
             {
                 if(!p.Bag.Add(Store.press,StackSize)){Refuse(p,"Инвентарь заполнен");return;}
-                p.from=t.center;p.Begin(Pose.Catch,rules.test.pickupSeconds,0,Store.press);
+                p.from=StationPoint(ActionId.TakePress);p.Begin(Pose.Catch,rules.test.pickupSeconds,-1,Store.press);
                 Store.press=null;state.press=new Machine();
                 Cue("pickup",t.center,p);Mark();return;
             }
             if(t.key!=ActionId.Lever)return;
             state.press=new Machine{operatorId=p.Id,weaponId=Store.press.id,quote=Salvage(Store.press)};
             p.Begin(Pose.Press,Seconds("Large"));
-            Stance(p,Layout.At("Large",1.074f,-1.174f).WithY(Layout.lower));
+            Stance(p,Layout.At("Large",Layout.Press.X,Layout.Press.Stance).WithY(Layout.lower));
             Cue("lever",t.center,p);Mark();
         }
         void Stance(PlayerState p,V position)
@@ -259,7 +262,7 @@ namespace Abyss.Core
                 var at=StationPoint(ActionId.Press);
                 Cue("crush",at,p,Store.press.weapon.rarity);
                 Store.press=null;Coins(job.quote,p);
-                Cue("coins",Layout.At("Large",0,-.57f,.226f),p,job.quote);
+                Cue("coins",Layout.At("Large",0,-.506f,.112f),p,job.quote);
             }
             if(job.time+.00002f>=Seconds("Large")+Seconds("return_press"))
             {
@@ -300,7 +303,7 @@ namespace Abyss.Core
                 case Pose.Press:
                 case Pose.Hammer:
                     if(p.from.Equals(p.destination) || !p.grounded)break;
-                    V goal=V.Lerp(p.from,p.destination,V.Smooth(p.poseTime/(p.pose==Pose.Press?.468f:.733f)));
+                    V goal=V.Lerp(p.from,p.destination,V.Smooth(p.poseTime/(p.pose==Pose.Press?.177f:.342f)));
                     V next=map.Slide(p.p,(goal-p.p).Flat,Height(p),Radius);
                     if(FreePosition(next,p.Id))p.p=next;
                     break;

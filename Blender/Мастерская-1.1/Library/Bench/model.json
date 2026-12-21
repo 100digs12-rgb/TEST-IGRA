@@ -1,0 +1,72 @@
+{
+  "name": "Bench",
+  "sheet": "База-обзор/08-Верстак.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 1960,
+  "triangles": 4972,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Bench",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Bench.Geo",
+      "type": "MESH",
+      "parent": "Bench",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.5,
+          -0.87976,
+          0.0
+        ],
+        [
+          2.5,
+          0.87976,
+          0.686
+        ]
+      ],
+      "materials": [
+        "Base.SmithTusk",
+        "Base.SmithJoint",
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithBand",
+        "Base.SmithSteel",
+        "Base.SmithIron",
+        "Base.SmithPlank",
+        "Base.SmithOak",
+        "Base.SmithBead"
+      ],
+      "verts": 2632,
+      "triangles": 4972,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "6ead9a62ae3a331f3c0683743b15e35955eb11b5ba9aa58900a10d52f629edb2"
+}

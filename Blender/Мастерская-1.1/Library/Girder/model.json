@@ -1,0 +1,69 @@
+{
+  "name": "Girder",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 1488,
+  "triangles": 1124,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Girder",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Girder.Geo",
+      "type": "MESH",
+      "parent": "Girder",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.319,
+          -0.35961,
+          0.0005
+        ],
+        [
+          0.319,
+          0.264,
+          6.7
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Patina",
+        "Base.Glaze",
+        "Base.Soot",
+        "Base.Stripe"
+      ],
+      "verts": 640,
+      "triangles": 1124,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "232397d0c14e1ed42a894b70babfcd37f99dbeebac3534cec1dfbf5e5136c39b"
+}

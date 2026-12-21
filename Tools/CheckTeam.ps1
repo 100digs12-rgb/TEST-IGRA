@@ -6,7 +6,7 @@ param(
     [switch]$Headless
 )
 $ErrorActionPreference='Stop'
-if ($Tag -eq 'Test-1.0') { throw 'Тест работает только в контрольной сборке' }
+if ($Tag -in 'Test-1.0','Test-1.1','Test-1.1-Preview') { throw 'Тест работает только в контрольной сборке' }
 if ($Players -gt 2) { $Headless=$true }
 $root=Split-Path -Parent $PSScriptRoot
 $folder=Join-Path $root "Builds\Windows\$Tag"

@@ -3,7 +3,7 @@ param(
     [ValidateSet('Inspect','Prepare','Build','EditMode','PlayMode','Compile','CheckArt')]
     [string]$Task = 'Build',
     [string]$Editor = 'C:\Program Files\Unity\Hub\Editor\6000.3.17f1\Editor\Unity.exe',
-    [ValidatePattern('^[a-zA-Z0-9._-]{1,36}$')][string]$Tag = 'Test-1.0',
+    [ValidatePattern('^[a-zA-Z0-9._-]{1,36}$')][string]$Tag = 'Test-1.1',
     [switch]$Graphics
 )
 $ErrorActionPreference = 'Stop'
@@ -31,6 +31,8 @@ if (Test-Path -LiteralPath $log) {
     Select-String -LiteralPath $log -Pattern 'error CS|ABYSS |Aborting|Build completed|: error |Exception:|Tests completed' |
         Select-Object -Last 25 | ForEach-Object { $_.Line }
     Get-Content -LiteralPath $log -Tail 4
+    $shaderFault=Select-String -LiteralPath $log -Pattern '^Shader error in ' | Select-Object -First 1
+    if ($shaderFault) { throw $shaderFault.Line }
 }
 if ($Task -in 'EditMode','PlayMode') {
     if (!(Test-Path -LiteralPath $xml) -or (Get-Item -LiteralPath $xml).LastWriteTimeUtc -lt $began) {

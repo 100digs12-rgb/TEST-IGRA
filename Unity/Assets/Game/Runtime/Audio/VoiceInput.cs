@@ -16,7 +16,26 @@ namespace Abyss
         int readPoint,perFrame;
         float[] raw;
         readonly float[] mono=new float[Speech.Samples];
-        float meter;
+        float meter,demoSpeech;
+        internal bool VoicePreview=>DeveloperProfile && Sim?.Testing==true && demoSpeech>0;
+        Vector2 localSpeech;
+        double sampled;
+        internal Vector2 Articulation(int id,float dt)
+        {
+            if(id!=LocalId)return speakers.TryGetValue(id,out var ear)?ear.Shape:Vector2.zero;
+            if(VoicePreview)
+            {
+                float t=demoSpeech;
+                return new Vector2(Mathf.Max(0,.35f+.44f*Mathf.Sin(21*t)+.21f*Mathf.Sin(7*t)),
+                    .5f+.5f*Mathf.Sin(9*t));
+            }
+            return sending && Now-sampled<.09?localSpeech:Vector2.zero;
+        }
+        internal Vector2 MouthShape(float[] samples,float rms)
+        {
+            float open=Mathf.Sqrt(VoicePower(Mathf.Max(0,rms-.0035f)));
+            return open>0?new Vector2(open,Speech.Roundness(samples)):Vector2.zero;
+        }
         bool sending,usingRadio;
         bool Testing=>checkEnds>Now;
         void ListMicrophones()
@@ -70,7 +89,7 @@ namespace Abyss
                 return;
             }
             if(checkEnds>0 && !Testing)EndMicrophoneCheck();
-            bool can=CanPlay && Me.Alive && !World.lift.Locked && (Serving || IsClient) && World.Online()>1;
+            bool can=CanPlay && Me.Alive && !World.lift.LockMovement;
             bool portable=can && Sim.Run.radio && Input.Held(17);
             bool press=can && (portable || Input.Held(18));
             if(!press && !Testing)
@@ -100,7 +119,11 @@ namespace Abyss
                     count-=perFrame;
                     float rms=Speech.Downmix(raw,capture.channels,mono);
                     meter=Mathf.Max(meter*.87f,VoicePower(rms));
-                    if(sending)SendSpeech(mono,usingRadio,rms);
+                    if(sending)
+                    {
+                        localSpeech=MouthShape(mono,rms);sampled=Now;
+                        if(World.Online()>1)SendSpeech(mono,usingRadio,rms);
+                    }
                 }
             }
             catch(Exception){MicrophoneProblem();}
@@ -136,7 +159,7 @@ namespace Abyss
         }
         void VoiceIndicators()
         {
-            if(IsMenu || Me==null || Paused || Me.panel!=Panel.None || World.Online()<2 || !Ready)return;
+            if(IsMenu || Me==null || Paused || Me.panel!=Panel.None || !Ready)return;
             float y=102;
             if(sending)
             {

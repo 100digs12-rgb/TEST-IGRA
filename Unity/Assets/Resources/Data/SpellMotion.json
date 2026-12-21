@@ -1,0 +1,12 @@
+{
+  "ice": { "burst_s": 1.51667, "front_s": 0.4, "hold_s": 0.967, "height_m": 0.924, "rays": 6, "hue": "22bfff", "detail": "aff5ff" },
+  "venom": { "burst_s": 1.46667, "front_s": 0.2833, "hold_s": 0.46, "height_m": 0.79, "rays": 8, "hue": "93e508", "detail": "f0ff52" },
+  "rift": { "burst_s": 0.85, "front_s": 0.104, "hold_s": 0.174, "height_m": 0.64, "rays": 7, "hue": "ff871a", "detail": "52acff" },
+  "life": { "burst_s": 0.64, "front_s": 0.225, "hold_s": 0.37, "height_m": 0.32, "rays": 7, "hue": "27ffbf", "detail": "ffc642" },
+  "coal": { "burst_s": 0.5, "front_s": 0.175, "hold_s": 0.22, "height_m": 0.13, "rays": 10, "hue": "ff4211", "detail": "ffbc2d" },
+  "shotFade_s": 0.365,
+  "thread_s": 0.157,
+  "threadBurst_s": 0.224,
+  "spiritTrail_s": 0.258,
+  "radiusLimit_m": 4.65
+}

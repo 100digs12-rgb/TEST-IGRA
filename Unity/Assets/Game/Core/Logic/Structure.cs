@@ -1,11 +1,12 @@
 using System;
 using System.Collections.Generic;
 using static System.MathF;
+using static Abyss.Core.GalleryLayout;
 
 namespace Abyss.Core
 {
     public enum BuildPart : byte { Floor, Roof, Wall, Beam, Arch, Tubes, Machine, Belt, Pile, Crates, Boiler,
-        Sewing, Stand, Arcade, Balcony, Ramp, Collapse }
+        Sewing, Stand, Arcade, Balcony, Ramp, Collapse, Bridge, SortingLoft, StockRack, BurlapRack }
     public readonly struct Block
     {
         public readonly BuildPart style;
@@ -57,11 +58,56 @@ namespace Abyss.Core
                 if(c.hall==Hall.Gallery)
                 {
                     int s=c.ClosedSide(c.design);
-                    V low=c.Rim(s,-4.75f,0,1.72f);
-                    V high=c.Rim(s,1.15f,DeckHeight,1.72f);
-                    yield return new Block(BuildPart.Ramp,index,.5f*(low+high),new V(5.9f,DeckHeight,2.46f),s*90);
-                    yield return new Block(BuildPart.Balcony,index,c.Rim(s,3.98f,DeckHeight*.5f,1.72f),
-                        new V(5.66f,DeckHeight,2.46f),s*90);
+                    bool through=plan.ThroughGallery(c);
+                    float lip=through?-Span*.5f:1.15f;
+                    var stairs=new V(Run,DeckHeight,Width);
+                    bool stock=plan.SortingGallery(c);
+                    if(stock)
+                    {
+                        // Both flights face into the room. A broad return above
+                        // the thread racks leaves the straight routes to every door open.
+                        for(int sign=-1;sign<=1;sign+=2)
+                            yield return new Block(BuildPart.Ramp,index,
+                                c.Rim(s,sign*Aisle,DeckHeight*.5f,Inset+(Width+ShortRun)*.5f),
+                                new V(ShortRun,DeckHeight,Width),((s+3)&3)*90);
+                        yield return new Block(BuildPart.SortingLoft,index,c.Rim(s,0,DeckHeight*.5f,Inset),
+                            new V(StoreSpan,DeckHeight,Width),s*90);
+                    }
+                    else yield return new Block(BuildPart.Ramp,index,c.Rim(s,lip-Run*.5f,DeckHeight*.5f,Inset),stairs,s*90);
+                    if(through)
+                    {
+                        yield return new Block(BuildPart.Bridge,index,c.Rim(s,0,DeckHeight*.5f,Inset),
+                            new V(Span,DeckHeight,Width),s*90);
+                        yield return new Block(BuildPart.Ramp,index,c.Rim(s,-lip+Run*.5f,DeckHeight*.5f,Inset),stairs,s*90+180);
+                    }
+                    else if(!stock)yield return new Block(BuildPart.Balcony,index,c.Rim(s,3.98f,DeckHeight*.5f,Inset),
+                        new V(5.66f,DeckHeight,Width),s*90);
+                    // Opposite production line, with two clear approaches to the stairs.
+                    for(int sign=-1;sign<=1;sign+=2)
+                    {
+                        yield return new Block(sign<0?BuildPart.Boiler:BuildPart.Machine,index,
+                            c.Local(s,sign*5.7f,sign<0?1.58f:1.365f,-6.84f),new V(2.41f,sign<0?3.16f:2.73f,1.96f),s*90+180);
+                        yield return new Block(sign<0?BuildPart.Belt:BuildPart.Sewing,index,
+                            c.Local(s,sign*3.64f,sign<0?.725f:.94f,-3.15f),new V(sign<0?3.15f:2.41f,sign<0?1.45f:1.88f,1.96f),s*90+180);
+                        if(!stock)yield return new Block(BuildPart.Crates,index,c.Local(s,sign*3.48f,.855f,3.47f),
+                            new V(2.41f,1.71f,1.96f),s*90);
+                    }
+                }
+                // Offset islands leave the two axes between doors clear. The narrow
+                // end faces the corridor, so players can circle the line on either side.
+                if(c.hall is Hall.Workshop or Hall.Stockroom or Hall.Boiler or Hall.Stitches)
+                {
+                    for(int k=0;k<2;k++)
+                    {
+                        int s=(c.design+k*2)&3;
+                        if(c.Side(s)<6.65f)continue;
+                        var type=c.hall switch { Hall.Boiler=>BuildPart.Tubes, Hall.Stitches=>BuildPart.Sewing,
+                            Hall.Workshop=>BuildPart.Belt, _=>k==0?BuildPart.Crates:BuildPart.Machine };
+                        float h=type switch { BuildPart.Sewing=>1.88f,BuildPart.Tubes=>2.54f,
+                            BuildPart.Belt=>1.45f,BuildPart.Crates=>1.71f,_=>2.73f };
+                        yield return new Block(type,index,c.Local(s,2.76f,h*.5f,2.46f),
+                            new V(type==BuildPart.Belt?3.15f:2.41f,h,1.96f),s*90);
+                    }
                 }
                 // Long walls get the production line of this room. Keep open corners for short-cuts
                 // and leave the approach to the lift, medical cabinet, objective and stairs clear.
@@ -72,7 +118,10 @@ namespace Abyss.Core
                     var item=c.hall switch {
                         Hall.Boiler=>BuildPart.Tubes, Hall.Workshop=>BuildPart.Belt,
                         Hall.Stitches=>BuildPart.Sewing, _=>BuildPart.Crates };
-                    float h=item==BuildPart.Sewing?1.88f:item==BuildPart.Tubes?2.54f:1.55f;
+                    if(c.hall==Hall.Stockroom)item=(c.design+s)%2==0?BuildPart.StockRack:BuildPart.BurlapRack;
+                    if(c.hall==Hall.Stitches && s!=c.ClosedSide(c.design))item=BuildPart.StockRack;
+                    float h=item switch {BuildPart.Sewing=>1.88f,BuildPart.Tubes=>2.54f,
+                        BuildPart.StockRack or BuildPart.BurlapRack=>2.18f,_=>1.71f};
                     yield return new Block(item,index,c.Rim(s,0,h*.5f,1.357f),
                         new V(item==BuildPart.Belt?3.15f:2.41f,h,1.927f),s*90);
                 }
@@ -135,25 +184,71 @@ namespace Abyss.Core
                     {
                         V pt=V.Lerp(b.c-rise,b.c+rise,(i+.5f)/8);
                         for(int s=-1;s<=1;s+=2)
-                            space.Add("Rail",pt+new V(0,.517f,s*1.196f).Turn(b.angle),new V(.746f,1.43f,.106f),b.angle);
+                            space.Add("Rail",pt+new V(0,.517f,s*1.196f).Turn(b.angle),new V(b.size.x/8+.0085f,1.43f,.106f),b.angle);
                     }
                     continue;
                 }
-                if(b.style==BuildPart.Balcony)
+                if(b.style==BuildPart.SortingLoft)
                 {
+                    SortingLoft(space,b);
+                    continue;
+                }
+                if(b.style==BuildPart.Balcony || b.style==BuildPart.Bridge)
+                {
+                    bool bridge=b.style==BuildPart.Bridge;
                     var dir=V.Right.Turn(b.angle);
                     var top=b.c+.5f*b.size.y*V.Up;
                     space.AddRamp(top-.5f*b.size.x*dir,top+.5f*b.size.x*dir,b.size.z);
                     // The terrain provides the step at the lip. Recess the solid so wide bodies can crest the ramp.
-                    space.Add(b.id,b.c+.325f*dir,new V(b.size.x-.65f,b.size.y,b.size.z),b.angle,true);
-                    for(int s=-1;s<=1;s+=2)
-                        space.Add("Rail",top+new V(0,.59f,s*1.196f).Turn(b.angle),new V(5.71f,1.18f,.106f),b.angle);
-                    space.Add("Rail",top+new V(2.83f,.59f,0).Turn(b.angle),new V(.078f,1.18f,2.4f),b.angle);
+                    space.Add(b.id,bridge?b.c:b.c+.325f*dir,new V(b.size.x-(bridge?1.3f:.65f),b.size.y,b.size.z),b.angle,true);
+                    if(bridge)Booth(space,b,top);
+                    else
+                    {
+                        for(int s=-1;s<=1;s+=2)
+                            space.Add("Rail",top+new V(0,.59f,s*1.196f).Turn(b.angle),new V(b.size.x+.05f,1.18f,.106f),b.angle);
+                        space.Add("Rail",top+new V(2.83f,.59f,0).Turn(b.angle),new V(.078f,1.18f,2.4f),b.angle);
+                    }
                     continue;
                 }
                 space.Add(b.id,b.c,b.size,b.angle,b.style==BuildPart.Balcony);
             }
             return space;
+        }
+
+        static void SortingLoft(Space space,Block deck)
+        {
+            V top=deck.c+V.Up*(DeckHeight*.5f);
+            V Local(float x,float h,float z)=>top+new V(x,h,z).Turn(deck.angle);
+            float edge=StoreSpan*.5f;
+            float middle=StoreSpan-2*Width;
+            space.AddRamp(Local(-edge,0,0),Local(edge,0,0),Width);
+            space.Add(deck.id,Local(0,-DeckHeight*.5f,.325f),new V(StoreSpan,DeckHeight,Width-.65f),deck.angle,true);
+            space.Add(deck.id,Local(0,-DeckHeight*.5f,-.89f),new V(middle,DeckHeight,.667f),deck.angle,true);
+            space.Add("Rail",Local(0,.59f,1.196f),new V(StoreSpan,1.18f,.106f),deck.angle);
+            space.Add("Rail",Local(0,.59f,-1.196f),new V(middle,1.18f,.106f),deck.angle);
+            for(int s=-1;s<=1;s+=2)
+                space.Add("Rail",Local(s*(edge-.036f),.59f,0),new V(.106f,1.18f,Width),deck.angle);
+        }
+
+        // Open panes face the production line. The sill, window bars, lintels
+        // and desk stop projectiles. Centre line clears a full-size clockwork toy.
+        static void Booth(Space space,Block bridge,V top)
+        {
+            void Part(float x,float y,float z,float w,float h,float depth)=>
+                space.Add("Booth",top+new V(x,y,z).Turn(bridge.angle),new V(w,h,depth),bridge.angle);
+            Part(0,.415f,-1.164f,Span,.83f,.151f);
+            Part(0,2.109f,-1.17f,Span,.064f,.078f);
+            Part(0,2.53f,-1.17f,Span,.216f,.141f);
+            Part(0,1.319f,1.154f,Span,2.638f,.143f);
+            Part(.197f,.417f,.853f,1.964f,.834f,.512f);
+            Part(-1.031f,.235f,.82f,.399f,.47f,.371f);
+            Part(0,2.761f,0,3.046f,.276f,2.65f);
+            for(int s=-1;s<=1;s+=2)
+            {
+                Part(.719f*s,1.622f,-1.174f,.066f,1.704f,.093f);
+                Part(1.33f*s,1.32f,-1.031f,.154f,2.64f,.409f);
+                Part(1.33f*s,1.32f,1.012f,.154f,2.64f,.423f);
+            }
         }
 
         public static bool ClearLane(Space space,V a,V b,float radius=.56f,float height=2.55f)
@@ -196,14 +291,18 @@ namespace Abyss.Core
                     !ClearLane(space,f.cells[l.a].p,f.cells[l.b].p))return false;
             }
             reason="Верхняя площадка";
-            for(int i=0;i<space.Ramps.Count;i+=2)
+            for(int i=0;i<space.Ramps.Count;i++)
             {
-                var ramp=space.Ramps[i];var loft=space.Ramps[i+1];
+                var ramp=space.Ramps[i];
+                if(ramp.start.y==ramp.end.y)continue;
                 var start=ramp.start-ramp.dir*.73f;
                 var middle=f.cells[f.Index(start)].p;
                 V approach=middle+ramp.dir*V.Dot(start-middle,ramp.dir);
                 if(!ClearLane(space,middle,approach) || !ClearLane(space,approach,start))return false;
-                var landing=loft.end-loft.dir*.77f;
+                var room=f.cells[f.Index(start)];
+                bool bridge=f.ThroughGallery(room),stock=f.SortingGallery(room);
+                var landing=ramp.end+ramp.dir*(bridge?Span*.5f:stock?Width*.5f:4.89f);
+                if(stock && !ClearLane(space,landing,room.Rim(room.ClosedSide(room.design),0,DeckHeight,Inset)))return false;
                 var end=space.Slide(start,landing-start,2.55f,.56f);
                 if(V.Distance(end,landing)>.15f) {reason+=" ↑ "+end+" к "+landing;return false;}
                 var foot=space.Slide(end,start-end,2.55f,.56f);

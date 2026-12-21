@@ -97,7 +97,7 @@ namespace Abyss.Core
             f.Stacks.hall=Hall.Toys;f.Stacks.w=8.5f;f.Stacks.d=8.45f;
             var ordinary=Enumerable.Range(0,n).Where(i=>i!=f.entrance && i!=f.chamber && i!=f.toys).ToList();
             random.Shuffle(ordinary);
-            int decks=side>=4?2:1;
+            int decks=GalleryLayout.Count(side);
             var kinds=new[]{Hall.Stitches,Hall.Stockroom,Hall.Boiler,Hall.Workshop,Hall.Stockroom,Hall.Stitches,Hall.Workshop};
             int next=0;
             foreach(int i in ordinary)
@@ -105,7 +105,7 @@ namespace Abyss.Core
                 var c=f.cells[i];
                 if(decks>0 && c.Degree()<4)
                 {
-                    c.hall=Hall.Gallery;c.w=8.64f;c.d=8.42f;decks--;
+                    c.hall=Hall.Gallery;c.w=c.d=9.18f;decks--;
                 }
                 else c.hall=kinds[next++%kinds.Length];
                 c.dark=random.Percent(57) || c.hall==Hall.Stockroom || c.hall==Hall.Boiler;

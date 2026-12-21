@@ -16,6 +16,13 @@ namespace Abyss
             if(chapter==0)
             {
                 if(frame<16)return;
+                if(frame==16)Warp(Rules.layout.At("Lift",0,.89f),0,-13);
+                if(frame==40)
+                {
+                    Require(Stage.Reflecting && Stage.TestActor(LocalId).activeInHierarchy,"Собственное отражение");
+                    Shot("Mirror");
+                }
+                if(frame<46)return;
                 for(int i=1;i<=3;i++)
                 {
                     friend=Sim.Join(new Profile{id="seeker"+i,alias="Пассажир "+i});
@@ -74,6 +81,11 @@ namespace Abyss
                     break;
                 case Passage.Pull:
                     if(frame==1)for(int i=1;i<=3;i++)Sim.Players[i].handType=i;
+                    if(lift.Fraction>.34f && lift.Fraction<.75f)
+                    {
+                        var hands=Stage.GripTest();
+                        Require(hands.count==3 && hands.span<.165f,"Три захвата игрока "+hands.count+" / "+hands.span);
+                    }
                     Frames("Ghosts",.08f,.23f,.31f,.447f,.61f,.783f,.917f,1.016f);
                     break;
                 case Passage.Closing:
@@ -81,7 +93,11 @@ namespace Abyss
                     Frames(part+"-Close",.27f,.47f,.756f);
                     break;
                 case Passage.Travel:
-                    injected.yaw=180;injected.pitch=8;
+                    bool glass=chapter==2 && age>1.45f && age<3;
+                    injected.yaw=glass?0:180;injected.pitch=glass?-12:16;
+                    injected.strafe=age<.32f?.52f:0;
+                    injected.held=age>.55f && age<1.17f?Buttons.Crouch:0;
+                    Require(Rules.layout.InCabin(Me.p),"Границы кабины");
                     foreach(var q in World.players)
                         if(q.Id!=LocalId)Sim.ReportLoaded(q.Id,World.levelSerial,Mathf.Clamp01(age*.416f));
                     Frames(part+"-Move",.173f,.749f,1.205f,1.86f,2.65f,3.54f);
@@ -92,6 +108,7 @@ namespace Abyss
             }
         }
 
+        int simultaneousReturns;
         void RescueCheck()
         {
             if(IsMenu){if(frame==15)NewQA(2,841);return;}
@@ -115,8 +132,11 @@ namespace Abyss
                     Shot("Ready");Require(Sim.Aim(Me)?.key==ActionId.Resurrect,"Аппарат");
                     injected.down=Buttons.Interact;age=0;
                 }
+                var state=Stage.RecallState();
+                Require(!state.duplicate,"Одна видимая душа, без двойника в руках");
+                if(state.socket)Require(state.distance<.002f,"Центр гнезда лотка");
                 if(frame>11)Frames("Insert",.08f,.29f,.42f,.559f,.775f);
-                if(age>1.16f){Require(World.tray!=null && !World.arcade.Used,"Душа в аппарате");Next();}
+                if(age>1.16f){Require(World.tray!=null && !World.arcade.Used && state.socket,"Душа в аппарате");Next();}
                 return;
             }
             if(chapter==2)
@@ -132,8 +152,20 @@ namespace Abyss
             }
             if(chapter==3)
             {
+                if(Sim.Lift.stage==Passage.Recall && Sim.Lift.Fraction>.49f && Sim.Lift.Fraction<.81f)
+                {
+                    var hands=Stage.GripTest();
+                    Require(hands.count==2 && hands.span<.165f,"Обхват двух душ "+hands.count+" / "+hands.span);
+                }
+                simultaneousReturns=Mathf.Max(simultaneousReturns,Stage.RecallState().flying);
                 Frames("Recall",.363f,.87f,1.44f,2.04f,2.575f,3.094f);
-                if(age>3.32f){Require(friend.record.hp==1 && Me.record.hp==1,"Автовоскрешение");Done();}
+                if(age>3.87f)
+                {
+                    Require(friend.record.hp==1 && Me.record.hp==1,"Автовоскрешение");
+                    Debug.Log("ABYSS simultaneous soul returns "+simultaneousReturns);
+                    Require(simultaneousReturns==2,"Две души летят одновременно");
+                    Done();
+                }
             }
         }
     }

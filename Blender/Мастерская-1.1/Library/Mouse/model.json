@@ -1,0 +1,214 @@
+{
+  "name": "Mouse",
+  "sheet": "Фабрика-игрушек/Монстры/Щёлка.png",
+  "source": "Blender/Вылазка/Library/monsters.blend",
+  "sourceSHA256": "6c4ec944066e4b179991e929d0caff2291bd74aa3db73d460da2b497c179fd50",
+  "originalTriangles": 8604,
+  "triangles": 16328,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Mouse",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Mouse.Rig",
+      "type": "ARMATURE",
+      "parent": "Mouse",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Back": [
+          0.0,
+          0.0,
+          0.174
+        ],
+        "J.Back.Wire0": [
+          -0.057,
+          -0.28,
+          0.167
+        ],
+        "J.Back.Wire1": [
+          0.057,
+          -0.28,
+          0.167
+        ],
+        "J.Back.Chin": [
+          0.0,
+          -0.224,
+          0.126
+        ],
+        "J.Back.Key": [
+          0.0,
+          0.042,
+          0.35
+        ],
+        "J.Back.Ear0": [
+          -0.114,
+          -0.115,
+          0.265
+        ],
+        "J.Back.Leg0": [
+          -0.093,
+          -0.137,
+          0.095
+        ],
+        "J.Back.Leg2": [
+          -0.115,
+          0.109,
+          0.095
+        ],
+        "J.Back.Ear1": [
+          0.114,
+          -0.115,
+          0.265
+        ],
+        "J.Back.Leg1": [
+          0.093,
+          -0.137,
+          0.095
+        ],
+        "J.Back.Leg3": [
+          0.115,
+          0.109,
+          0.095
+        ],
+        "J.Back.Tail": [
+          0.0,
+          0.229,
+          0.143
+        ],
+        "J.Back.Tail.B": [
+          0.145,
+          0.328,
+          0.065
+        ],
+        "J.Back.Tail.B.C": [
+          0.246,
+          0.254,
+          0.014
+        ],
+        "J.Back.Leg0.Foot": [
+          -0.107,
+          -0.146,
+          0.034
+        ],
+        "J.Back.Leg2.Foot": [
+          -0.129,
+          0.1,
+          0.034
+        ],
+        "J.Back.Leg1.Foot": [
+          0.107,
+          -0.146,
+          0.034
+        ],
+        "J.Back.Leg3.Foot": [
+          0.129,
+          0.1,
+          0.034
+        ]
+      }
+    },
+    {
+      "name": "Mouse.Skin",
+      "type": "MESH",
+      "parent": "Mouse.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.23952,
+          -0.327,
+          -0.0
+        ],
+        [
+          0.26399,
+          0.33999,
+          0.4489
+        ]
+      ],
+      "materials": [
+        "Base.Thread",
+        "Base.ToyLight",
+        "Base.Scar",
+        "Base.Burnish",
+        "Base.Brassy",
+        "Base.Gilt",
+        "Base.Denim",
+        "Base.Teddy",
+        "Base.Ochre",
+        "Base.Bronze",
+        "Base.Edge",
+        "Base.Soot",
+        "Base.Circus",
+        "Base.Cherry",
+        "Base.Honey",
+        "Base.Ivory",
+        "Base.Tooth",
+        "Base.Night",
+        "Base.Blood",
+        "Base.Hex",
+        "Base.Filament"
+      ],
+      "verts": 8762,
+      "triangles": 16328,
+      "groups": [
+        "J.Back.Wire0",
+        "J.Back.Wire1",
+        "J.Back.Chin",
+        "J.Back.Key",
+        "J.Back.Ear0",
+        "J.Back.Leg0.Foot",
+        "J.Back.Leg0",
+        "J.Back.Leg2.Foot",
+        "J.Back.Leg2",
+        "J.Back.Ear1",
+        "J.Back.Leg1.Foot",
+        "J.Back.Leg1",
+        "J.Back.Leg3.Foot",
+        "J.Back.Leg3",
+        "J.Back.Tail.B.C",
+        "J.Back.Tail.B",
+        "J.Back.Tail",
+        "J.Back"
+      ]
+    }
+  ],
+  "exportSHA256": "a1678b535a6f46e47b04a6717ff29688eee602ef1b95966d6e82e39a7fd85a23"
+}

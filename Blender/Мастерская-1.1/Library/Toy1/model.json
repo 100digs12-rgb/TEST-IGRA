@@ -1,0 +1,77 @@
+{
+  "name": "Toy1",
+  "sheet": "Фабрика-игрушек/13-Зайчонок.png",
+  "source": "Blender/Вылазка/Library/clues.blend",
+  "sourceSHA256": "d7c220fa201357f689eaeefa571bc21660516214ae6c263231e96b4322b1e8b6",
+  "originalTriangles": 4234,
+  "triangles": 21060,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Toy1",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Toy1.Geo",
+      "type": "MESH",
+      "parent": "Toy1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.1963,
+          -0.21401,
+          0.0002
+        ],
+        [
+          0.35887,
+          0.16388,
+          0.85601
+        ]
+      ],
+      "materials": [
+        "Base.Heather",
+        "Base.Tar",
+        "Base.PlushCord",
+        "Base.Char",
+        "Base.Velveteen",
+        "Base.Powder",
+        "Base.CoalTip",
+        "Base.ColdGem",
+        "Base.HotWelt",
+        "Base.EmbroideredX",
+        "Base.GlazeRed",
+        "Base.Ruby",
+        "Base.Biscuit",
+        "Base.Lilac",
+        "Base.Saffron",
+        "Base.Linen"
+      ],
+      "verts": 11246,
+      "triangles": 21060,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "949fc9f7d24c8b57fd7c03b4c5b030f8e3572cba3d15118f39c00dba37905854"
+}

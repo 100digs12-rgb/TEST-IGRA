@@ -1,0 +1,69 @@
+{
+  "name": "Calm0",
+  "sheet": "Фабрика-игрушек/12-Медвежонок.png",
+  "source": "Blender/Вылазка/Library/clues.blend",
+  "sourceSHA256": "d7c220fa201357f689eaeefa571bc21660516214ae6c263231e96b4322b1e8b6",
+  "originalTriangles": 3258,
+  "triangles": 21712,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Calm0",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Calm0.Geo",
+      "type": "MESH",
+      "parent": "Calm0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.24004,
+          -0.21401,
+          0.0002
+        ],
+        [
+          0.24004,
+          0.16389,
+          0.58131
+        ]
+      ],
+      "materials": [
+        "Base.Chestnut",
+        "Base.Tar",
+        "Base.PlushCord",
+        "Base.Saffron",
+        "Base.Char",
+        "Base.Biscuit",
+        "Base.Wheat",
+        "Base.Linen"
+      ],
+      "verts": 11746,
+      "triangles": 21712,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "4f79a31d3220766b301e71fb6e920508d5e28a6600b9af8ea2df545f55ad8059"
+}

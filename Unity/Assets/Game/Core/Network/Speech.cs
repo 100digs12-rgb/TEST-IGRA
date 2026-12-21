@@ -7,6 +7,17 @@ namespace Abyss.Core
     public static class Speech
     {
         public const int Hz=16000, Samples=320, Bytes=8+Samples/2;
+        // Normalized first-difference energy weights the high end of a 16 kHz block.
+        public static float Roundness(float[] samples)
+        {
+            float power=0,edge=0;
+            for(int i=1;i<samples.Length;i++)
+            {
+                float v=samples[i],d=v-samples[i-1];
+                power+=v*v;edge+=d*d;
+            }
+            return power>.0001f && float.IsFinite(power)?Math.Clamp(1.13f-MathF.Sqrt(edge/power)*1.84f,0,1):0;
+        }
         const int Flag=0x5c;
         static readonly int[] Change={-1,-1,-1,-1,2,4,6,8};
         static readonly int[] Step={

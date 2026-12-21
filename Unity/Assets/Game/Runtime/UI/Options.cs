@@ -10,7 +10,10 @@ namespace Abyss
 {
     public sealed partial class GameApp
     {
-        static readonly string[] pages={"Графика","Управление","Звук","Игра"};
+        const int ShaderTab=4;
+        static readonly string[] pages={"Графика","Управление","Звук","Игра","Шейдеры"};
+        static readonly string[] strengths={"Выкл.","Слабая","Средняя","Сильная"};
+        bool previewHeld;
         static readonly string[] tiers={"Низкий","Средний","Высокий","Ультра","Свой"};
         static readonly string[] modes={"Окно","Во весь экран","Без рамки"};
         static readonly string[] shadows={"Нет","Средние","Высокие","Ультра"};
@@ -41,6 +44,7 @@ namespace Abyss
         }
         void StartOptions()
         {
+            previewHeld=false;
             tab=0;
             sizes.Clear();
             void AddSize(int w,int h)
@@ -139,32 +143,46 @@ namespace Abyss
             if(!ink.down)dragSlider=-1;
             sliderId=0;
             for(int i=0;i<pages.Length;i++)
-                if(ink.Button(pages[i],x-532+269*i,y-253,257,42,tab==i))
+                if(ink.Button(pages[i],x-532+215*i,y-253,204,42,tab==i))
                 {
                     if(tab==2 && i!=2)EndMicrophoneCheck();
                     tab=i;dragSlider=-1;
                 }
             float left=x-530,right=x+25,top=y-186;
-            ink.Rect(x-1,top+1,2,389,A(brass,.54f));
+            if(tab!=ShaderTab)ink.Rect(x-1,top+1,2,389,A(brass,.54f));
             switch(tab)
             {
                 case 0:GraphicsPanel(left,right,top);break;
                 case 1:ControlsPanel(left,right,top);break;
                 case 2:SoundPanel(left,right,top);break;
                 case 3:GamePanel(left,right,top);break;
+                case ShaderTab:ShaderPanel(left,top);break;
             }
             ink.Separator(x-532,y+237,1064);
-            if(ink.Button("По умолчанию",x-530,y+260,220,48,false,true,19))Ask(Question.Reset);
+            if(tab==ShaderTab)
+            {
+                if(ink.Button("Рекомендуемые",x-530,y+260,220,48,false,true,19))
+                {
+                    Config.RecommendedShaders();
+                    Stage.ApplyFinish();
+                }
+            }
+            else if(ink.Button("По умолчанию",x-530,y+260,220,48,false,true,19))Ask(Question.Reset);
             if(tab==0 && PendingDisplay)
             {
                 if(ink.Button("Применить режим экрана",x-184,y+260,368,48,true))PreviewDisplay();
             }
+            else if(tab==ShaderTab)
+            {
+                if(ink.Button("Удерживайте для просмотра",x-206,y+260,412,48,false,true,19))previewHeld=true;
+            }
             else ink.Text("Параметры сохраняются при выходе из настроек",x-291,y+262,582,44,16,faint,C,true,null,false,true,0,true);
             if(ink.Button("Готово",x+310,y+260,220,48,true))Back();
         }
-        bool Spinner(float x,float y,string name,string value,ref int v,int length)
+        bool Spinner(float x,float y,string name,string value,ref int v,int length,float width=505)
         {
-            ink.Text(name,x,y,249,42,19,cream,L,true,null,false,true,0,true);
+            ink.Text(name,x,y,width-256,42,19,cream,L,true,null,false,true,0,true);
+            x+=width-505;
             ink.Frame(x+259,y+1,246,40,A(brass,.54f),night,6,1);
             ink.Text(value,x+299,y+1,166,40,19,honey,C,true,null,false,true,0,true);
             int d=ink.Button("‹",x+259,y+1,38,38,false,true,25)?-1:
@@ -174,8 +192,8 @@ namespace Abyss
             v=(v+d+length)%length;
             return true;
         }
-        bool SelectOption(float x,float y,string label,ref int v,string[] options)=>
-            Spinner(x,y,label,options[v],ref v,options.Length);
+        bool SelectOption(float x,float y,string label,ref int v,string[] options,float width=505)=>
+            Spinner(x,y,label,options[v],ref v,options.Length,width);
         bool Toggle(float x,float y,string label,ref bool flag,string yes="Вкл.",string no="Выкл.")
         {
             ink.Text(label,x,y,300,42,19,cream,L,true,null,false,true,0,true);
@@ -221,20 +239,78 @@ namespace Abyss
             custom|=SelectOption(l,y+5*row,"Тени",ref s.shadows,shadows);
             custom|=SelectOption(l,y+6*row,"Освещение",ref s.lighting,levels);
             custom|=SelectOption(r,y,"Сглаживание",ref s.antialias,smoothing);
-            custom|=Toggle(r,y+row,"Свечение  ·  Bloom",ref s.bloom);
-            custom|=SelectOption(r,y+row*2,"Частицы",ref s.particles,particles);
-            general|=Toggle(r,y+row*3,"Вертикальная синхронизация",ref s.vsync);
+            custom|=SelectOption(r,y+row,"Частицы",ref s.particles,particles);
+            general|=Toggle(r,y+row*2,"Вертикальная синхронизация",ref s.vsync);
             int f=Array.IndexOf(caps,s.fpsLimit);
-            if(Spinner(r,y+row*4,"Ограничение FPS",s.fpsLimit.ToString(),ref f,caps.Length))
+            if(Spinner(r,y+row*3,"Ограничение FPS",s.fpsLimit.ToString(),ref f,caps.Length))
             {
                 s.fpsLimit=caps[f];general=true;
             }
-            Toggle(r,y+row*5,"Показывать FPS",ref s.fps);
+            Toggle(r,y+row*4,"Показывать FPS",ref s.fps);
+            if(ink.Button("Материалы и эффекты   ›   Шейдеры",r,y+row*6,505,42,false,true,18))tab=ShaderTab;
             ink.Text(PendingDisplay?"Подтвердите новый режим экрана в течение 15 с":
                 s.vsync?"При синхронизации частоту задаёт монитор":"Режим экрана можно изменить отдельно",
-                r,y+row*6,505,42,17,PendingDisplay?aqua:faint,C,true,null,false,true,0,true);
+                l,y+row*7,1060,32,17,PendingDisplay?aqua:faint,C,true,null,false,true,0,true);
             if(custom)s.quality=4;
             if(custom || general)Stage.Configure();
+        }
+        void ShaderPanel(float l,float y)
+        {
+            var s=Config;
+            const float stride=360,row=49;
+            float mid=l+stride,r=mid+stride;
+            void Heading(float x,string label)
+            {
+                ink.Text(label,x,y,340,31,18,honey,L,true,null,false,true,0,true);
+                ink.Rect(x,y+32,340,1,A(brass,.54f));
+            }
+            Heading(l,"Материалы и тени");
+            Heading(mid,"Свет и атмосфера");
+            Heading(r,"Камера");
+            y+=40;
+            bool Switch(float x,int i,string label,ref bool value)
+            {
+                float at=y+i*row;
+                ink.Text(label,x,at,234,41,18,cream,L,true,null,false,true,0,true);
+                if(!ink.Button(value?"Вкл.":"Выкл.",x+240,at+1,100,38,value,true,17))return false;
+                value=!value;return true;
+            }
+            bool Strength(int i,string label,ref int value)
+            {
+                float at=y+i*row;
+                ink.Text(label,r,at,148,41,18,cream,L,true,null,false,true,0,true);
+                ink.Frame(r+150,at+1,190,39,A(brass,.54f),night,6,1);
+                ink.Text(strengths[value],r+189,at+1,112,39,17,honey,C,true,null,false,true,0,true);
+                int delta=ink.Button("‹",r+150,at+1,38,38,false,true,24)?-1:
+                    ink.Button("›",r+302,at+1,38,38,false,true,24) || ink.Click(r+189,at+1,112,39)?1:0;
+                if(delta==0)return false;
+                value=(value+strengths.Length+delta)%strengths.Length;
+                return true;
+            }
+            bool change=Switch(l,0,"Матовые материалы",ref s.matteMaterials);
+            change|=Switch(l,1,"Шероховатость",ref s.roughness);
+            change|=Switch(l,2,"Рельеф текстур",ref s.relief);
+            change|=Switch(l,3,"Детали текстур",ref s.detailMaps);
+            change|=Switch(l,4,"Ступенчатые тени",ref s.steppedLight);
+            change|=Switch(l,5,"Затенение SSAO",ref s.ssao);
+            change|=Switch(l,6,"Контактные тени",ref s.contactShadows);
+            change|=Switch(mid,0,"Цветокоррекция",ref s.colorGrade);
+            change|=Switch(mid,1,"Объёмный свет",ref s.shafts);
+            change|=Switch(mid,2,"Маски света",ref s.lightCookies);
+            change|=Switch(mid,3,"Туман у пола фабрики",ref s.heightFog);
+            change|=Switch(mid,4,"Свечение  ·  Bloom",ref s.bloom);
+            change|=Switch(mid,5,"Затемнение по краям",ref s.vignette);
+            change|=Switch(mid,6,"Хроматическая аберрация",ref s.aberration);
+            change|=Strength(0,"Пикселизация",ref s.pixelation);
+            change|=Strength(1,"Зернистость",ref s.grain);
+            change|=Switch(r,2,"Дизеринг PS1",ref s.dither);
+            change|=Switch(r,3,"Постеризация",ref s.posterize);
+            change|=Switch(r,4,"Искажение объектива",ref s.lens);
+            change|=Switch(r,5,"Помехи видеокамеры",ref s.interference);
+            change|=Switch(r,6,"Размытие в движении",ref s.motionBlur);
+            if(change)Stage.ApplyFinish();
+            ink.Text("Удерживайте пробел, чтобы скрыть меню. Размытие видно при движении камеры.",
+                l,y+349,1060,30,16,faint,C,true,null,false,true,0,true);
         }
         void ControlsPanel(float left,float right,float y)
         {
@@ -278,7 +354,7 @@ namespace Abyss
             Range(left,y+56,"Тряска камеры",ref Config.shake);
             Toggle(left,y+112,"Подсказки",ref Config.tips);
             Toggle(left,y+168,"Субтитры объявлений",ref Config.subtitles);
-            Toggle(left,y+224,"Уменьшить мигание",ref Config.reduceFlash);
+            if(Toggle(left,y+224,"Уменьшить мигание",ref Config.reduceFlash))Stage.ApplyFinish();
             float x=right+251,mid=y+174;
             ink.Text("Размер ячеек",right,y+19,505,36,22,honey,C,true,ink.Title);
             ink.Frame(right,y+74,505,207,brass,night,11);

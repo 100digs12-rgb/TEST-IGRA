@@ -1,0 +1,70 @@
+{
+  "name": "Archway",
+  "sheet": "Фабрика-игрушек/05-Оборудование.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 2244,
+  "triangles": 3028,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Archway",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Archway.Geo",
+      "type": "MESH",
+      "parent": "Archway",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.2685,
+          -0.49427,
+          0.0
+        ],
+        [
+          2.2685,
+          0.3275,
+          4.166
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Patina",
+        "Base.Soot",
+        "Base.Stripe",
+        "Base.Neon"
+      ],
+      "verts": 1704,
+      "triangles": 3028,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "9e4e3439ce872a1ef2b9ec214ced1cd99484523ff7c74415eeb1df9ec6bcf848"
+}

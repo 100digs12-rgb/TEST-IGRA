@@ -132,7 +132,7 @@ namespace Abyss
         partial void Send(Intent intent,float dt)
         {
             if(!IsClient || !network || !network.IsConnectedClient)return;
-            bool urgent=intent.down!=0 || intent.choice!=Choice.None || recent.held!=intent.held ||
+            bool urgent=intent.down!=0 || intent.wheel!=0 || intent.choice!=Choice.None || recent.held!=intent.held ||
                 recent.forward!=intent.forward || recent.strafe!=intent.strafe;
             if(!urgent && Now<nextOrder)return;
             recent=intent;

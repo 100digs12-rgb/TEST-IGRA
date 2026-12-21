@@ -36,6 +36,18 @@ namespace Abyss.Core
             if(p.attackCooldown>0 || p.Held?.Staff!=true)return;
             var w=p.Held.weapon;
             var spell=new Shot(rules,w);
+            if(w.FireStaff && !ultimate)
+            {
+                if(p.releaseFire || p.mana<=0)
+                {
+                    if(p.input.Press(Buttons.Fire))p.Tell("Не хватает маны",.9f);
+                    p.releaseFire=true;
+                    return;
+                }
+                p.Begin(Pose.Shoot,spell.Prepare,0,p.Held);
+                Cue("flameRaise",p.Eye(rules),p,w.rarity);
+                return;
+            }
             if(ultimate)
             {
                 if(!spell.Unlocked){p.Tell(w.Cursed?"У проклятого посоха нет ультимейта":"Ультимейт откроется на уровне "+rules.staff.levels[2]);return;}
@@ -57,7 +69,8 @@ namespace Abyss.Core
             float delay=ultimate?rules.staff.ultimate_s:spell.Prepare;
             p.Begin(ultimate?Pose.Ultimate:Pose.Shoot,delay,0,p.Held);
             p.attackCooldown=ultimate?delay:spell.Interval;
-            Cue(ultimate?"charge":"windup",p.Eye(rules),p,(int)w.school,default,delay);
+            if(w.FireStaff)Cue("fireCharge",p.Eye(rules),p,w.rarity,default,delay);
+            else Cue(ultimate?"charge":"windup",p.Eye(rules),p,(int)w.school,default,delay);
         }
         partial void SpellFrame(PlayerState p,float before,float dt)
         {
@@ -72,8 +85,18 @@ namespace Abyss.Core
             bool ultimate=p.pose==Pose.Ultimate;
             var w=spell.staff;
             Sight shot=Trace(p,spell.reach,ultimate);
-            Cue(ultimate?"burst":"spell",shot.from,p,(int)w.school,shot.End,w.rarity);
             Noise(p.p,rules.test.hearing[ultimate?5:2],p.Id);
+            if(ultimate && w.FireStaff)
+            {
+                LaunchFire(p,spell,shot);
+                return;
+            }
+            Cue(ultimate?"burst":"spell",shot.from,p,(int)w.school,shot.End,w.rarity);
+            ImpactSpell(p,spell,shot,ultimate);
+        }
+        void ImpactSpell(PlayerState p,Shot spell,Sight shot,bool ultimate)
+        {
+            var w=spell.staff;
             if(shot.player!=null)
             {
                 if(w.school==School.Heal)
@@ -90,7 +113,7 @@ namespace Abyss.Core
             foreach(var e in state.enemies)
             {
                 if(!e.Alive || !area && e!=shot.enemy)continue;
-                double amount=ultimate?spell.Power*attack.burst:spell.Direct;
+                double amount=ultimate?spell.Power*attack.burst:w.FireStaff?spell.PulseDamage:spell.Direct;
                 bool outer=false;
                 if(area && e!=shot.enemy)
                 {
@@ -117,6 +140,11 @@ namespace Abyss.Core
             }
             if(hit)
             {
+                if(w.FireStaff && !ultimate)
+                {
+                    if(Now<p.nextCombo)return;
+                    p.nextCombo=Now+Ticks(spell.Interval);
+                }
                 p.combo++;
                 p.comboTime=rules.player.combo_s;
                 Cue("confirm",shot.End,p,shot.enemy!=null && shot.zone!=Zone.Body?1:0);

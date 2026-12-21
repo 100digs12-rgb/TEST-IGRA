@@ -157,6 +157,7 @@ namespace Abyss.Core
             Make("rustle",.613f,b=>b.Air(.012f,.58f,552,5520,.71f,.148f,.33f,8));
             Devices(Make);Foes(Make);Charms(Make);
             Score(bank);
+            Factories(Make);
             return bank;
         }
     }

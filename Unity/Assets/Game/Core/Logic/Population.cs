@@ -123,6 +123,12 @@ namespace Abyss.Core
             for(int i=0;i<state.enemies.Count;i++)
             {
                 var enemy=state.enemies[i];
+                if(FrozenAI && enemy.hp>0)
+                {
+                    if(enemy.Boss){enemy.since++;if(enemy.due>0)enemy.due++;}
+                    enemy.actionRate=0;
+                    continue;
+                }
                 if(enemy.Boss){UpdateBeast(enemy,dt);continue;}
                 if(enemy.Dummy)continue;
                 if(enemy.hp<=0){RestoreEnemy(enemy,dt);continue;}
@@ -130,7 +136,7 @@ namespace Abyss.Core
                 enemy.actionRate=tempo;
                 if(tempo>0)Think(enemy,dt*tempo);
             }
-            if(Now%5==0)KeepApart();
+            if(!FrozenAI && Now%5==0)KeepApart();
             Discover();
         }
         partial void UpdateTreasure(float dt);

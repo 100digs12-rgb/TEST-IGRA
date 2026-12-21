@@ -30,9 +30,11 @@ namespace Abyss
                     Me.record.charge=ultimate?1:.1f*n;
                     AimAt(e.Center);
                     injected.down=ultimate?Buttons.Use:Buttons.Fire;
+                    if(n==1)injected.held=Buttons.Fire;
                     age=0;
                 }
                 Frames("Strike"+n,.13f,.256f,.34f,.452f,.514f,.559f,.615f,.754f,1.016f);
+                if(n==1 && age>.419f)injected.held=0;
                 if(age>1.307f)
                 {
                     Require(Me.combo==n+2,"Серия "+n+" ×"+Me.combo);

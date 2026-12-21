@@ -41,8 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2541399840498908709}
-  - component: {fileID: 8682871348255324605}
-  - component: {fileID: 4755825076725616902}
+  - component: {fileID: 393129235086490160}
   m_Layer: 0
   m_Name: ChairR.Seat4.Geo
   m_TagString: Untagged
@@ -65,16 +64,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4962801905104078499}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &8682871348255324605
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 512093546794480405}
-  m_Mesh: {fileID: -965425724420395905, guid: f97d40ba116dd6744b626170fc3f9b47, type: 3}
---- !u!23 &4755825076725616902
-MeshRenderer:
+--- !u!137 &393129235086490160
+SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -88,7 +79,7 @@ MeshRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
+  m_RayTracingMode: 3
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
@@ -98,11 +89,11 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: f8762a4adb2351147811bd7abfa642cd, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 524678fce8196dd44a11389ae1c9cc87, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -125,7 +116,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -965425724420395905, guid: f97d40ba116dd6744b626170fc3f9b47, type: 3}
+  m_Bones: []
+  m_BlendShapeWeights:
+  - 0
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
 --- !u!1 &2112212239388767385
 GameObject:
   m_ObjectHideFlags: 0
@@ -225,15 +228,16 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: bdb81bd021dcbf947aa5a8d3d61daa92, type: 2}
-  - {fileID: 2100000, guid: d8219a0942b6b7949955d8b6485ca2c7, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: ed04a5eef9ffb9e45a5be9bd461313cd, type: 2}
-  - {fileID: 2100000, guid: 3bb5ecf71aa83f844b3161ca3b7ecaa3, type: 2}
-  - {fileID: 2100000, guid: ee98dfb95e9173147a79b2edbb2b36d2, type: 2}
+  - {fileID: 2100000, guid: f29ed1e7b85416d4ea4934fd28f850e8, type: 2}
+  - {fileID: 2100000, guid: e637eeff56741064e9a72e050bb859ec, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 517d89cc092315d428206b5acbf7cf40, type: 2}
+  - {fileID: 2100000, guid: 936bd67c443c642409c2e424ad841fc1, type: 2}
+  - {fileID: 2100000, guid: 5e06fa4faf7c6c74b92e07207bba3390, type: 2}
+  - {fileID: 2100000, guid: dfc1bf3cc3a858a4eaa0856b30b07922, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

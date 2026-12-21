@@ -1,0 +1,126 @@
+{
+  "name": "ChairR",
+  "sheet": "Каминный-уголок/05-Кресло.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 8372,
+  "triangles": 15058,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "ChairR",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ChairR.Geo",
+      "type": "MESH",
+      "parent": "ChairR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.71696,
+          -0.61967,
+          0.0
+        ],
+        [
+          0.71696,
+          0.61967,
+          1.239
+        ]
+      ],
+      "materials": [
+        "Base.SnugOak",
+        "Base.SnugBoard",
+        "Base.SnugWelt",
+        "Base.SnugVelvet",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugIron",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortBlaze"
+      ],
+      "verts": 4110,
+      "triangles": 7940,
+      "groups": []
+    },
+    {
+      "name": "ChairR.Seat4",
+      "type": "EMPTY",
+      "parent": "ChairR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ChairR.Seat4.Geo",
+      "type": "MESH",
+      "parent": "ChairR.Seat4",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.44533,
+          -0.56943,
+          0.34757
+        ],
+        [
+          0.44532,
+          0.50353,
+          1.22453
+        ]
+      ],
+      "materials": [
+        "Base.SnugVelvet",
+        "Base.SnugWelt",
+        "Base.SnugCrease",
+        "Base.SnugPiping",
+        "Base.SnugChip"
+      ],
+      "verts": 3581,
+      "triangles": 7118,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "76c827abd2e4e7d51c5fb763c0fcc0b972bc0024e74688a162fbb42d08bb5b5d"
+}

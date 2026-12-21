@@ -14,7 +14,6 @@ namespace Abyss
         readonly int side;
         readonly GameObject palm,cuff;
         readonly Transform wrist;
-        bool spectral;
         readonly Transform[,] fingers=new Transform[5,3];
         readonly Quaternion[,] rest=new Quaternion[5,3];
         readonly List<(Renderer renderer,Material[] materials,bool sleeve)> palette=new List<(Renderer,Material[],bool)>();
@@ -54,19 +53,10 @@ namespace Abyss
                 renderer.sharedMaterials=dyed;
             }
         }
-        public void Spectral(Material first,Material rim)
-        {
-            spectral=true;
-            foreach(var (renderer,materials,sleeve) in palette)
-            {
-                if(sleeve){cuff.SetActive(false);continue;}
-                renderer.sharedMaterials=Array.ConvertAll(materials,m=>m.name=="Base.Brassy" || m.name.EndsWith("Chain") || m.name.EndsWith("Belt") ? rim : first);
-            }
-        }
         public void Apply(Palm pose,float size)
         {
             bool visible=pose.visible && size>.01f;
-            if(visible!=palm.activeSelf){palm.SetActive(visible);cuff.SetActive(visible&&!spectral);}
+            if(visible!=palm.activeSelf){palm.SetActive(visible);cuff.SetActive(visible);}
             if(!visible)return;
             var t=palm.transform;
             t.localPosition=pose.pos;
@@ -88,7 +78,6 @@ namespace Abyss
                 fingers[4,0].localRotation=rest[4,0]*Quaternion.Euler(49,0,-side*3);
                 fingers[4,1].localRotation=rest[4,1]*Quaternion.Euler(-28,0,side*14);
             }
-            if(spectral)return;
             if(pose.contact>0)
             {
                 var tip=fingers[0,2].TransformPoint(0,.037f,0);
@@ -114,7 +103,9 @@ namespace Abyss
         readonly ArtBank art;
         readonly bool near;
         readonly LineRenderer stream;
-        public float kick;
+        float liquidTime;
+        public bool Visible=>frame && frame.gameObject.activeInHierarchy;
+        public Vector3 BeamOrigin()=>frame.TransformPoint(pose.right.pos+pose.right.rot*new Vector3(-.049f,0,.026f));
         public Equipment(WorldView owner,ArtBank bank,Transform parent,bool first)
         {
             view=owner;art=bank;frame=parent;near=first;
@@ -132,18 +123,20 @@ namespace Abyss
         public void Display(float dt)
         {
             var it=pose.item;
-            kick=Max(0,kick-dt*4.85f);
             if(!pose.show || it==null) {Hide();return;}
-            if(piece==null || piece.item.id!=it.id || piece.item.variant!=it.variant)
+            if(piece==null || piece.item.id!=it.id || piece.item.variant!=it.variant || piece.item.kind!=it.kind ||
+                piece.item.weapon?.school!=it.weapon?.school || piece.item.weapon?.rarity!=it.weapon?.rarity)
             {
                 piece?.Remove();
                 piece=view.Item(it,frame);
-                if(near) piece.SetLayer(0,false);
+                if(near) piece.SetLayer(28,false);
                 if(it.kind==Kind.Potion)stream.sharedMaterial=art.Mat("Base.Liquid"+it.variant);
             }
             if(!piece.root.activeSelf)piece.root.SetActive(true);
             piece.T.localPosition=pose.pos;piece.T.localRotation=pose.rot;
             piece.T.localScale=Vector3.one*pose.scale;
+            liquidTime+=dt;
+            piece.Swirl(liquidTime);
             if(piece.liquid)piece.Fill(pose.fill,pose.up);
             if(piece.cork)
             {
@@ -153,6 +146,7 @@ namespace Abyss
             stream.enabled=pose.stream;
             if(!pose.stream)return;
             float thickness=(.0145f+.0026f*Sin(pose.time*62))*frame.lossyScale.x;
+            if(pose.beam>.01f && pose.first)thickness*=pose.scale/.75f;
             stream.startWidth=thickness;stream.endWidth=.73f*thickness;
             var delta=pose.aim-pose.Neck;
             var grav=-pose.up*Min(.33f,delta.magnitude*.51f);
@@ -169,7 +163,11 @@ namespace Abyss
     public sealed partial class WorldView
     {
         GameObject close;
-        Glove left,right;
+        SeekerArm left,right;
+        internal bool LeftVisible=>left?.Visible==true;
+        internal bool RightVisible=>right?.Visible==true;
+        internal float FacingTarget(Vector3 target)=>!RightVisible?-1:
+            Vector3.Dot(right.PalmDirection,(target-close.transform.TransformPoint(hands.pose.right.pos)).normalized);
         Equipment hands;
         int localTint=-1;
         float oldYaw,oldPitch;
@@ -181,7 +179,7 @@ namespace Abyss
             close=new GameObject("Руки • первый вид");
             close.transform.SetParent(eye.transform,false);
             close.transform.localScale=Vector3.one*CameraScale;
-            left=new Glove(art,close.transform,-1);right=new Glove(art,close.transform,1);
+            left=new SeekerArm(art,close.transform,-1);right=new SeekerArm(art,close.transform,1);
             hands=new Equipment(this,art,close.transform,true);
             foreach(var t in close.GetComponentsInChildren<Transform>(true))t.gameObject.layer=28;
             close.SetActive(false);
@@ -218,16 +216,25 @@ namespace Abyss
             float lens=Tan(eye.fieldOfView*.5f*Deg2Rad)/Tan(viewFov*.5f*Deg2Rad);
             if(p.pose==Pose.Insert)lens=Lerp(lens,1,HoldPose.Ease(p.Phase,.005f,.92f));
             if(p.pose==Pose.Catch)lens=Lerp(1,lens,HoldPose.Ease(p.Phase,0,.92f));
+            if(p.pose==Pose.Pour && p.poseArg!=p.Id)lens=Lerp(lens,1,HoldPose.Ease(p.poseTime,.17f,.558f));
             close.transform.localScale=new Vector3(lens,lens,1)*CameraScale;
+            if(p.pose==Pose.Hammer || p.pose==Pose.Press || ReleasingPress(p) && ringDown<.212f && p.Held==null)
+            {
+                close.transform.localScale=Vector3.one;
+                close.transform.localRotation=Quaternion.identity;
+            }
             Vector3 head=close.transform.InverseTransformPoint(p.aimTarget.U())*CameraScale;
-            pose.Build(p,rules,true,Sin(elapsed*2.35f)*.0063f,p.motion,eye.aspect,head,hands.kick);
+            pose.Build(p,rules,true,Sin(elapsed*2.35f)*.0063f,p.motion,eye.aspect,head,Performance(p.Id).sample);
             if(p.Emoting)GestureHands(p,pose);
             AdjustHands(p,pose,dt);
+            MagicGrasp(p,pose,close.transform);
             hands.Display(dt);
             float size=pose.show?Mathf.Lerp(1,pose.scale,.82f):1;
+            if(pose.beam>0 || p.pose==Pose.Pour && p.poseArg!=p.Id || p.pose==Pose.Catch || p.pose==Pose.Insert)size=Min(1,size);
             if(p.pose==Pose.Dress)size*=1-.19f*HoldPose.Arch(p.poseTime,.74f,1.139f,2.102f,2.486f);
             left.Apply(pose.left,size);
-            right.Apply(pose.right,size);
+            float extend=pose.show && pose.item?.Staff==true?Performance(p.Id).sample.Aim:0;
+            right.Apply(pose.right,pose.right.shaft?pose.scale:size,extend);
         }
 
         static void GestureHands(PlayerState p,HoldPose pose)
@@ -256,7 +263,7 @@ namespace Abyss
                     left=new Palm(new Vector3(-.276f,.04f+.086f*(p.Seated?-wave:wave)-dip,.471f),Quaternion.Euler(-67,-15,-28),.985f,.91f);
                     break;
             }
-            pose.left=Palm.Blend(Start(-1),left,a);
+            pose.left=p.pose==Pose.Wave || p.pose==Pose.Yawn?default:Palm.Blend(Start(-1),left,a);
             pose.right=Palm.Blend(Start(1),right,a);
         }
 

@@ -1,0 +1,69 @@
+{
+  "name": "MerryRabbit",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/clues.blend",
+  "sourceSHA256": "d7c220fa201357f689eaeefa571bc21660516214ae6c263231e96b4322b1e8b6",
+  "companion": "Chalk1Step1",
+  "originalTriangles": 0,
+  "triangles": 5244,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "MerryRabbit",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MerryRabbit.Geo",
+      "type": "MESH",
+      "parent": "MerryRabbit",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.35192,
+          -0.0352,
+          -1.88084
+        ],
+        [
+          2.323,
+          0.0004,
+          2.00061
+        ]
+      ],
+      "materials": [
+        "Base.Stripe",
+        "Base.Porcelain",
+        "Base.ToyLight",
+        "Base.RosePatch",
+        "Base.Thread",
+        "Base.Cherry",
+        "Base.Tarnish"
+      ],
+      "verts": 2966,
+      "triangles": 5244,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "2edeebf6dc47f05378c24fb87ed9bdfb9b294af922c8072c34eabc350d0b8151"
+}

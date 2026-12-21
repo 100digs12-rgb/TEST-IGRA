@@ -94,7 +94,7 @@ namespace Abyss.Core
             bool late=false;
             foreach(var p in Players.OrderBy(q=>Layout.InCabin(q.p)?0:1))
             {
-                Close(p);ReleaseLock(p);
+                DropBeam(p);Close(p);ReleaseLock(p);
                 if(p.grabbedBy>=0)
                     foreach(var e in state.enemies)if(e.captive==p.Id)ReleaseVictim(e);
                 p.seat=-1;p.grabbedBy=-1;p.low=0;p.stun=0;p.liftHold=0;p.knock=default;
@@ -103,6 +103,8 @@ namespace Abyss.Core
                 p.from=p.p;p.lastLook=new V(p.yaw,p.pitch,0);
                 p.destination=berths.OrderBy(b=>V.Planar(p.p,b)).First();
                 berths.Remove(p.destination);
+                if(state.Online()==1 && Layout.InCabin(p.p) && p.p.z>=Layout.Gate.z+Radius+.27f)
+                    p.destination=p.p.WithY(0);
                 if(!Away && !Layout.InCabin(p.p))
                 {
                     p.handType=Run.dice.Roll(3)+1;
@@ -136,8 +138,11 @@ namespace Abyss.Core
                 var loc=V.Lerp(p.from,p.destination,t);
                 float y=taken?Sin(t*PI)*(p.handType==2?.09f:.74f):0;
                 p.p=loc+V.Up*y;
-                float yaw=V.Wrap(p.lastLook.x+V.Wrap(180-p.lastLook.x)*t);
-                SetView(p,yaw,p.lastLook.y*(1-t)+9*t);
+                if(taken)
+                {
+                    float yaw=V.Wrap(p.lastLook.x+V.Wrap(180-p.lastLook.x)*t);
+                    SetView(p,yaw,p.lastLook.y*(1-t)+9*t);
+                }
             }
         }
         void ChangeLevel(bool failure=false)
@@ -185,7 +190,7 @@ namespace Abyss.Core
                 if(p.Alive)
                 {
                     p.p=p.destination;p.apex=0;p.grounded=true;
-                    p.Begin(Pose.Idle,0);SetView(p,180,9);
+                    p.Begin(Pose.Idle,0);SetView(p,p.yaw,p.pitch);
                     p.itemTime=0;
                 }
             }
@@ -295,8 +300,9 @@ namespace Abyss.Core
                 case Passage.Travel:
                     float min=1;
                     foreach(var p in Players)if(p.connected)min=Min(min,p.loading);
-                    Lift.progress=min;
-                    if(done && min>=1)Arrive();
+                    float target=Min(min,Lift.Fraction);
+                    Lift.progress=Min(target,Lift.progress+dt*2.7f);
+                    if(done && min>=1 && Lift.progress>=1)Arrive();
                     break;
                 case Passage.Opening:
                     if(done)

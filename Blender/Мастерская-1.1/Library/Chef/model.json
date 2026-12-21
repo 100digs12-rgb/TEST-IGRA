@@ -1,0 +1,452 @@
+{
+  "name": "Chef",
+  "sheet": "Лавка/Торговец-Т-поза.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 18132,
+  "triangles": 31810,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Chef",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Cook",
+      "type": "ARMATURE",
+      "parent": "Chef",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.084,
+        0.005
+      ],
+      "origin": [
+        0.0,
+        -0.084,
+        0.005
+      ],
+      "bones": {
+        "Hip": [
+          0.0,
+          0.0,
+          0.794
+        ],
+        "Chest": [
+          0.0,
+          0.0,
+          0.964
+        ],
+        "Kerchief": [
+          0.0,
+          -0.19,
+          1.367
+        ],
+        "Arm.L": [
+          0.313,
+          0.0,
+          1.365
+        ],
+        "Forearm.L": [
+          0.667,
+          0.0,
+          1.365
+        ],
+        "Hand.L": [
+          1.012,
+          0.0,
+          1.365
+        ],
+        "Thumb.L0": [
+          1.053,
+          -0.01,
+          1.426
+        ],
+        "Thumb.L1": [
+          1.0946,
+          -0.036,
+          1.444
+        ],
+        "Index.L0": [
+          1.109,
+          -0.01,
+          1.404
+        ],
+        "Index.L1": [
+          1.16558,
+          -0.016,
+          1.40849
+        ],
+        "Index.L2": [
+          1.21079,
+          -0.022,
+          1.41297
+        ],
+        "Middle.L0": [
+          1.109,
+          -0.01,
+          1.372
+        ],
+        "Middle.L1": [
+          1.17054,
+          -0.016,
+          1.3728
+        ],
+        "Middle.L2": [
+          1.21971,
+          -0.022,
+          1.37361
+        ],
+        "Ring.L0": [
+          1.109,
+          -0.01,
+          1.339
+        ],
+        "Ring.L1": [
+          1.16765,
+          -0.016,
+          1.33601
+        ],
+        "Ring.L2": [
+          1.21451,
+          -0.022,
+          1.33302
+        ],
+        "Little.L0": [
+          1.109,
+          -0.01,
+          1.31
+        ],
+        "Little.L1": [
+          1.15484,
+          -0.016,
+          1.30367
+        ],
+        "Little.L2": [
+          1.19147,
+          -0.022,
+          1.29735
+        ],
+        "Arm.R": [
+          -0.313,
+          0.0,
+          1.365
+        ],
+        "Forearm.R": [
+          -0.667,
+          0.0,
+          1.365
+        ],
+        "Hand.R": [
+          -1.012,
+          0.0,
+          1.365
+        ],
+        "Thumb.R0": [
+          -1.053,
+          -0.01,
+          1.426
+        ],
+        "Thumb.R1": [
+          -1.0946,
+          -0.036,
+          1.444
+        ],
+        "Index.R0": [
+          -1.109,
+          -0.01,
+          1.404
+        ],
+        "Index.R1": [
+          -1.16558,
+          -0.016,
+          1.40849
+        ],
+        "Index.R2": [
+          -1.21079,
+          -0.022,
+          1.41297
+        ],
+        "Middle.R0": [
+          -1.109,
+          -0.01,
+          1.372
+        ],
+        "Middle.R1": [
+          -1.17054,
+          -0.016,
+          1.3728
+        ],
+        "Middle.R2": [
+          -1.21971,
+          -0.022,
+          1.37361
+        ],
+        "Ring.R0": [
+          -1.109,
+          -0.01,
+          1.339
+        ],
+        "Ring.R1": [
+          -1.16765,
+          -0.016,
+          1.33601
+        ],
+        "Ring.R2": [
+          -1.21451,
+          -0.022,
+          1.33302
+        ],
+        "Little.R0": [
+          -1.109,
+          -0.01,
+          1.31
+        ],
+        "Little.R1": [
+          -1.15484,
+          -0.016,
+          1.30367
+        ],
+        "Little.R2": [
+          -1.19147,
+          -0.022,
+          1.29735
+        ],
+        "Head": [
+          0.0,
+          0.0,
+          1.48
+        ],
+        "Jaw": [
+          0.0,
+          -0.074,
+          1.629
+        ],
+        "Look.L": [
+          0.096,
+          -0.246,
+          1.768
+        ],
+        "Brow.L": [
+          0.101,
+          -0.203,
+          1.846
+        ],
+        "Look.R": [
+          -0.096,
+          -0.246,
+          1.768
+        ],
+        "Brow.R": [
+          -0.101,
+          -0.203,
+          1.846
+        ],
+        "Toque": [
+          0.0,
+          0.0,
+          1.94
+        ],
+        "Whisker.L": [
+          0.06,
+          -0.232,
+          1.65
+        ],
+        "Whisker.R": [
+          -0.06,
+          -0.232,
+          1.65
+        ],
+        "Apron": [
+          0.0,
+          -0.268,
+          0.938
+        ],
+        "Belt.L": [
+          0.343,
+          -0.123,
+          0.932
+        ],
+        "Thigh.L": [
+          0.175,
+          0.0,
+          0.81
+        ],
+        "Shin.L": [
+          0.175,
+          -0.021,
+          0.441
+        ],
+        "Boot.L": [
+          0.175,
+          0.0,
+          0.149
+        ],
+        "Belt.R": [
+          -0.343,
+          -0.123,
+          0.932
+        ],
+        "Thigh.R": [
+          -0.175,
+          0.0,
+          0.81
+        ],
+        "Shin.R": [
+          -0.175,
+          -0.021,
+          0.441
+        ],
+        "Boot.R": [
+          -0.175,
+          0.0,
+          0.149
+        ],
+        "Bow": [
+          0.0,
+          0.286,
+          0.9
+        ]
+      }
+    },
+    {
+      "name": "Chef.Geo",
+      "type": "MESH",
+      "parent": "Cook",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.084,
+        0.005
+      ],
+      "bounds": [
+        [
+          -0.57779,
+          -0.49151,
+          0.00741
+        ],
+        [
+          0.81186,
+          0.28443,
+          2.29366
+        ]
+      ],
+      "materials": [
+        "Base.BlueCoat",
+        "Base.Belt",
+        "Base.Gilt",
+        "Base.RedD",
+        "Base.Sky",
+        "Base.Night",
+        "Base.Crimson",
+        "Base.Wax",
+        "Base.Gem1",
+        "Base.Glass",
+        "Base.Brassy",
+        "Base.Honey",
+        "Base.Gem2",
+        "Base.CoatD",
+        "Base.Hide",
+        "Base.Bronze",
+        "Base.Chain",
+        "Base.Jade",
+        "Base.Fabric",
+        "Base.Linen",
+        "Base.Ivory",
+        "Base.Skull",
+        "Base.Edge",
+        "Base.Void",
+        "Base.Moustache",
+        "Base.Sand",
+        "Base.Tooth",
+        "Base.VelvetD",
+        "Base.Glow",
+        "Base.Hot",
+        "Base.Velvet",
+        "Base.Flame",
+        "Base.Star",
+        "Base.Burnish",
+        "Base.Oak",
+        "Base.Iron"
+      ],
+      "verts": 16961,
+      "triangles": 31810,
+      "groups": [
+        "Hip",
+        "Chest",
+        "Kerchief",
+        "Apron",
+        "Belt.L",
+        "Thigh.L",
+        "Shin.L",
+        "Boot.L",
+        "Arm.L",
+        "Forearm.L",
+        "Hand.L",
+        "Thumb.L0",
+        "Thumb.L1",
+        "Index.L0",
+        "Index.L1",
+        "Index.L2",
+        "Middle.L0",
+        "Middle.L1",
+        "Middle.L2",
+        "Ring.L0",
+        "Ring.L1",
+        "Ring.L2",
+        "Little.L0",
+        "Little.L1",
+        "Little.L2",
+        "Belt.R",
+        "Thigh.R",
+        "Shin.R",
+        "Boot.R",
+        "Arm.R",
+        "Forearm.R",
+        "Hand.R",
+        "Thumb.R0",
+        "Thumb.R1",
+        "Index.R0",
+        "Index.R1",
+        "Index.R2",
+        "Middle.R0",
+        "Middle.R1",
+        "Middle.R2",
+        "Ring.R0",
+        "Ring.R1",
+        "Ring.R2",
+        "Little.R0",
+        "Little.R1",
+        "Little.R2",
+        "Head",
+        "Jaw",
+        "Look.L",
+        "Brow.L",
+        "Look.R",
+        "Brow.R",
+        "Whisker.L",
+        "Whisker.R",
+        "Toque",
+        "Bow"
+      ]
+    }
+  ],
+  "exportSHA256": "582f3317e13b0d412d9a427b98213e8926c673493766e9b0c139c3aa2ea69f22"
+}

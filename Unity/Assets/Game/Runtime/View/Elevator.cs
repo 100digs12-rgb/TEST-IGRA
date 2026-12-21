@@ -11,13 +11,18 @@ namespace Abyss
 {
     public sealed partial class WorldView
     {
-        readonly Transform[] grilles=new Transform[2], irises=new Transform[2], shaft=new Transform[5];
+        readonly Transform[] irises=new Transform[2], shaft=new Transform[5];
+        readonly SkinnedMeshRenderer[] grilles=new SkinnedMeshRenderer[2];
+        readonly int[] slides=new int[2];
+        Transform keyCap;
+        Vector3 stop;
         readonly Vector3[] irisRest=new Vector3[2];
         readonly List<(Renderer r,Material[] on,Material[] off)> bulbs=new List<(Renderer,Material[],Material[])>();
         Transform tunnel,arrow,button;
         Quaternion restAngle;
         Mesh dial;
         MeshRenderer scaleLight;
+        Material enamelScale;
         Lettering liftDigits;
         bool lit=true;
         float offset,heightTravel,lastDial=-1;
@@ -29,17 +34,27 @@ namespace Abyss
             for(int i=0;i<2;i++)
             {
                 string side=i==0?"L":"R";
-                grilles[i]=cabin.Part("Lift.Entrance.Gate"+side);
+                var leaf=grilles[i]=cabin.Part("Lift.Entrance.Gate"+side).GetComponentInChildren<SkinnedMeshRenderer>(true);
+                if(!leaf)throw new InvalidOperationException("Не найдена складная решётка "+side);
+                var mesh=leaf.sharedMesh;
+                slides[i]=-1;
+                for(int j=0;j<mesh.blendShapeCount;j++)if(mesh.GetBlendShapeName(j).EndsWith("Slide"))slides[i]=j;
+                if(slides[i]<0)throw new InvalidOperationException("Не найден ход створки "+side);
+                var box=leaf.localBounds;
+                box.Expand(new Vector3(3.38f,.072f,.072f));
+                leaf.localBounds=box;
                 irises[i]=cabin.Part("Lift.Entrance.Eye"+side+".Iris");
                 irisRest[i]=irises[i].localPosition;
             }
             button=cabin.Part("Lift.Entrance.Button");
+            keyCap=cabin.Part("Lift.Entrance.Button.Push");
+            stop=keyCap.localPosition;
             var root=environment.transform;
             tunnel=new GameObject("Шахта").transform;
             tunnel.SetParent(root,false);
             for(int i=0;i<shaft.Length;i++)shaft[i]=art.Place("ShaftBay",tunnel,Vector3.zero).transform;
             tunnel.gameObject.SetActive(false);
-            Vector3 center=layout.At("Lift",0,.43f,2.597f).U();
+            Vector3 center=layout.At("Lift",0,.38f,2.43f).U();
             var meter=art.Place("Gauge",root,center);
             arrow=meter.Part("Gauge.Needle");
             restAngle=arrow.rotation;
@@ -54,7 +69,8 @@ namespace Abyss
             var normals=new Vector3[radii.Length];Array.Fill(normals,Vector3.forward);dial.normals=normals;
             fan.GetComponent<MeshFilter>().sharedMesh=dial;
             scaleLight=fan.GetComponent<MeshRenderer>();
-            scaleLight.sharedMaterial=art.Mat("Base.Neon");scaleLight.shadowCastingMode=ShadowCastingMode.Off;
+            enamelScale=new Material(Resources.Load<Shader>("Look/Dial")){name="Стекло загрузки"};
+            scaleLight.sharedMaterial=enamelScale;scaleLight.shadowCastingMode=ShadowCastingMode.Off;
             liftDigits=new Lettering(art.font,root,layout.At("Lift",0,-.572f,2.978f).U(),
                 Quaternion.identity,.919f,.419f);
             foreach(var model in new[]{cabin,meter})
@@ -64,7 +80,8 @@ namespace Abyss
                 bool changed=false;
                 Material Dark(Material mat)
                 {
-                    if(!mat || !mat.IsKeywordEnabled("_EMISSION"))return mat;
+                    if(!mat || !(mat.IsKeywordEnabled("_EMISSION") ||
+                        mat.HasProperty("_EmissionColor") && mat.GetColor("_EmissionColor").maxColorComponent>.012f))return mat;
                     changed=true;
                     return art.Mat(mat.name=="Base.Glow"?"Base.Bronze":"Base.Night");
                 }
@@ -73,31 +90,29 @@ namespace Abyss
             }
             warningLight=Lamp(eye.transform,new Vector3(0,.31f,-.21f),"ff1909",0,6);
             warningLight.enabled=false;
-            Grille(0);Dial(0);
+            Grille(0);Dial(0);Current(true);
         }
 
         void Grille(float t)
         {
             float k=V.Smooth(t);
-            for(int i=0;i<2;i++)
-            {
-                var grill=grilles[i];
-                grill.position=layout.At("Lift",(i==0?-1:1)*Lerp(1.53f,.863f,k),-.201f).U();
-                grill.localScale=new Vector3(1+3.475f*k,1,1);
-            }
+            // The iron blades unfold about their rivets. Both stops are authored
+            // in Blender in the same fixed coordinates as the jamb.
+            for(int i=0;i<2;i++)grilles[i].SetBlendShapeWeight(slides[i],100*k);
         }
         void Dial(float t)
         {
             t=Clamp01(t);
             if(lastDial==t)return;
             lastDial=t;
+            enamelScale.SetFloat("_Fill",t);
             arrow.rotation=Quaternion.AngleAxis(-90+180*t,Vector3.forward)*restAngle;
             scaleLight.enabled=t>.001f;
             if(t<=0)return;
             for(int i=0;i<49;i++)
             {
                 float a=i*t*PI/48;
-                radii[i+1]=new Vector3(Cos(a),Sin(a),0)*.489f;
+                radii[i+1]=new Vector3(Cos(a),Sin(a),0)*.496f;
             }
             dial.vertices=radii;
         }
@@ -108,6 +123,7 @@ namespace Abyss
                 lit=value;
                 foreach(var (r,on,off) in bulbs)r.sharedMaterials=value?on:off;
             }
+            Shader.SetGlobalVector("_HotelBeam",new Vector4(layout.Gate.x,0,layout.Gate.z,value?amplitude:0));
             cabinLights[0].intensity=value?5.5f*amplitude:0;
             cabinLights[1].intensity=value?3.9f*amplitude:0;
         }
@@ -163,21 +179,19 @@ namespace Abyss
                 float hurry=ride.returning?0:V.Smooth((ride.Fraction-.71f)*3.49f);
                 heightTravel=Lerp(4.321f,11.89f,hurry)*V.Smooth(t/.33f);
                 ShaftMotion((ride.returning?-1:1)*heightTravel*dt);
-                bool flicker=!app.Config.reduceFlash && (t<.167f || (t>2.171f && t<2.291f));
-                Current(!flicker,.797f+.097f*Cos(13*t));
+                Current(true,.83f+.026f*Cos(3.1f*t));
                 Dial(ride.progress);
             }
             else
             {
                 if(tunnel.gameObject.activeSelf)tunnel.gameObject.SetActive(false);
                 Current(app.Sim.Power);
-                Dial(0);
+                Dial(opening?1:0);
                 Eyes(dt);
             }
+            CarStops();
             warningLight.enabled=alarm;
-            warningLight.intensity=alarm?(app.Config.reduceFlash?1.412f:5.7f+4.82f*Sin(t*10.47f)):0;
-            moon.color=alarm?Color.Lerp(ConvertSpace.Hex("e9deff"),ConvertSpace.Hex("ff3621"),
-                app.Config.reduceFlash?.26f:.49f+.42f*Sin(t*10.47f)):ConvertSpace.Hex("e9deff");
+            warningLight.intensity=alarm?1.412f:0;
         }
         partial void UpdateTravel(float dt)
         {
@@ -186,10 +200,10 @@ namespace Abyss
             foreach(var p in world.players)amount=Max(amount,p.liftHold/rules.factory.liftHold);
             if(world.lift.stage==Passage.Announcing || world.lift.stage==Passage.Countdown)amount=1;
             float pressure=V.Smooth(amount*10);
-            button.position=layout.LiftButton.U()-Vector3.forward*.019f*pressure;
+            keyCap.localPosition=stop-keyCap.parent.InverseTransformVector(Vector3.forward*.019f*pressure);
             if(amount>0)
             {
-                var c=button.position+new Vector3(0,-.053f,.181f);
+                var c=keyCap.position+Vector3.forward*.056f;
                 float ring=FirstPerson && me.liftHold>0?Clamp(.194f*(eye.transform.position-c).magnitude,.189f,.292f):.172f;
                 var tangent=FirstPerson && me.liftHold>0?-eye.transform.right:Vector3.right;
                 DrawArc("Neon",c,tangent,Vector3.up,2*PI*amount,PI*.5f,.015f,ring,48);
@@ -208,7 +222,7 @@ namespace Abyss
             CabinFrame(dt);
             CameraFrame(dt);
             PersonFrame(dt);
-            sparks.Tick(dt);
+            sparks.Tick(dt,eye.transform.position);
         }
         partial void ClearPassage()
         {
@@ -219,7 +233,7 @@ namespace Abyss
                 Grille(0);Current(true);Dial(0);
                 liftDigits.Active(false);
                 tunnel.gameObject.SetActive(false);
-                button.position=layout.LiftButton.U();
+                keyCap.localPosition=stop;
             }
             ResetRescue();
         }
@@ -227,6 +241,7 @@ namespace Abyss
         {
             EmptyCabin();ClearPhantoms();
             if(dial)Object.Destroy(dial);
+            if(enamelScale)Object.Destroy(enamelScale);
             FreeCast();
         }
         partial void FreeCast();

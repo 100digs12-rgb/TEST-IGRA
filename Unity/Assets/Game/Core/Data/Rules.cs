@@ -8,7 +8,19 @@ namespace Abyss.Core
     public sealed class Rules
     {
         public Motion player;
+        public PoseMotion motion;
         public StaffTable staff;
+        public KitchenMotion kitchen;
+        public ToyMotion toys;
+        public SpellMotion magic;
+        // Order is cursed, then four rarities for every school. Positions and radii in metres.
+        // One xyzw tuple per sphere. Allow the full length plus sharp blade tips.
+        public const int MaxStaffSupports=72;
+        public float[][] staffContacts;
+        ToolFit[] toolFits;
+        public ToolFit Fit(WeaponInstance w)=>toolFits[WeaponIndex(w)];
+        public static int WeaponIndex(WeaponInstance w)=>w.Cursed?0:1+4*(int)w.school+w.rarity;
+        public float[] Contacts(WeaponInstance w)=>staffContacts[WeaponIndex(w)];
         public Layout layout;
         public Obstacle[] barriers;
         public Balance test;
@@ -19,12 +31,25 @@ namespace Abyss.Core
             T Read<T>(string name) => JsonConvert.DeserializeObject<T>(asset(name),
                 new JsonSerializerSettings { TypeNameHandling = TypeNameHandling.None, MaxDepth = 48 });
             var rules = new Rules {
-                player = Read<Motion>("Rules"), staff = Read<StaffTable>("staffs"),
+                player = Read<Motion>("Rules"), motion = Read<PoseMotion>("PlayerMotion"), staff = Read<StaffTable>("staffs"),
+                toys=Read<ToyMotion>("ToyMotion"),
+                magic=Read<SpellMotion>("SpellMotion"),
+                kitchen=Read<KitchenMotion>("Service"), staffContacts=Read<float[][]>("StaffContacts"),
                 layout = Read<Layout>("Layout"), barriers = Read<Obstacle[]>("Barriers"),
                 test = Read<Balance>("TestBalance"), factory = Read<ExpeditionRules>("Expedition")
             };
-            if (rules.player.step_hz < 30 || rules.player.teams.Length != 10 ||
+            var tools=Read<float[][]>("ToolContacts");
+            if(tools?.Length!=21 || Array.Exists(tools,row => row==null || row.Length!=10 || Array.Exists(row,x=>!float.IsFinite(x))
+                || row[5]<=0 || row[7]<=row[5] || row[7]>.49f || row[8]<1 || row[8]>2.54f || row[9]<=0 || row[9]>.89f))
+                throw new FormatException("Неверные размеры посадки оружия");
+            rules.toolFits=Array.ConvertAll(tools,r=>new ToolFit(r));
+            if (rules.staffContacts?.Length!=21 || Array.Exists(rules.staffContacts, row =>
+                row==null || row.Length%4!=0 || row.Length<20 || row.Length>4*MaxStaffSupports))
+                throw new FormatException("Неверные опорные точки посохов");
+            if (rules.magic?.Valid!=true || rules.toys?.Valid!=true || rules.motion?.Valid!=true || rules.player.step_hz < 30 || rules.player.teams.Length != 10 || rules.staff.stream?.Valid!=true ||
                 rules.staff.power.Length != 4 || rules.test.potionPrices.Length != 5 ||
+                rules.test.beamRange<=rules.test.beamHand || rules.test.beamHand<=0 ||
+                rules.test.beamStep<=0 || rules.test.beamHold<=0 || rules.test.beamSpeed<=0 ||
                 rules.barriers.Length < 50 || rules.test.hallSize < 16 || rules.test.factorySide < 4)
                 throw new FormatException("Неверные параметры баланса или геометрии");
             return rules;
@@ -33,10 +58,29 @@ namespace Abyss.Core
         public float Dt => 1f / player.step_hz;
     }
 
+    // Baked from the vertices of each item after its normal in-game rotation.
+    // Core is a length up the staff. Face and Back are depths on the central axis.
+    public readonly struct ToolFit
+    {
+        public readonly float Core,Face,Back,Pitch,Mid,Foot,Side,Thickness,Length,Width;
+        public ToolFit(float[] r)
+        {
+            Core=r[0];Face=r[1];Back=r[2];Pitch=r[3];Mid=r[4];Foot=r[5];Side=r[6];Thickness=r[7];
+            Length=r[8];Width=r[9];
+        }
+    }
+
+    [Serializable] public sealed class KitchenMotion
+    {
+        public float patrol_m,patrolSpeed_m_s,step_m,pick_s,carry_s,reach_s,scoop_s,leave_s,throw_s,
+            flight_s,kettlePosition_m,bowlPosition_m;
+    }
+
     [Serializable] public sealed class Balance
     {
         public int initialDoubloons, radioPrice, startingSeed;
         public int[] potionPrices;
+        public float beamHand,beamRange,beamStep,beamHold,beamSpeed;
         public float throwSpeed, throwLift, catchRadius, toyReach, liftTravelSeconds, doorSeconds,
             pullSeconds, bossChangeSeconds, swingPrepare, swingRange, swingHalfDegrees, knockdownChance,
             chargeSpeed, bossWalk, clownPullSeconds, modulePitch, hallSize, doorWidth, factoryHeight,
@@ -50,12 +94,31 @@ namespace Abyss.Core
         public int factorySide, extraLinks, collapseCount;
     }
 
+    // The flywheel, lever and aiming use the same mechanical stops. Positions
+    // are relative to the bench top in metres, rotation in degrees.
+    public readonly struct PressMotion
+    {
+        public readonly float X,Z,Height,Length,Start,Stop,Bed,Gap,Hand,Stance;
+        public PressMotion(float[] r)
+        {
+            X=r[0]; Z=r[1]; Height=r[2]; Length=r[3]; Start=r[4]; Stop=r[5];
+            Bed=r[6]; Gap=r[7]; Hand=r[8]; Stance=r[9];
+        }
+        public float Angle(float progress)=>Start+(Stop-Start)*progress;
+        public V Handle(Layout layout,float progress=0,int side=0)
+        {
+            float angle=Angle(progress)*MathF.PI/180;
+            return layout.At("Large",X+side*Hand,Z-Length*MathF.Sin(angle),Height+Length*MathF.Cos(angle));
+        }
+    }
+
     [Serializable] public sealed class Layout
     {
         public float height, lower, relic_x, seat_pitch;
         public float[] half, range, start, vials_x, soup_x, bowl_rows_y, radii, lift, hall_posts;
         public Stair stairs;
         public Dictionary<string, float[]> zones, sizes, slots, press;
+        [Newtonsoft.Json.JsonIgnore] public PressMotion Press=>new PressMotion(press["Large"]);
         public V At(string id, float x=0, float z=0, float y=0)
         {
             var a = zones[id];
@@ -125,9 +188,23 @@ namespace Abyss.Core
         public float windup_fraction, ultimate_s;
         public int[] levels;
         public Starter starter;
+        public FlameRules stream;
         public Schools schools;
         public string Name(School s) => s == School.Heal ? schools.heal.name : schools.Get(s).name;
         public string Ultimate(School s) => s == School.Heal ? schools.heal.ultimate : schools.Get(s).ultimate;
+        public string Ultimate(WeaponInstance weapon) => weapon.FireStaff ? stream.ultimates[weapon.rarity] : Ultimate(weapon.school);
+    }
+    [Serializable] public sealed class FlameRules
+    {
+        public float capacity, drain_s, regen_s, rest_s, prepare_s, range_m, pulse_s, flight_s;
+        public float phoenix_min_s,phoenix_max_s;
+        public float Flight(int rarity,float distance,float reach)=>rarity!=3?flight_s:
+            phoenix_min_s+(phoenix_max_s-phoenix_min_s)*Math.Clamp(distance/Math.Max(.001f,reach),0,1);
+        public string[] ultimates;
+        public float[] duration_s;
+        public bool Valid => capacity>0 && drain_s>0 && regen_s>0 && rest_s>=0 && prepare_s>0 &&
+            range_m>0 && pulse_s>0 && flight_s>0 && phoenix_min_s>0 && phoenix_max_s>=phoenix_min_s &&
+            ultimates?.Length==4 && duration_s?.Length==4;
     }
     [Serializable] public sealed class Starter { public float damage, interval_s, range_m; }
     [Serializable] public sealed class Schools

@@ -38,6 +38,10 @@ Desktop.ini
 !/Builds/Windows/
 /Builds/Windows/*
 !/Builds/Windows/Test-1.0/
+/Builds/Windows/Intro04/*DoNotShip*/
+/Builds/Windows/Intro04/*DontShip*/
+/Builds/Windows/Intro04/*.pdb
+!/Builds/Windows/Intro04/
 /Builds/Windows/Test-1.0/*DoNotShip*/
 /Builds/Windows/Test-1.0/*DontShip*/
 /Builds/Windows/Test-1.0/*.pdb

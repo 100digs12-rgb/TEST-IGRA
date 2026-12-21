@@ -26,6 +26,30 @@
   ],
   "windup_fraction": 0.25,
   "ultimate_s": 0.5,
+  "stream": {
+    "capacity": 100,
+    "drain_s": 20,
+    "regen_s": 25,
+    "rest_s": 1,
+    "prepare_s": 0.33333334,
+    "range_m": 12,
+    "pulse_s": 0.2,
+    "flight_s": 0.1,
+    "phoenix_min_s": 0.2,
+    "phoenix_max_s": 0.6,
+    "ultimates": [
+      "Огненный разрыв",
+      "Огненный смерч",
+      "Скрещённые серпы",
+      "Солнечный феникс"
+    ],
+    "duration_s": [
+      1.05,
+      1.42,
+      1.64,
+      2.1
+    ]
+  },
   "starter": {
     "damage": 12,
     "interval_s": 1.2,

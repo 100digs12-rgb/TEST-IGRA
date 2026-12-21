@@ -19,6 +19,7 @@ namespace Abyss
             weapon=new WeaponInstance{school=School.Frost,rarity=1}};
         readonly Item stew=new Item{id=-102,kind=Kind.Soup,variant=0};
         Transform shade,spectre,screw;
+        Wisp guest;
         Puppet titleBeast;
         Light passing,backlight,softbox;
         Episode previousEpisode;
@@ -53,6 +54,7 @@ namespace Abyss
             titleBeast=new Puppet(shade.gameObject,6.2f);
             shade.gameObject.SetActive(false);
             spectre=art.Place("spirit0",parent,Vector3.zero,180).transform;
+            guest=new Wisp(spectre.gameObject);
             spectre.localScale=Vector3.one*1.87f;
             spectre.gameObject.SetActive(false);
             screw=new GameObject("Болтик").transform;screw.SetParent(parent,false);
@@ -106,12 +108,6 @@ namespace Abyss
             Dial(.46f+.29f*Sin(elapsed*.337f)+jerk*.16f);
             passing.transform.position=layout.At("Lift",-.487f,-.351f,offset+.17f).U();
             float brightness=.83f+.087f*Cos(elapsed*2.35f);
-            if(!app.Config.reduceFlash)
-            {
-                float v=Repeat(elapsed,16.42f);
-                if(v>14.03f && v<14.17f || v>14.379f && v<14.448f)brightness*=.36f;
-                if(show==Episode.Shadow && (t>.22f && t<.343f || t>2.066f && t<2.15f))brightness*=.12f;
-            }
             Current(true,brightness*(1-.82f*dim));
             softbox.intensity=1.42f*(1-.81f*dim);
             passing.intensity=3.24f*(1+dim*.69f)*Sin(offset*PI/4.52f);
@@ -132,7 +128,8 @@ namespace Abyss
             {
                 float f=Clamp01(t/3.2f);
                 spectre.position=layout.At("Lift",1.42f-3.21f*f,-.85f+2.37f*f,1.585f+.337f*Sin(7.5f*f)).U();
-                spectre.rotation=Quaternion.Euler(-11,155-26*f,8*Cos(f*16));
+                spectre.rotation=Quaternion.Euler(-11,-25-26*f,8*Cos(f*16))*guest.Facing;
+                guest.Pose(t*7,visit,12*Sin(f*8));
                 if(Chance(52*visit,dt))sparks.Add("Phantom",spectre.position+Scatter(.061f),new Vector3(.323f,.083f,-.1f),.034f,.61f,-.07f);
             }
             BoltFlight(show==Episode.Screw,t);
@@ -156,7 +153,7 @@ namespace Abyss
             if(Chance(4+app.Config.particles,dt))
                 sparks.Add("Glow",layout.At("Lift",Random(-1.83f,1.31f),Random(.02f,2.6f),Random(.21f,2.5f)).U(),
                     new Vector3(.021f,.037f,0),Random(.0012f,.0041f),2.18f,-.0002f);
-            sparks.Tick(dt);
+            sparks.Tick(dt,eye.transform.position);
             episodeAge=t;
         }
         void CupAndStaff(float dt,float t,float broth,float slip)
@@ -166,7 +163,7 @@ namespace Abyss
             actor.pose=eating?Pose.Drink:Pose.Idle;
             actor.visual=eating?stew:cane;
             actor.poseTime=eating?Arch(t,.906f,1.934f,2.153f,2.945f):0;
-            pose.Build(actor,rules,false,0,0,1.77f,Vector3.zero,0);
+            pose.Build(actor,rules,false,0,0,1.77f,Vector3.zero,Delivery.Rest);
             if(eating && t>1.92f)pose.fill=0;
             float stow=eating?1-Ease(.25f,.89f,broth):Ease(0,.25f,broth);
             Vector3 drift=new Vector3(.096f*slip,-.03f*slip+.012f*Sin(elapsed*2.51f),-.125f*slip);

@@ -1,0 +1,134 @@
+{
+  "fps": 60,
+  "duration_s": 14.1,
+  "walk_s": [
+    1,
+    1.35,
+    5,
+    5.55
+  ],
+  "run_s": [
+    2.85,
+    3.35,
+    4.7,
+    5.15
+  ],
+  "duck_s": [
+    5.6,
+    6,
+    7.44,
+    7.85
+  ],
+  "sneak_s": [
+    6.1,
+    6.35,
+    7.14,
+    7.43
+  ],
+  "jump_s": 7.94,
+  "cast_s": 9.5,
+  "hold_s": 1.55,
+  "ultimate_s": 12,
+  "attack_walk_s": [
+    9.92,
+    10.15,
+    10.74,
+    11.07
+  ],
+  "target_m": [
+    -0.45,
+    -4.65,
+    1.27
+  ],
+  "carry_deg": [
+    22,
+    35,
+    53,
+    62,
+    43
+  ],
+  "cast_deg": 74,
+  "grip_from_wrist_m": [
+    0.067,
+    -0.131,
+    -0.002
+  ],
+  "tiers": [
+    "Common",
+    "Rare",
+    "Epic",
+    "Legendary"
+  ],
+  "camera": [
+    -5.8,
+    -3.6,
+    2.1
+  ],
+  "stand_m": 3.98,
+  "raise_s": 0.3,
+  "release_s": 0.4,
+  "ultimate_recovery_s": 0.76,
+  "grip_twist_deg": -36,
+  "ultimates": [
+    {
+      "title": "Огненный разрыв",
+      "pose": [
+        -6,
+        -3,
+        0.125,
+        -0.04
+      ],
+      "rays": 8,
+      "embers": 15,
+      "rings": 1,
+      "size": 0.56,
+      "life_s": 0.7,
+      "wave_scale": 0.35
+    },
+    {
+      "title": "Огненный смерч",
+      "pose": [
+        30,
+        19,
+        0.155,
+        0.07
+      ],
+      "rays": 10,
+      "embers": 24,
+      "rings": 1,
+      "size": 0.74,
+      "life_s": 0.91,
+      "wave_scale": 0.55
+    },
+    {
+      "title": "Скрещённые серпы",
+      "pose": [
+        58,
+        53,
+        0.02,
+        0.15
+      ],
+      "rays": 12,
+      "embers": 32,
+      "rings": 2,
+      "size": 0.96,
+      "life_s": 1.06,
+      "wave_scale": 0.77
+    },
+    {
+      "title": "Солнечный феникс",
+      "pose": [
+        -14,
+        4,
+        0.32,
+        -0.1
+      ],
+      "rays": 16,
+      "embers": 48,
+      "rings": 3,
+      "size": 1.22,
+      "life_s": 1.35,
+      "wave_scale": 1
+    }
+  ]
+}

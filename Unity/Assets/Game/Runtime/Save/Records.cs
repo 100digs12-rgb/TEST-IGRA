@@ -126,7 +126,8 @@ namespace Abyss
             {
                 lease=files.OwnSlot(index);
                 var stored=files.Open(index);
-                var sim=new Simulation(Rules);
+                var sim=new Simulation(Rules,DeveloperProfile);
+                if(DeveloperProfile)limit=1;
                 if(create)
                 {
                     if(stored.Present && !replace){Notify("Слот уже занят");return false;}
@@ -175,8 +176,9 @@ namespace Abyss
             if(activeSlot<0 || IsClient || !Sim.Away || Sim.Lift.stage!=Passage.Ground)return;
             if(!files.Open(activeSlot).Available){Notify("Контрольная точка недоступна");return;}
             int i=activeSlot;
+            bool developer=DeveloperProfile;
             ToTitle();
-            BeginRun(i,false);
+            if(developer)BeginTest();else BeginRun(i,false);
         }
 
         partial void WatchGame()
@@ -201,6 +203,7 @@ namespace Abyss
             LeaveNetwork();QuitVoice();ResetAudio();
             slotLease?.Dispose();slotLease=null;
             activeSlot=-1;savedOn=-12;wheel=false;
+            if(DeveloperProfile && !quitting)LeaveTest();
             if(!quitting)ReloadList();
         }
         partial void OnAlerts()

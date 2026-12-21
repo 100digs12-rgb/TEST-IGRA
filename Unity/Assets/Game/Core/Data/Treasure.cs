@@ -61,10 +61,17 @@ namespace Abyss.Core
             var preferred=new List<(V p,int yaw)>();
             var reserve=new List<(V p,int yaw)>();
             var central=new List<(V p,int yaw)>();
+            var lofts=new List<(V p,int yaw)>();
             var f=raid.plan;
             foreach(var cell in f.cells)
             {
                 if(cell.index==f.entrance || cell.index==f.chamber)continue;
+                if(cell.hall==Hall.Gallery && !f.ThroughGallery(cell) && !f.SortingGallery(cell))
+                {
+                    int side=cell.ClosedSide(cell.design);
+                    lofts.Add((cell.Rim(side,GalleryLayout.ChestOffset,Architect.DeckHeight,GalleryLayout.Inset),
+                        (side*90+270)%360));
+                }
                 for(int s=0;s<4;s++)
                 {
                     int yaw=(s*90+180)%360;
@@ -85,6 +92,10 @@ namespace Abyss.Core
                 }
             }
             raid.dice.Shuffle(preferred);raid.dice.Shuffle(reserve);preferred.AddRange(reserve);preferred.AddRange(central);
+            // A loft replaces a floor slot. Keep the roll independent of prize rarity.
+            var placement=new Dice(f.seed);
+            if(lofts.Count>0 && placement.Percent(GalleryLayout.LoftChance))
+                preferred.Insert(0,lofts[placement.Roll(lofts.Count)]);
             foreach(var spot in preferred)
             {
                 bool near=false;

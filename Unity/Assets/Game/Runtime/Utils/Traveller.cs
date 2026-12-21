@@ -112,7 +112,7 @@ namespace Abyss.Inspection
             if(fight && p.Bag.carry==null && weapon>=0)
             {
                 var spell=new Shot(r,p.Bag.slots[weapon].Top.weapon);
-                var other=Near(spell.reach-.21f);
+                var other=Near(spell.Range-.21f);
                 var lockOn=other??prefer;
                 if(lockOn!=null)
                 {
@@ -239,7 +239,7 @@ namespace Abyss.Inspection
                 new V(-1.65f,s.Layout.lower,-1.4f),new V(-5.09f,s.Layout.lower,-1.4f)})
                 foreach(var cmd in Walk(waypoint,.18f))yield return cmd;
             var table=s.StationPoint(ActionId.Forge);
-            foreach(var cmd in Walk(table-V.Forward*1.62f-V.Up*1.345f,.166f))yield return cmd;
+            foreach(var cmd in Walk(table.WithY(s.Layout.lower)-V.Forward*1.62f,.166f))yield return cmd;
             var it=p.Bag.slots[BestWeapon()].Top;
             Expect(p.record.seals>=s.ForgeCost(it) && s.ForgeCost(it)>0,"Материалы для ковки");
             int start=it.weapon.level;

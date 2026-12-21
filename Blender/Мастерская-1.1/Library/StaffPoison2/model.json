@@ -1,0 +1,533 @@
+{
+  "name": "StaffPoison2",
+  "sheet": "Оружие/Посох-огня/03-Эпический.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Epic.blend",
+  "sourceSHA256": "5049e3a5b7d5d708b37ee0f9389155b440acb1c77863ec6f6e53fcb97f729034",
+  "companion": null,
+  "originalTriangles": 21160,
+  "triangles": 19784,
+  "parts": 21,
+  "nodes": [
+    {
+      "name": "StaffPoison2",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffPoison2.Bead0",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        -0.047,
+        -0.093,
+        1.02423
+      ],
+      "origin": [
+        -0.047,
+        -0.093,
+        1.02423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Bead0.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Bead0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.047,
+        -0.093,
+        1.02423
+      ],
+      "bounds": [
+        [
+          -0.05326,
+          -0.10133,
+          1.01723
+        ],
+        [
+          -0.04034,
+          -0.08644,
+          1.03123
+        ]
+      ],
+      "materials": [
+        "Base.RodVeninLight",
+        "Base.RodCitron"
+      ],
+      "verts": 61,
+      "triangles": 114,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Bead1",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.04,
+        0.053,
+        1.02423
+      ],
+      "origin": [
+        0.04,
+        0.053,
+        1.02423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Bead1.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Bead1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.04,
+        0.053,
+        1.02423
+      ],
+      "bounds": [
+        [
+          0.03242,
+          0.0429,
+          1.01575
+        ],
+        [
+          0.04806,
+          0.06094,
+          1.03271
+        ]
+      ],
+      "materials": [
+        "Base.RodVeninLight",
+        "Base.RodCitron"
+      ],
+      "verts": 61,
+      "triangles": 114,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Bead2",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.027,
+        -0.081,
+        1.02423
+      ],
+      "origin": [
+        0.027,
+        -0.081,
+        1.02423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Bead2.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Bead2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.027,
+        -0.081,
+        1.02423
+      ],
+      "bounds": [
+        [
+          0.0181,
+          -0.09286,
+          1.01427
+        ],
+        [
+          0.03647,
+          -0.07167,
+          1.03419
+        ]
+      ],
+      "materials": [
+        "Base.RodVeninLight",
+        "Base.RodCitron"
+      ],
+      "verts": 61,
+      "triangles": 114,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Bead3",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        -0.074,
+        0.042,
+        1.02423
+      ],
+      "origin": [
+        -0.074,
+        0.042,
+        1.02423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Bead3.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Bead3",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.074,
+        0.042,
+        1.02423
+      ],
+      "bounds": [
+        [
+          -0.08422,
+          0.02838,
+          1.01279
+        ],
+        [
+          -0.06312,
+          0.05271,
+          1.03567
+        ]
+      ],
+      "materials": [
+        "Base.RodVeninLight",
+        "Base.RodCitron"
+      ],
+      "verts": 61,
+      "triangles": 114,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Cast",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.29323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.29323
+      ]
+    },
+    {
+      "name": "StaffPoison2.Core",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffPoison2.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.28086,
+          -0.15813,
+          0.79823
+        ],
+        [
+          0.28086,
+          0.15813,
+          1.28462
+        ]
+      ],
+      "materials": [
+        "Base.RodBronzed",
+        "Base.RodStraw",
+        "Base.RodTarnished",
+        "Base.RodInlay",
+        "Base.RodMintGlass",
+        "Base.RodWine",
+        "Base.RodCorkSeal",
+        "Base.RodBuff",
+        "Base.RodDarkElm",
+        "Base.RodPearlGlass",
+        "Base.RodGlimmer",
+        "Base.RodSable",
+        "Base.RodZinc",
+        "Base.RodAmethyst",
+        "Base.RodEdged",
+        "Base.RodRoyal"
+      ],
+      "verts": 2795,
+      "triangles": 5310,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Grip",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffPoison2.Haft",
+      "type": "MESH",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.12495,
+          -0.06928,
+          -0.74177
+        ],
+        [
+          0.12495,
+          0.06928,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.CaneFireBrass",
+        "Base.CaneFireBronze",
+        "Base.CaneFireGold",
+        "Base.CaneFireShade",
+        "Base.CaneEpicGemDeep",
+        "Base.CaneEpicGem2",
+        "Base.CaneEpicRim2",
+        "Base.CaneEpicGlint",
+        "Base.CaneEpicAsh",
+        "Base.CaneEpicSteel",
+        "Base.CaneEpicSeam",
+        "Base.CaneEpicHideEdge",
+        "Base.CaneEpicHide",
+        "Base.CaneEpicSteelEdge"
+      ],
+      "verts": 5650,
+      "triangles": 11100,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Heel",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffPoison2.Pendant0",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.126,
+        -0.116,
+        1.08423
+      ],
+      "origin": [
+        0.126,
+        -0.116,
+        1.08423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Pendant0.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Pendant0",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.126,
+        -0.116,
+        1.08423
+      ],
+      "bounds": [
+        [
+          0.09539,
+          -0.1416,
+          1.01534
+        ],
+        [
+          0.15661,
+          -0.1022,
+          1.09096
+        ]
+      ],
+      "materials": [
+        "Base.RodStraw",
+        "Base.RodBronzed",
+        "Base.RodInlay",
+        "Base.RodSable",
+        "Base.RodTusk",
+        "Base.RodBuff"
+      ],
+      "verts": 507,
+      "triangles": 966,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.Venom",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.02423
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.02423
+      ]
+    },
+    {
+      "name": "StaffPoison2.Venom.Geo",
+      "type": "MESH",
+      "parent": "StaffPoison2.Venom",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.02423
+      ],
+      "bounds": [
+        [
+          -0.15068,
+          -0.15776,
+          0.87323
+        ],
+        [
+          0.15068,
+          0.15776,
+          1.04023
+        ]
+      ],
+      "materials": [
+        "Base.RodVeninDark",
+        "Base.RodVenin",
+        "Base.RodVeninLight",
+        "Base.RodCitron"
+      ],
+      "verts": 1034,
+      "triangles": 1952,
+      "groups": []
+    },
+    {
+      "name": "StaffPoison2.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffPoison2.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffPoison2",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "72b755c2154e5e71c6d3b3c4dbc3f21ff841b2c16c8b040b5f17a23394c5e31f"
+}

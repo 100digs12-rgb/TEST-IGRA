@@ -347,6 +347,102 @@
       "radius_m": 0,
       "pitch_variation": 0,
       "approved": false
+    },
+    "coalBed": {
+      "wav": "Sound/coalBed.wav",
+      "bus": 1,
+      "gain": 0.32,
+      "radius_m": 7,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "staffCloth": {
+      "wav": "Sound/staffCloth.wav",
+      "bus": 1,
+      "gain": 0.5,
+      "radius_m": 8,
+      "pitch_variation": 0.048,
+      "approved": false
+    },
+    "jetIgnite": {
+      "wav": "Sound/jetIgnite.wav",
+      "bus": 1,
+      "gain": 0.69,
+      "radius_m": 15,
+      "pitch_variation": 0.035,
+      "approved": false
+    },
+    "jetFlow": {
+      "wav": "Sound/jetFlow.wav",
+      "bus": 1,
+      "gain": 0.59,
+      "radius_m": 17,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "jetScorch": {
+      "wav": "Sound/jetScorch.wav",
+      "bus": 1,
+      "gain": 0.49,
+      "radius_m": 12,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "jetEnd": {
+      "wav": "Sound/jetEnd.wav",
+      "bus": 1,
+      "gain": 0.54,
+      "radius_m": 13,
+      "pitch_variation": 0.046,
+      "approved": false
+    },
+    "solarPull": {
+      "wav": "Sound/solarPull.wav",
+      "bus": 1,
+      "gain": 0.63,
+      "radius_m": 16,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "solarLaunch": {
+      "wav": "Sound/solarLaunch.wav",
+      "bus": 1,
+      "gain": 0.73,
+      "radius_m": 21,
+      "pitch_variation": 0.021,
+      "approved": false
+    },
+    "fireRupture": {
+      "wav": "Sound/fireRupture.wav",
+      "bus": 1,
+      "gain": 0.89,
+      "radius_m": 24,
+      "pitch_variation": 0.025,
+      "approved": false
+    },
+    "fireCyclone": {
+      "wav": "Sound/fireCyclone.wav",
+      "bus": 1,
+      "gain": 0.89,
+      "radius_m": 26,
+      "pitch_variation": 0.018,
+      "approved": false
+    },
+    "fireSickles": {
+      "wav": "Sound/fireSickles.wav",
+      "bus": 1,
+      "gain": 0.92,
+      "radius_m": 28,
+      "pitch_variation": 0,
+      "approved": false
+    },
+    "firePhoenix": {
+      "wav": "Sound/firePhoenix.wav",
+      "bus": 1,
+      "gain": 0.95,
+      "radius_m": 31,
+      "pitch_variation": 0.012,
+      "approved": false
     }
   }
 }

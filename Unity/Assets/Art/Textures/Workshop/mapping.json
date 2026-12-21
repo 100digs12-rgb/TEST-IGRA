@@ -1,0 +1,154 @@
+{
+  "Chestnut": {
+    "color": "853e29",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Chestnut.png"
+  },
+  "Heather": {
+    "color": "b86673",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Heather.png"
+  },
+  "Lichen": {
+    "color": "848258",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Lichen.png"
+  },
+  "Biscuit": {
+    "color": "dfaa7a",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Biscuit.png"
+  },
+  "Powder": {
+    "color": "e9a293",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Powder.png"
+  },
+  "Wheat": {
+    "color": "ad7b4e",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Wheat.png"
+  },
+  "Saffron": {
+    "color": "da8027",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Saffron.png"
+  },
+  "Lilac": {
+    "color": "c87596",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Lilac.png"
+  },
+  "Hemp": {
+    "color": "dbac78",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Hemp.png"
+  },
+  "PlushCord": {
+    "color": "ed9e5e",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/PlushCord.png"
+  },
+  "Velveteen": {
+    "color": "8a2c46",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Workshop/Velveteen.png"
+  },
+  "Tar": {
+    "color": "2f1724",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "texture": "Textures/Workshop/Tar.png"
+  },
+  "Char": {
+    "color": "34202e",
+    "emission": 0,
+    "metallic": 0.23,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Workshop/Char.png"
+  },
+  "GlazeRed": {
+    "color": "b31918",
+    "emission": 0.26,
+    "metallic": 0.55,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Workshop/GlazeRed.png"
+  },
+  "HotWelt": {
+    "color": "fb2408",
+    "emission": 2.45,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "texture": "Textures/Workshop/HotWelt.png"
+  },
+  "EmbroideredX": {
+    "color": "ff9c27",
+    "emission": 4.38,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "texture": "Textures/Workshop/EmbroideredX.png"
+  },
+  "ColdGem": {
+    "color": "8d1635",
+    "emission": 0.22,
+    "metallic": 0.42,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Workshop/ColdGem.png"
+  },
+  "Ruby": {
+    "color": "d71c29",
+    "emission": 0.82,
+    "metallic": 0.15,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "texture": "Textures/Workshop/Ruby.png"
+  },
+  "CoalTip": {
+    "color": "dd2116",
+    "emission": 1.64,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.28,
+    "texture": "Textures/Workshop/CoalTip.png"
+  }
+}

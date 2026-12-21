@@ -1,0 +1,18 @@
+{
+  "Overall": {
+    "color": "efa112",
+    "emission": 0,
+    "metallic": 0.036,
+    "opacity": 1,
+    "smoothness": 0.274,
+    "texture": "Textures/Outfit/Overall.png"
+  },
+  "Doeskin": {
+    "color": "583549",
+    "emission": 0,
+    "metallic": 0.036,
+    "opacity": 1,
+    "smoothness": 0.43,
+    "texture": "Textures/Outfit/Overall.png"
+  }
+}

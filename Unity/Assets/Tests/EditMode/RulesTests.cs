@@ -92,7 +92,7 @@ namespace Abyss.Tests
                         school!=School.Rage?1:level<10?1.6:level<30?1.75:1.9;
                     Assert.That(shot.Direct,Is.EqualTo(raw*factor).Within(.00005));
                     Assert.That(shot.Interval,Is.EqualTo(1.2-.2*tier).Within(.00001));
-                    Assert.That(shot.Prepare,Is.EqualTo(shot.Interval/4).Within(.00001));
+                    Assert.That(shot.Prepare,Is.EqualTo(school==School.Fire?1d/3:shot.Interval/4).Within(.00001));
                     Assert.That(shot.Unlocked,Is.EqualTo(level>=20));
                     Assert.That(shot.Master,Is.EqualTo(level==30));
                 }
@@ -186,6 +186,60 @@ namespace Abyss.Tests
             foreach(var q in s.Players)q.merit=0;
             Assert.That(SealShares.Assign(s.Players,25,.1,ref dice),Is.True);
             Assert.That(s.Players.Count(q=>q.reward==3),Is.EqualTo(5));
+        }
+
+        [Test]
+        public void ShaderDefaultsUpgradeOnlyLegacyOptions()
+        {
+            var old=new Settings{shaderVersion=0,width=1600,master=.21f,roughness=false,motionBlur=true,grain=3};
+            old.Validate();
+            Assert.That(old.width,Is.EqualTo(1600));
+            Assert.That(old.master,Is.EqualTo(.21f));
+            Assert.That(old.roughness && old.relief && old.colorGrade && old.aberration,Is.True);
+            Assert.That(old.ssao && old.detailMaps && old.contactShadows && old.heightFog && old.lightCookies,Is.True);
+            Assert.That(old.motionBlur || old.dither || old.lens || old.steppedLight || old.posterize || old.interference,Is.False);
+            Assert.That(old.grain,Is.EqualTo(1));
+            Assert.That(old.pixelation,Is.EqualTo(1));
+            old.ssao=false;
+            old.Validate();
+            Assert.That(old.ssao,Is.False);
+            old.RecommendedShaders();
+            Assert.That(old.ssao,Is.True);
+            Assert.That(old.master,Is.EqualTo(.21f));
+        }
+
+        [Test]
+        public void ShaderChoicesSurvivePresetsAndReload()
+        {
+            var files=new GameFiles(Path.Combine(Application.dataPath,"../Temp/Cases",Guid.NewGuid().ToString("N")),rules);
+            var options=new Settings();
+            Assert.That(options.matteMaterials,Is.True);
+            foreach(bool enabled in new[]{false,true})
+            {
+                options.matteMaterials=enabled;
+                options.ssao=options.detailMaps=options.heightFog=options.contactShadows=options.lightCookies=enabled;
+                options.bloom=options.shafts=options.vignette=options.relief=options.roughness=enabled;
+                options.motionBlur=options.interference=options.aberration=options.lens=enabled;
+                options.dither=options.posterize=options.steppedLight=options.colorGrade=enabled;
+                options.grain=enabled?5:-1;options.pixelation=enabled?-2:4;
+                options.Validate();
+                for(int tier=0;tier<4;tier++)
+                {
+                    options.Preset(tier);
+                    options.Validate();
+                    Assert.That(options.matteMaterials,Is.EqualTo(enabled));
+                    Assert.That(options.bloom,Is.EqualTo(enabled));
+                    Assert.That(new[]{options.ssao,options.detailMaps,options.heightFog,options.contactShadows,options.lightCookies},
+                        Is.All.EqualTo(enabled));
+                    Assert.That(options.grain,Is.EqualTo(enabled?3:0));
+                    Assert.That(options.pixelation,Is.EqualTo(enabled?0:3));
+                }
+                var previous=JsonUtility.ToJson(options);
+                files.Write(options);
+                options=files.ReadOptions().value;
+                Assert.That(JsonUtility.ToJson(options),Is.EqualTo(previous));
+                Assert.That(options.matteMaterials,Is.EqualTo(enabled));
+            }
         }
 
         [Test]

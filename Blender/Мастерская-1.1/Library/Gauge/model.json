@@ -1,0 +1,122 @@
+{
+  "name": "Gauge",
+  "sheet": "Индикатор-загрузки-лифта.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 2172,
+  "triangles": 6564,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "Gauge",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Gauge.Geo",
+      "type": "MESH",
+      "parent": "Gauge",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.74401,
+          -0.197,
+          -0.059
+        ],
+        [
+          0.74401,
+          0.1525,
+          0.625
+        ]
+      ],
+      "materials": [
+        "Base.InnElm",
+        "Base.PortRust",
+        "Base.PortFace",
+        "Base.PortIron",
+        "Base.PortAged",
+        "Base.PortGold",
+        "Base.PortBlaze",
+        "Base.PortPearl"
+      ],
+      "verts": 3328,
+      "triangles": 6460,
+      "groups": []
+    },
+    {
+      "name": "Gauge.Needle",
+      "type": "EMPTY",
+      "parent": "Gauge",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.087,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.087,
+        0.0
+      ]
+    },
+    {
+      "name": "Gauge.Needle.Geo",
+      "type": "MESH",
+      "parent": "Gauge.Needle",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.087,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.047,
+          -0.1035,
+          0.0
+        ],
+        [
+          0.047,
+          -0.075,
+          0.489
+        ]
+      ],
+      "materials": [
+        "Base.PortLac",
+        "Base.Flame",
+        "Base.Glow"
+      ],
+      "verts": 58,
+      "triangles": 104,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "3ffed97b3d2d72588fe9e6550b052c46ae3a1d8d0819c45d269c8a3c49468c81"
+}

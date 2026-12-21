@@ -25,6 +25,9 @@ namespace Abyss
                 at=root.InverseTransformPoint(t.position);
                 units=root.lossyScale.x/t.parent.lossyScale.x;
             }
+            public Quaternion Rotation=>bone.rotation*axes;
+            public float Factor=>bone.localScale.x/scale.x;
+            public Vector3 Offset(Vector3 metres)=>bone.position+Rotation*metres;
             public void Rotate(float x=0,float y=0,float z=0)=>Turn(Quaternion.Euler(x,y,z));
             public void Turn(Quaternion q)=>bone.localRotation=basis*q*undoBasis*bind;
             public void Direct(Quaternion frame,Vector3 original,Vector3 goal,float weight=1)
@@ -51,6 +54,7 @@ namespace Abyss
         }
 
         public readonly GameObject go;
+        public readonly GroundPoints soles;
         public readonly Transform root;
         public readonly SkinnedMeshRenderer skin;
         public readonly Dictionary<string,Pivot> joints=new Dictionary<string,Pivot>(StringComparer.Ordinal);
@@ -64,11 +68,14 @@ namespace Abyss
         bool ghost;
         public float clock,unfold;
         public Vector3 reach;
+        public Quaternion extension;
+        public float grasp;
         public int serial;
         static readonly int Dye=Shader.PropertyToID("_BaseColor"),Tint=Shader.PropertyToID("_EmissionColor");
         public Puppet(GameObject obj,float extent=0)
         {
             go=obj;root=go.transform;
+            soles=obj.GetComponent<GroundPoints>();
             foreach(var t in obj.GetComponentsInChildren<Transform>(true))
             {
                 if(t.name.StartsWith("J.",StringComparison.Ordinal))
@@ -83,7 +90,7 @@ namespace Abyss
             for(int i=0;i<original.Length;i++)
             {
                 dyes[i]=original[i].GetColor(Dye);
-                if(original[i].name=="Base.Hex")eye=i;
+                if(original[i].name is "Base.Hex" or "Base.EmbroideredX")eye=i;
             }
         }
         public void Replace(string name,Material replacement)

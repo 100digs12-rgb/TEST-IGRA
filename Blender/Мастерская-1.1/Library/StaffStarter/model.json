@@ -1,0 +1,322 @@
+{
+  "name": "StaffStarter",
+  "sheet": "Оружие/Посох-огня/01-Обычный.png",
+  "source": "Blender/Оружие/StaffFire/Motion3/Common.blend",
+  "sourceSHA256": "b80532a8d1d016e64473d3f2898b95d526de82003ac6d5fd53743363670ecec2",
+  "companion": null,
+  "originalTriangles": 15084,
+  "triangles": 16296,
+  "parts": 13,
+  "nodes": [
+    {
+      "name": "StaffStarter",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StaffStarter.Cast",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        1.13023
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        1.13023
+      ]
+    },
+    {
+      "name": "StaffStarter.Core",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.06433,
+        0.74647
+      ],
+      "origin": [
+        0.0,
+        -0.06433,
+        0.74647
+      ]
+    },
+    {
+      "name": "StaffStarter.Ember",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.002,
+        0.0,
+        1.01123
+      ],
+      "origin": [
+        0.002,
+        0.0,
+        1.01123
+      ]
+    },
+    {
+      "name": "StaffStarter.Ember.Geo",
+      "type": "MESH",
+      "parent": "StaffStarter.Ember",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.002,
+        0.0,
+        1.01123
+      ],
+      "bounds": [
+        [
+          -0.08733,
+          -0.11487,
+          0.91323
+        ],
+        [
+          0.094,
+          0.11487,
+          1.10923
+        ]
+      ],
+      "materials": [
+        "Base.RodEmberRind",
+        "Base.RodThunder",
+        "Base.RodInferno"
+      ],
+      "verts": 187,
+      "triangles": 330,
+      "groups": []
+    },
+    {
+      "name": "StaffStarter.Geo",
+      "type": "MESH",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.19459,
+          -0.13799,
+          0.77723
+        ],
+        [
+          0.2274,
+          0.14259,
+          1.29936
+        ]
+      ],
+      "materials": [
+        "Base.RodPitch",
+        "Base.RodDarkElm",
+        "Base.RodAshen",
+        "Base.RodSplit",
+        "Base.RodSable",
+        "Base.RodMail",
+        "Base.RodZinc",
+        "Base.RodDeadIron",
+        "Base.RodEdged",
+        "Base.RodTarnished",
+        "Base.RodBrassRed",
+        "Base.RodSpentCloth",
+        "Base.RodCinders",
+        "Base.RodWraith",
+        "Base.RodPeat"
+      ],
+      "verts": 3827,
+      "triangles": 7050,
+      "groups": []
+    },
+    {
+      "name": "StaffStarter.Grip",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.264
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.264
+      ]
+    },
+    {
+      "name": "StaffStarter.Haft",
+      "type": "MESH",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.08041,
+          -0.06705,
+          -0.74177
+        ],
+        [
+          0.08041,
+          0.06705,
+          0.82689
+        ]
+      ],
+      "materials": [
+        "Base.RodZinc",
+        "Base.RodMail",
+        "Base.RodDeadIron",
+        "Base.CaneFireShade",
+        "Base.RodSable",
+        "Base.RodWraith",
+        "Base.RodCinders",
+        "Base.CaneFireGlint",
+        "Base.RodDarkElm",
+        "Base.RodSplit",
+        "Base.RodAshen",
+        "Base.RodGarnet"
+      ],
+      "verts": 4390,
+      "triangles": 8616,
+      "groups": []
+    },
+    {
+      "name": "StaffStarter.Heel",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        -0.74177
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        -0.74177
+      ]
+    },
+    {
+      "name": "StaffStarter.Tie",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        -0.099,
+        -0.078,
+        0.82123
+      ],
+      "origin": [
+        -0.099,
+        -0.078,
+        0.82123
+      ]
+    },
+    {
+      "name": "StaffStarter.Tie.Geo",
+      "type": "MESH",
+      "parent": "StaffStarter.Tie",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.099,
+        -0.078,
+        0.82123
+      ],
+      "bounds": [
+        [
+          -0.20374,
+          -0.18274,
+          0.57484
+        ],
+        [
+          -0.07477,
+          -0.04919,
+          0.83572
+        ]
+      ],
+      "materials": [
+        "Base.RodSpentCloth",
+        "Base.RodSplit",
+        "Base.RodAshen"
+      ],
+      "verts": 174,
+      "triangles": 300,
+      "groups": []
+    },
+    {
+      "name": "StaffStarter.WrapBase",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.15623
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.15623
+      ]
+    },
+    {
+      "name": "StaffStarter.WrapTop",
+      "type": "EMPTY",
+      "parent": "StaffStarter",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.37323
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.37323
+      ]
+    }
+  ],
+  "exportSHA256": "cfceb96644c6883238824b5c6fe879cde6977f1300dd4ebbaa6250c92e79350d"
+}

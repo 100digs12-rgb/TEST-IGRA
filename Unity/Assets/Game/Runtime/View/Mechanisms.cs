@@ -12,6 +12,8 @@ namespace Abyss
         static readonly string[] legs={"Back.Leg0","Back.Leg1","Back.Leg2","Back.Leg3"};
         static readonly string[] wheels={"Wheel0","Wheel1","Wheel2","Wheel3"};
         static readonly string[] fingers={"Palm0.Digit0","Palm0.Digit1","Palm0.Digit2","Palm1.Digit0","Palm1.Digit1","Palm1.Digit2"};
+        static readonly string[] folds={"Palm0.Digit0.Fold","Palm0.Digit1.Fold","Palm0.Digit2.Fold","Palm1.Digit0.Fold","Palm1.Digit1.Fold","Palm1.Digit2.Fold"};
+        internal static readonly Vector3 Ribs=new Vector3(0,-.166f,.134f);
         static readonly string[] dustColors={"Mist","Phantom","SoulGlass","Frost"};
         partial void IntroduceCast()
         {
@@ -34,6 +36,31 @@ namespace Abyss
             ClearPrizes();
             ClearBeast();
         }
+        internal void RemoveTrialModels()
+        {
+            // Natural patrols and their shadows stay in place when F1 clears a trial.
+            foreach(int id in new List<int>(machines.Keys))
+            {
+                if(app.Sim.FindEnemy(id)!=null)continue;
+                Object.Destroy(machines[id].go);
+                machines.Remove(id);
+            }
+            foreach(int id in new List<int>(contacts.Keys))
+            {
+                if(id>=0 || app.Sim.FindEnemy(-id)!=null)continue;
+                Object.Destroy(contacts[id].gameObject);
+                contacts.Remove(id);
+            }
+            if(fiend==null || app.Sim.Beast!=null)return;
+            Object.Destroy(fiend.go);
+            Object.Destroy(softToy.gameObject);
+            Object.Destroy(trophy.gameObject);
+            Object.Destroy(bloodlight.gameObject);
+            ClearBeast();
+        }
+#if ABYSS_QA
+        internal string VisibleBoss=>fiend!=null && fiend.go.activeInHierarchy?fiend.go.name:null;
+#endif
         partial void FactoryFrame(float dt)
         {
             Detail(5,true);
@@ -57,7 +84,7 @@ namespace Abyss
             {
                 a.serial=e.serial;
                 a.unfold=e.Box?0:1;
-                a.reach=default;
+                a.reach=default;a.extension=Quaternion.identity;a.grasp=0;
             }
             float distance=((PointOfView??me).p-e.p).Sqr;
             bool render=distance<34*34 && e.mind!=Mind.Waiting;
@@ -95,102 +122,7 @@ namespace Abyss
                 }
             }
         }
-        static void Scuttle(Puppet a,Enemy e)
-        {
-            float clock=a.clock;
-            bool key=e.mind==Mind.WindKey;
-            float t=e.Phase;
-            float ready=e.mind==Mind.Prime?Ease(0,.76f,t):0;
-            bool missed=e.mind==Mind.Recover && !e.connectedHit;
-            float roll=missed?Ease(0,.196f,t)+Ease(.72f,.96f,t):0;
-            float ear=e.mind==Mind.Check?35:e.mind==Mind.Listen?21:4;
-            if(missed)
-            {
-                Quaternion turn=Quaternion.Euler(0,0,180*roll);
-                var center=Vector3.up*.186f;
-                a.root.localPosition+=center-turn*center+Vector3.up*.091f*Sin(roll*PI*.5f);
-                a.root.localRotation*=turn;
-            }
-            float run=key?0:e.pace;
-            float beat=Sin(e.stride*11.54f),sway=Sin(clock*5.23f);
-            var b=a["Back"];
-            b.Move(Vector3.up*(Abs(beat)*.029f*run-.049f*ready+.004f*sway));
-            b.Rotate(ready*11+(e.mind==Mind.Strike?Lerp(-28,22,t):0),2.6f*beat*run,-6*beat*run);
-            a["Back.Ear0"].Rotate(8*sway+ready*27,-ear+17*Sin(clock*9),8*sway);
-            a["Back.Ear1"].Rotate(-7*sway+ready*27,ear-13*Sin(clock*10.4f),-6*sway);
-            a["Back.Tail"].Rotate(18*sway+ready*22,16*beat*run+4*sway,5*sway);
-            float spin=key?e.age*780:e.mind==Mind.Prime?168*Ease(.03f,.32f,t)+192*Ease(.52f,.78f,t):e.stride*12;
-            a["Back.Key"].Rotate(4*sway,spin,6*beat*run);
-            for(int i=0;i<4;i++)
-            {
-                float phase=(i==0 || i==3?1:-1)*beat;
-                var leg=a[legs[i]];
-                leg.Rotate(-36*phase*run+(e.mind==Mind.Strike?(i<2?-44:58):0));
-                leg.Scale(1,1-.56f*ready-.16f*Max(phase,0)*run,1);
-            }
-        }
-        static void March(Puppet a,Enemy e)
-        {
-            float t=e.Phase,clock=a.clock;
-            bool chase=e.target!=0 && e.Alive;
-            bool roll=e.mind==Mind.Alarm;
-            bool prime=e.mind==Mind.Prime,landing=e.mind==Mind.Recover;
-            float stride=Sin(e.stride*5.89f),run=e.pace;
-            float raise=prime?Ease(0,.81f,t):landing?1-Ease(0,.21f,t):0;
-            float drop=landing?Ease(.01f,.19f,t)*(1-Ease(.59f,.99f,t)):0;
-            float hit=drop*(e.connectedHit?.53f:1);
-            float tick=roll || chase && e.mind==Mind.Chase
-                ?Sin(e.age*PI*(roll?Enemy.AlarmBeats:Enemy.ChaseBeats)):Sin(clock*6.7f);
-            float beat=roll || chase?1:e.mind==Mind.Listen?.53f:.14f;
-            if(!e.Alive)beat=0;
-            float bob=Abs(stride)*run;
-            float shout=prime || roll?1:chase?.71f:.07f;
-            var body=a["Kettle"];
-            var kettle=Quaternion.Euler(-12*raise+hit*61+3.1f*beat*tick,run*stride*7,-4*run*stride);
-            body.Turn(kettle);
-            body.Move(Vector3.up*(.055f*bob-.079f*hit)+Vector3.forward*.181f*hit);
-            a["Kettle.Head"].Rotate(6*raise-8*drop+tick*5.1f*beat,
-                chase && e.mind==Mind.Chase?24*Sin(27*e.age)*Max(0,1-e.age*2.7f):Sin(clock*4.79f)*5,
-                4*tick*beat);
-            a["Kettle.Head.Jaw"].Rotate(shout*32+beat*(tick+1)*12);
-            for(int i=0;i<2;i++)
-            {
-                float sign=i==0?1:-1;
-                var boot=a[i==0?"Boot0":"Boot1"];
-                boot.Rotate(sign*27*stride*run);
-                boot.Move(Vector3.up*(.077f*Max(0,sign*stride)*run-.051f*hit));
-                float bounce=tick*sign*beat;
-                float drum=beat*(1-raise)*(1-drop);
-                var shoulder=a[i==0?"Kettle.Arm0":"Kettle.Arm1"];
-                shoulder.Rotate(-8-raise*93-44*drum+11*bounce-6*drop,sign*(-16*drum+23*raise),sign*(22*raise-1));
-                var elbow=a[i==0?"Kettle.Arm0.Elbow":"Kettle.Arm1.Elbow"];
-                elbow.Rotate(-17-raise*59-drum*76+20*bounce+20*drop,sign*(-18*drum-13*drop));
-                var stick=a[i==0?"Kettle.Arm0.Elbow.Stick":"Kettle.Arm1.Elbow.Stick"];
-                stick.Rotate(14+105*drum+18*bounce+raise*54+13*drop,-sign*(drum*23+4));
-                if(drum>.46f)
-                {
-                    // Solve the two rigid links in the drum's local frame before aiming the wooden tip.
-                    float weight=Ease(.46f,.95f,drum);
-                    Vector3 start=new Vector3(.298f*sign,.091f,-.002f);
-                    Vector3 wrist=new Vector3(.385f*sign,.279f,.262f);
-                    var upper=new Vector3(.119f*sign,-.144f,.042f);
-                    var lower=new Vector3(.018f*sign,-.154f,.071f);
-                    var line=(wrist-start).normalized;
-                    float len=Vector3.Distance(wrist,start);
-                    float mid=(len*len+upper.sqrMagnitude-lower.sqrMagnitude)/(2*len);
-                    var side=Vector3.ProjectOnPlane(Vector3.right*sign-Vector3.up*.77f,line).normalized;
-                    var bend=start+line*mid+side*Sqrt(Max(0,upper.sqrMagnitude-mid*mid));
-                    float lift=(1+tick*sign)*.5f;
-                    var tip=new Vector3(.087f*sign,.233f+lift*.312f,.072f+lift*.163f);
-                    var axes=a.root.rotation*kettle;
-                    shoulder.Direct(axes,upper,bend-start,weight);
-                    elbow.Direct(axes,lower,wrist-bend,weight);
-                    stick.Direct(axes,new Vector3(-.116f*sign,-.038f,.336f),tip-wrist,weight);
-                }
-            }
-        }
-
-        static void JackInBox(Puppet a,Enemy e,float dt,float dying)
+        void JackInBox(Puppet a,Enemy e,float dt,float dying)
         {
             float t=e.Phase,clock=a.clock;
             bool primed=e.mind==Mind.Prime,melee=e.attack==2,back=e.mind==Mind.Recover;
@@ -199,14 +131,17 @@ namespace Abyss
             float lid=Ease(0,.37f,a.unfold),k=Ease(.25f,.9f,a.unfold);
             float lift=Max(.001f,k);
             float wave=Sin(clock*4.83f),rattle=dying>.02f?Sin(dying*50):0;
-            float clap=melee?(primed?Ease(.78f,1,t):back?1-Ease(.2f,.96f,t):0):0;
+            float clap=melee?(primed?Ease(.78f,.989f,t):back?1-Ease(.32f,.96f,t):0):0;
             float stretch=primed?Ease(0,.62f,t):back?1-Ease(0,.72f,t):0;
             float dip=e.mind==Mind.Drag?Ease(.71f,.98f,t):back && !melee?(1-Ease(.08f,.51f,t))*.82f:0;
             float jump=Sin(lid*PI)*.012f;
             a.root.position+=Vector3.up*jump;
             a["Cover"].Rotate((1-lid)*110.525f+wave*lid*3);
             a["Crank"].Rotate(e.mind==Mind.Wake?0:clock*(e.Box?41:138));
-            for(int i=0;i<4;i++)a[wheels[i]].Rotate(e.stride*478);
+            float steer=Ease(.005f,.386f,e.pace);
+            var swivel=Quaternion.AngleAxis(steer*90,Vector3.up);
+            var roll=Quaternion.AngleAxis(e.stride*Rad2Deg/rules.toys.wheelRadius_m,Vector3.forward);
+            for(int i=0;i<4;i++)a[wheels[i]].Turn(swivel*roll);
             float lean=wave*3+dip*31+clap*27-11*stretch*(1-clap);
             var at=new Vector3(.041f*wave+.124f*rattle,1.566f+wave*.044f+.202f*stretch-.365f*dip,.357f*clap+dip*.168f);
             at=Vector3.Lerp(Vector3.up*.611f,at,lift);
@@ -219,7 +154,12 @@ namespace Abyss
             a["Spring"].Segment(basePoint,Vector3.Lerp(basePoint+Vector3.up*.001f,at+Vector3.up*.045f,lift),
                 Vector3.up*.81f,lift);
             a["Torso.Face"].Rotate(-lean*.43f,8*wave,-9*Sin(clock*2.56f));
-            a["Torso.Face.Chin"].Rotate(17+15*Sin(clock*(primed?24:11))+23*stretch+34*dip);
+            float chuckle=(1+Sin(clock*(primed?24:10)))*.5f;
+            a["Torso.Face.Chin"].Rotate(3+chuckle*(primed?19:7)+11*stretch+21*dip);
+            float waveLate=Sin((clock-rules.toys.echo_s)*4.83f);
+            float lurch=Sin(PI*clap)+Sin(PI*dip)+opening;
+            a["Torso.Face.Cap0.Bell"].Rotate(11*waveLate-lean*.74f+28*lurch,6*waveLate,12*(waveLate-wave));
+            a["Torso.Face.Cap1.Bell"].Rotate(-13*waveLate-lean*.71f+21*lurch,-8*waveLate,-12*(waveLate-wave));
             a["Torso.Face.Cap0"].Rotate(7*wave,13*wave,-11*wave);
             a["Torso.Face.Cap1"].Rotate(-7*wave,13*wave,11*wave);
             if(lift<.005f)
@@ -228,6 +168,7 @@ namespace Abyss
                 return;
             }
             bool reaching=e.mind==Mind.Extend || e.mind==Mind.Drag;
+            if(primed){a.reach=default;a.extension=Quaternion.identity;a.grasp=0;}
             for(int j=0;j<2;j++)
             {
                 float sign=j==0?1:-1;
@@ -235,22 +176,29 @@ namespace Abyss
                 var elbow=shoulder+rotation*new Vector3(sign*.357f,.014f+wave*.092f, .103f)*lift;
                 var hand=elbow+rotation*new Vector3(0,-.353f,.086f)*lift;
                 var turn=rotation*Quaternion.Euler(-7+wave*9,0,sign*4);
-                float close=0;
+                float close=0,open=0;
                 if(melee && (primed || back))
                 {
                     elbow=Vector3.Lerp(elbow,shoulder+new Vector3(.506f*sign,.19f,.412f),stretch);
                     hand=Vector3.Lerp(hand,shoulder+new Vector3(.857f*sign,.204f,.829f),stretch);
-                    hand=Vector3.Lerp(hand,new Vector3(.277f*sign,1.491f,2.079f),clap);
-                    elbow=Vector3.Lerp(elbow,new Vector3(sign*.884f,1.765f,1.262f),clap);
-                    turn=Quaternion.Slerp(turn,Quaternion.Euler(159,-sign*92,0),Max(clap,stretch));
+                    var victim=world.Player(e.target);
+                    float reach=victim==null?1.83f:Clamp(V.Planar(e.p,victim.p)-.61f,.847f,1.85f);
+                    hand=Vector3.Lerp(hand,new Vector3(.163f*sign,1.092f,reach),clap);
+                    elbow=Vector3.Lerp(elbow,new Vector3(sign*.884f,1.505f,.58f*reach),clap);
+                    open=Max(clap,stretch);
+                    var face=Quaternion.LookRotation(Vector3.left*sign,Vector3.back);
+                    turn=Quaternion.Slerp(turn,Quaternion.Euler(0,sign*Lerp(39,-9,clap),0)*face,open);
                 }
                 else if(!melee && j==0)
                 {
                     if(primed)
                     {
-                        elbow=Vector3.Lerp(elbow,new Vector3(.823f,2.041f,-.236f),stretch);
-                        hand=Vector3.Lerp(hand,new Vector3(.934f,2.268f,-.516f),stretch);
-                        turn=Quaternion.Slerp(turn,Quaternion.Euler(-163,-14,0),stretch);
+                        float launch=Ease(.72f,1,t);
+                        var ready=Vector3.Lerp(new Vector3(.884f,2.144f,-.421f),new Vector3(.507f,1.71f,-.341f),launch);
+                        elbow=Vector3.Lerp(elbow,Vector3.Lerp(new Vector3(.836f,2.041f,-.174f),new Vector3(.914f,1.823f,-.184f),launch),stretch);
+                        hand=Vector3.Lerp(hand,ready,stretch);
+                        turn=Quaternion.Slerp(turn,Quaternion.LookRotation(Vector3.left,Vector3.back),stretch);
+                        open=stretch;
                     }
                     float line=reaching?1:back?1-Ease(.06f,.94f,t):0;
                     if(line>0)
@@ -258,30 +206,51 @@ namespace Abyss
                         if(reaching)
                         {
                             var end=a.root.InverseTransformPoint(e.hand.U());
-                            var dir=(end-shoulder).normalized;
-                            a.reach=e.captive!=0
-                                ?end+Vector3.right*.057f-Vector3.forward*.352f+Vector3.up*.051f
-                                :end-dir*.178f+Vector3.up*.075f;
+                            bool hold=e.mind==Mind.Drag;
+                            var dir=hold?Vector3.forward:a.root.InverseTransformDirection(e.lunge.U()).normalized;
+                            a.extension=Quaternion.FromToRotation(Vector3.forward,dir)*Quaternion.LookRotation(Vector3.left,Vector3.back);
+                            a.reach=end-a.extension*(hold?Ribs:new Vector3(0,-.351f,.051f));
+                            a.grasp=hold?Ease(0,.086f,e.age):0;
                         }
                         var wrist=a.reach.sqrMagnitude<.002f?hand:a.reach;
-                        elbow=Vector3.Lerp(elbow,(shoulder+wrist)*.5f+Vector3.right*.049f,line);
+                        var offset=Vector3.right*Lerp(.481f,.042f,Ease(.26f,1.12f,Vector3.Distance(wrist,shoulder)));
+                        elbow=Vector3.Lerp(elbow,(shoulder+wrist)*.5f+offset,line);
                         hand=Vector3.Lerp(hand,wrist,line);
-                        turn=Quaternion.Slerp(turn,Quaternion.Euler(-28,-27,-12),line);
-                        close=e.captive!=0?1:0;
+                        turn=Quaternion.Slerp(turn,a.extension,line);
+                        close=a.grasp*line;
+                        open=(1-a.grasp)*line;
                     }
                 }
-                JesterArm(a,j,shoulder,elbow,hand,turn,lift,close);
+                JesterArm(a,j,shoulder,elbow,hand,turn,lift,close,open);
             }
         }
-        static void JesterArm(Puppet a,int index,Vector3 shoulder,Vector3 elbow,Vector3 wrist,Quaternion turn,float size,float grasp)
+        static void Bushing(Puppet.Pivot joint,Vector3 position,Quaternion pose,float size)
+        {
+            joint.Set(position);joint.Turn(pose);joint.Size(size);
+        }
+        static void JesterArm(Puppet a,int index,Vector3 shoulder,Vector3 elbow,Vector3 wrist,Quaternion turn,float size,float grasp,float open=0)
         {
             bool first=index==0;
             a[first?"Upper0":"Upper1"].Segment(shoulder,elbow,Vector3.right*(first?.377f:-.377f),size);
             a[first?"Lower0":"Lower1"].Segment(elbow,wrist,Vector3.down*.361f,size);
+            var poseA=Quaternion.FromToRotation(first?Vector3.right:Vector3.left,elbow-shoulder);
+            var poseB=Quaternion.FromToRotation(Vector3.down,wrist-elbow);
+            Bushing(a[first?"Socket0":"Socket1"],shoulder,poseA,size);
+            Bushing(a[first?"Elbow0":"Elbow1"],elbow,poseB,size);
+            Bushing(a[first?"UpperBand0":"UpperBand1"],Vector3.Lerp(shoulder,elbow,.724f),poseA,size);
+            Bushing(a[first?"LowerBand0":"LowerBand1"],Vector3.Lerp(elbow,wrist,.658f),poseB,size);
             var palm=a[first?"Palm0":"Palm1"];
             palm.Set(wrist);palm.Turn(turn);palm.Size(size);
-            for(int i=0;i<3;i++)a[fingers[index*3+i]].Rotate(19-61*grasp);
-            a[first?"Palm0.Thumb":"Palm1.Thumb"].Rotate(6-42*grasp,grasp*24*(first?1:-1));
+            float sign=first?1:-1;
+            for(int i=0;i<3;i++)
+            {
+                float flutter=5*Sin(a.clock*5.2f+i*1.09f+index)*(1-open)*(1-grasp);
+                int finger=index*3+i;
+                a[fingers[finger]].Rotate(5+flutter+25*open-27*grasp,0,sign*(i-1)*3*open);
+                a[folds[finger]].Rotate(-3+flutter+45*open-38*grasp);
+            }
+            a[first?"Palm0.Thumb":"Palm1.Thumb"].Rotate(4+45*open-14*grasp,grasp*24*sign);
+            a[first?"Palm0.Thumb.Fold":"Palm1.Thumb.Fold"].Rotate(17*open-13*grasp,22*grasp*sign);
         }
     }
 }

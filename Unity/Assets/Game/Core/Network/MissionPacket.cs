@@ -31,7 +31,7 @@ namespace Abyss.Core
             Field(ref f.pitch);Field(ref f.height);Field(ref f.width);
             Field(ref f.arcadeAt);Field(ref f.toy);Field(ref f.pedestal);Field(ref f.arcadeSide);
             Field(ref f.fallback);
-            Check(f.side>=2 && f.side<=5 && f.pitch>8 && f.pitch<=48 && f.height>2 && f.height<=24 &&
+            Check(f.side>=2 && f.side<=6 && f.pitch>8 && f.pitch<=48 && f.height>2 && f.height<=24 &&
                 f.width>=1 && f.width<=18 && f.beast>=0 && f.beast<3 && f.pile>=0 && f.pile<4 &&
                 f.frame>=0 && f.frame<4 && f.arcadeSide>=0 && f.arcadeSide<4);
             int n=f.side*f.side;

@@ -1,0 +1,80 @@
+{
+  "name": "BurlapRack",
+  "sheet": "Фабрика-игрушек/02-Планировка.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": "Crates",
+  "originalTriangles": 0,
+  "triangles": 29898,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "BurlapRack",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BurlapRack.Geo",
+      "type": "MESH",
+      "parent": "BurlapRack",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.181,
+          -0.95306,
+          0.0
+        ],
+        [
+          1.181,
+          1.02017,
+          2.182
+        ]
+      ],
+      "materials": [
+        "Base.Patina",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Oxide",
+        "Base.Rafter",
+        "Base.Soot",
+        "Base.Stripe",
+        "Base.Oak",
+        "Base.Elm",
+        "Base.Beam",
+        "Base.Honey",
+        "Base.RoseNap",
+        "Base.Denim",
+        "Base.Ochre",
+        "Base.Scar",
+        "Base.Teddy",
+        "Base.Thread",
+        "Base.Cord"
+      ],
+      "verts": 15257,
+      "triangles": 29898,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "7f714fb4644ddfc6fb3ef8b1bef0942f7c7d283c9af2c883622d697095ca3cdc"
+}

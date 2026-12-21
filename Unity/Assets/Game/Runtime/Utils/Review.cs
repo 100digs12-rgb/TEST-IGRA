@@ -84,19 +84,55 @@ namespace Abyss
                 case "body":
                 case "gear":
                     HandCheck();return;
+                case "service": ServiceReview();return;
                 case "counter": CounterCheck();return;
                 case "stations":case "observer": StationCheck();return;
                 case "seats":case "gestures":SeatReview();return;
                 case "eyes":GazeReview();return;
                 case "skins": SkinCheck();return;
+                case "gait": GaitCheck();return;
+                case "turns": MotionReview();return;
+                case "arsenal":
+                    if(IsMenu){if(frame==15)NewQA();return;}
+                    if(frame==2)
+                    {
+                        Angle();
+                        if(n>0)
+                        {
+                            var slot=Me.Bag.slots[Me.Bag.active];
+                            slot.items.Clear();
+                            slot.items.Add(Sim.Run.New(Kind.Staff,(n-1)%4,(School)((n-1)/4)));
+                        }
+                    }
+                    if(frame==13)
+                    {
+                        string key=ItemView.Key(Me.Held);
+                        Require(Stage.RightVisible,key);
+                        Shot(key);
+                    }
+                    if(frame>=17){if(n==20)Done();else Phase();}
+                    return;
+                case "canes": Canes();return;
+                case "grips": GripReview();return;
+                case "smith": SmithReview();return;
+                case "press": PressReview();return;
+                case "sun": SolarReview();return;
                 case "magic": BattleReview();return;
+                case "beam": BeamReview();return;
+                case "fire": FireReview();return;
+                case "trials": TrialReview();return;
+                case "showcase": Showcase();return;
                 case "factory": FactoryCheck();return;
                 case "lift": LiftCheck();return;
+                case "lodge": Lodge();return;
+                case "mirror":case "carauto": Mirrors();return;
                 case "rescue": RescueCheck();return;
                 case "enemies":case "locks": EncounterCheck();return;
                 case "beasts":case "stampede":case "rewards": BeastCheck();return;
                 case "map": ChartCheck();return;
+                case "startup": case "startupTiming": InspectStartup();return;
                 case "menu": InspectMenu();return;
+                case "shaders": ShaderReview();return;
                 case "title": TitleReview();return;
                 case "tour":case "cycle":FollowWalk();return;
                 case "bench":Benchmark();return;
@@ -198,6 +234,7 @@ namespace Abyss
         }
         void GearCheck()
         {
+            if(n==0 && frame==1 && !WithoutGraphics)ItemBounds();
             if(n>=20){Done();return;}
             if(frame==1)
             {

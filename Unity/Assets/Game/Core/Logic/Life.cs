@@ -21,6 +21,7 @@ namespace Abyss.Core
         }
         partial void OnDeath(PlayerState p)
         {
+            DropBeam(p);
             if(p.grabbedBy>=0)
                 foreach(var e in state.enemies)
                     if(e.captive==p.Id)ReleaseVictim(e);

@@ -10,7 +10,7 @@ using Debug=UnityEngine.Debug;
 
 namespace Abyss
 {
-    // Present only in control builds. Release gameplay has no console, item grants or automation.
+    // Automated playback is exclusive to control builds. The developer profile uses the normal UI.
     public sealed partial class GameApp
     {
         string suite, output;
@@ -41,6 +41,11 @@ namespace Abyss
             };
             if(int.TryParse(Cli("-tier","1"),out int tier)) Config.Preset(tier);
             Config.master=0;Config.fpsLimit=suite=="gallery" || suite=="bench"?120:60;Config.micEnabled=false;
+            if(int.TryParse(Cli("-qaFps",""),out int cap) && cap is 30 or 60 or 120)
+            {
+                Config.vsync=false;Config.fpsLimit=cap;
+                Debug.Log($"ABYSS QA limit {cap} fps");
+            }
             if(!Application.isBatchMode)AudioListener.volume=0;
             began=previous=Now;
             if(!Application.isBatchMode && int.TryParse(Cli("-film",""),out var rate) && rate>0)
@@ -78,14 +83,31 @@ namespace Abyss
         void Done()
         {
             SilenceOutput();
+            ReportGlare();
             strips?.Finish();
             Debug.Log($"ABYSS QA complete {suite}, errors={faults}");
             File.WriteAllText(Path.Combine(output,"finished.txt"),$"{suite} errors={faults}");
             Application.Quit(faults==0?0:3);
         }
+        readonly WaitForEndOfFrame skinnedFrame=new();
+        System.Collections.IEnumerator RecordPose(float dt)
+        {
+            yield return skinnedFrame;
+            RecordFrame(dt);
+        }
         partial void TickQA(float dt)
         {
             if(!IsQA)return;
+            // Rendering a close view in Update can pair a newly moved weapon
+            // with the previous frame of the skinned hand.
+            if(!Application.isBatchMode && suite is "grips" or "canes" or "magic" or "fire" or "sun" or "lift" or "trials" or "mirror" or "carauto" or "pose" or "lodge" or "seats" or "skins" or "stations" or "observer" or "smith" or "press")
+            {
+                StartCoroutine(RecordPose(dt));return;
+            }
+            RecordFrame(dt);
+        }
+        void RecordFrame(float dt)
+        {
             bool crossing=(suite=="lift" || suite=="memory") && World?.lift.stage==Passage.Travel;
             if(!Application.isBatchMode && (Ready || crossing) && Stage!=null)
             {
@@ -97,11 +119,22 @@ namespace Abyss
                     Debug.Log($"ABYSS Image {w}x{h}");
                     reviewTarget=new RenderTexture(w,h,24,RenderTextureFormat.ARGB32);
                     reviewTarget.Create();
-                    landscape=new RenderTexture(w,h,24,RenderTextureFormat.ARGB32);
+                    // The camera target selects the intermediate colour format in URP.
+                    // Keep the game HDR until tone mapping; only the final UI copy is LDR.
+                    var hdr=RenderTextureFormat.RGB111110Float;
+                    landscape=new RenderTexture(w,h,24,SystemInfo.SupportsRenderTextureFormat(hdr)
+                        ?hdr:RenderTextureFormat.DefaultHDR);
                     landscape.Create();
                     Stage.eye.targetTexture=landscape;
                     Stage.eye.aspect=w/(float)h;
-                    Stage.eye.enabled=false;
+                    Stage.eye.enabled=suite=="carauto";
+                }
+                if(suite=="gait" && chapter>=4 && Me!=null)
+                {
+                    var center=Me.p.U()+Vector3.up*.71f;
+                    var side=chapter<=5?new Vector3(.42f,.31f,1.04f):new Vector3(-1.04f,.31f,.42f);
+                    Stage.eye.transform.position=center+side;
+                    Stage.eye.transform.LookAt(center);Stage.eye.fieldOfView=76;
                 }
                 if(suite=="body" && Me!=null && chapter>=1 && chapter<=3)
                 {
@@ -119,11 +152,20 @@ namespace Abyss
                     Stage.eye.transform.position=center+side;
                     Stage.eye.transform.LookAt(center);Stage.eye.fieldOfView=46;
                 }
-                if(suite=="eyes" && Me!=null && chapter>=1 && chapter<=6)Stage.PhotographEyes();
+                if(suite=="eyes" && Me!=null && chapter>=1 && chapter<=6)
+                    Stage.PhotographEyes(chapter==1 && n==6?frame+1:0);
+                if(suite=="canes" && Me!=null)PoseCanes();
+                if(suite=="grips" && Me!=null)PoseGloves();
+                if(suite=="sun" && Me!=null)PoseSun();
                 Canvas.ForceUpdateCanvases();
                 SampleFrame(6,ref dt);
-                Stage.eye.Render();
-                ink.TraceImage(reviewTarget);
+                // In a hidden process even an enabled display camera can be
+                // skipped. Check the pipeline submission before taking a copy.
+                if(!Stage.eye.enabled || !Stage.ViewSubmitted)Stage.eye.Render();
+                if(suite=="grips" && Me!=null)RestoreGloves();
+                if(suite=="lodge" || suite=="press" && n is 3 or 5 or 6 || suite=="smith" && n%4>=2 || suite=="sun" || suite=="grips" || suite=="canes" && chapter<=2)Graphics.Blit(landscape,reviewTarget);
+                else ink.TraceImage(reviewTarget);
+                CheckGlare();
                 SampleFrame(7,ref dt);
                 strips?.Observe(reviewTarget,Now,chapter,n,age);
                 if(crossing && suite=="lift" && !Ready && Stage.Progress>.02f && Stage.Progress>fraction+.274f)
@@ -136,7 +178,7 @@ namespace Abyss
             interval=(stamp-previous)*1000;
             previous=stamp;
             if(suite=="memory")CrossingInterval();
-            if(faults>0 || Now-began>(suite=="tour" || suite=="cycle"?810:240)) { if(faults==0)faults++;Done();return; }
+            if(faults>0 || Now-began>(suite is "tour" or "cycle" or "smith"?810:240)) { if(faults==0)faults++;Done();return; }
             if(suite!="gallery"){Scenario(dt);return;}
             if(!Ready)return;
             frame++;
@@ -162,7 +204,16 @@ namespace Abyss
                 samples.Clear();
             }
             if(frame>=22 && frame<64) samples.Add(interval);
-            if(frame==65) Shot(v.id);
+            if(frame==65)
+            {
+                Shot(v.id);
+                Config.matteMaterials=false;Stage.ApplyFinish();
+            }
+            if(frame==66)
+            {
+                Shot(v.id+"-Gloss");
+                Config.matteMaterials=true;Stage.ApplyFinish();
+            }
             if(frame==73)
             {
                 samples.Sort();

@@ -32,6 +32,8 @@ namespace Abyss.Core
         [JsonIgnore] public V Unit { get { float d=Length; return d<1e-6f?default:this/d; } }
         public V WithY(float h) => new V(x,h,z);
         public static float Dot(V a,V b) => a.x*b.x+a.y*b.y+a.z*b.z;
+        public static V Cross(V a,V b) => new V(a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x);
+        public V Limited(float max)=>Sqr<=max*max?this:Unit*max;
         public static float Distance(V a,V b) => (a-b).Length;
         public static float Planar(V a,V b) => (a-b).Flat.Length;
         public static V Lerp(V a,V b,float t) => a+(b-a)*Math.Clamp(t,0,1);

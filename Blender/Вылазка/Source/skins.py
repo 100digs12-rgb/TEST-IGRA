@@ -64,7 +64,7 @@ def robe_skirt(a,k,s):
         a.cyl((.021*s,0,-.217),.144,.032,'Gilt',10,.004)
         glint(a,(0,-.136,-.17),.025,'Edge')
 
-def legs(a,k,s,suffix):
+def legs(a,k,s,suffix,skirt=robe_skirt):
     robe=k in (3,4)
     joint=['','Jade','Iron','Night','Burnish'][k]
     color=['','VioletWood','Brew','Chain','Gilt'][k]
@@ -81,7 +81,7 @@ def legs(a,k,s,suffix):
             for i in range(3):b.box((.026*s,-.124,-.168+i*.019),(.035,.013,.008),'Bronze',.003,Ry(.22*s))
         else:
             b.cyl((0,0,-.179),.052,.321,color,9,.006)
-            robe_skirt(b,k,s)
+            if skirt:skirt(b,k,s)
         b.orb((0,0,-.346),(.068,.063,.071),joint,9,6)
     with a.part('Shin'+suffix,(s*.133,0,.452)) as b:
         if k==2:
@@ -114,7 +114,7 @@ def legs(a,k,s,suffix):
             b.box((0,-.059-i*.043,.081-i*.015),(.121,.024,.018),'Gilt' if k!=3 else 'Brassy',.004,Rx(.28))
         b.tube([(-.095,-.162,-.022),(0,-.211,-.022),(.095,-.162,-.022)],.007,'Gilt' if k==4 else 'Slate',5)
 
-def arms(a,k,s,suffix):
+def arms(a,k,s,suffix,hand=None):
     flesh=['','Jade','Iron','Sky','Gilt'][k]
     with a.part('Arm'+suffix,(s*.164,-.009,1.214)) as b:
         b.orb((0,0,0),.087,'Belt' if k!=2 else 'Chain',10,6)
@@ -143,6 +143,9 @@ def arms(a,k,s,suffix):
             if k==2:b.box((s*.086,-.072,0),(.097,.024,.095),'Brew',.01,edge='Bronze')
         b.cyl((s*.182,0,0),.05,.035,'Chain',10,.004,Ry(pi/2))
     with a.part('Hand'+suffix,(s*.537,-.009,1.214)) as b:
+        if hand is not None:
+            hand(b,k,s)
+            return
         b.orb((s*.047,0,0),(.07,.061,.037),flesh,9,5,power_z=.7)
         if k==2:
             b.box((s*.055,0,.021),(.069,.087,.038),'Brew',.007,edge='Bronze')

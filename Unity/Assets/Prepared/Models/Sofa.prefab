@@ -9,8 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3349702012331720586}
-  - component: {fileID: 7914704698767195191}
-  - component: {fileID: 1357090199095995047}
+  - component: {fileID: 4185576774379809202}
   m_Layer: 0
   m_Name: Sofa.Seat0.Geo
   m_TagString: Untagged
@@ -33,16 +32,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8369321321823116603}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &7914704698767195191
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1472015616484848941}
-  m_Mesh: {fileID: -8718955977736503228, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
---- !u!23 &1357090199095995047
-MeshRenderer:
+--- !u!137 &4185576774379809202
+SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -56,7 +47,7 @@ MeshRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
+  m_RayTracingMode: 3
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
@@ -66,11 +57,11 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: f8762a4adb2351147811bd7abfa642cd, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 524678fce8196dd44a11389ae1c9cc87, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -93,7 +84,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8718955977736503228, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
+  m_Bones: []
+  m_BlendShapeWeights:
+  - 0
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
 --- !u!1 &3257535025090019154
 GameObject:
   m_ObjectHideFlags: 0
@@ -138,8 +141,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5177009269984583774}
-  - component: {fileID: 7363427930214495756}
-  - component: {fileID: 8734515222968496953}
+  - component: {fileID: 5880176395223299070}
   m_Layer: 0
   m_Name: Sofa.Seat2.Geo
   m_TagString: Untagged
@@ -162,16 +164,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6503240168443599985}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &7363427930214495756
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4533467002222733442}
-  m_Mesh: {fileID: -781345057902008643, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
---- !u!23 &8734515222968496953
-MeshRenderer:
+--- !u!137 &5880176395223299070
+SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -185,7 +179,7 @@ MeshRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
+  m_RayTracingMode: 3
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
@@ -195,11 +189,11 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: f8762a4adb2351147811bd7abfa642cd, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 524678fce8196dd44a11389ae1c9cc87, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -222,7 +216,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -781345057902008643, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
+  m_Bones: []
+  m_BlendShapeWeights:
+  - 0
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
 --- !u!1 &5130650339405495459
 GameObject:
   m_ObjectHideFlags: 0
@@ -328,8 +334,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3982381084703287063}
-  - component: {fileID: 2818212818469333757}
-  - component: {fileID: 8003961357355506520}
+  - component: {fileID: 6573992243168321776}
   m_Layer: 0
   m_Name: Sofa.Seat1.Geo
   m_TagString: Untagged
@@ -352,16 +357,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2635684366783811600}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &2818212818469333757
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8308480362360212317}
-  m_Mesh: {fileID: 3966440025894969410, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
---- !u!23 &8003961357355506520
-MeshRenderer:
+--- !u!137 &6573992243168321776
+SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -375,7 +372,7 @@ MeshRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
+  m_RayTracingMode: 3
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
@@ -385,11 +382,11 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: f8762a4adb2351147811bd7abfa642cd, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 524678fce8196dd44a11389ae1c9cc87, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -412,7 +409,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 3966440025894969410, guid: 4dc582635d81a0748b146a68e8d0952f, type: 3}
+  m_Bones: []
+  m_BlendShapeWeights:
+  - 0
+  m_RootBone: {fileID: 0}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
 --- !u!1 &8512559939916948471
 GameObject:
   m_ObjectHideFlags: 0
@@ -511,15 +520,16 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: bdb81bd021dcbf947aa5a8d3d61daa92, type: 2}
-  - {fileID: 2100000, guid: d8219a0942b6b7949955d8b6485ca2c7, type: 2}
-  - {fileID: 2100000, guid: c078a6da62c7eb44881d9b396e57fc6c, type: 2}
-  - {fileID: 2100000, guid: fd32f2ec76d16ff43a2f0d286a460b9d, type: 2}
-  - {fileID: 2100000, guid: 57489105af3023d4ea81ab66f4ad6dc9, type: 2}
-  - {fileID: 2100000, guid: ea0a10a113df5714ea428b82a7dcdf50, type: 2}
-  - {fileID: 2100000, guid: ed04a5eef9ffb9e45a5be9bd461313cd, type: 2}
-  - {fileID: 2100000, guid: 3bb5ecf71aa83f844b3161ca3b7ecaa3, type: 2}
-  - {fileID: 2100000, guid: ee98dfb95e9173147a79b2edbb2b36d2, type: 2}
+  - {fileID: 2100000, guid: f29ed1e7b85416d4ea4934fd28f850e8, type: 2}
+  - {fileID: 2100000, guid: e637eeff56741064e9a72e050bb859ec, type: 2}
+  - {fileID: 2100000, guid: 7a33b52775f9b574690af41e6f60b2c9, type: 2}
+  - {fileID: 2100000, guid: e56a15daa2216614ab7b9df85e9d52d4, type: 2}
+  - {fileID: 2100000, guid: 1994675e0b78e6d4d841eefb814cdb2a, type: 2}
+  - {fileID: 2100000, guid: 38bafd83ccf184e4fbe0c0bdae835618, type: 2}
+  - {fileID: 2100000, guid: 517d89cc092315d428206b5acbf7cf40, type: 2}
+  - {fileID: 2100000, guid: 936bd67c443c642409c2e424ad841fc1, type: 2}
+  - {fileID: 2100000, guid: 5e06fa4faf7c6c74b92e07207bba3390, type: 2}
+  - {fileID: 2100000, guid: dfc1bf3cc3a858a4eaa0856b30b07922, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

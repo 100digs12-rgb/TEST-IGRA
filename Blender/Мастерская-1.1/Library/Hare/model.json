@@ -1,0 +1,275 @@
+{
+  "name": "Hare",
+  "sheet": "Фабрика-игрушек/24-Босс-заяц.png",
+  "source": "Blender/Вылазка/Library/bosses.blend",
+  "sourceSHA256": "8578edd3a0fc8f0d0bd5c495587f9546743257188be1b3bd2dfaddd54722516f",
+  "originalTriangles": 24728,
+  "triangles": 52988,
+  "parts": 3,
+  "nodes": [
+    {
+      "name": "Hare",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hare.Rig",
+      "type": "ARMATURE",
+      "parent": "Hare",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bones": {
+        "J.Origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "J.Thigh0": [
+          -0.451,
+          0.033,
+          1.866
+        ],
+        "J.Thigh0.Knee": [
+          -0.719,
+          -0.105,
+          1.241
+        ],
+        "J.Thigh0.Knee.Foot": [
+          -0.86,
+          0.04,
+          0.359
+        ],
+        "J.Thigh1": [
+          0.451,
+          0.033,
+          1.866
+        ],
+        "J.Thigh1.Knee": [
+          0.719,
+          -0.105,
+          1.241
+        ],
+        "J.Thigh1.Knee.Foot": [
+          0.86,
+          0.04,
+          0.359
+        ],
+        "J.Spine": [
+          0.0,
+          0.0,
+          1.675
+        ],
+        "J.Spine.Flap0": [
+          -0.641,
+          -0.667,
+          2.35
+        ],
+        "J.Spine.Flap1": [
+          0.641,
+          -0.667,
+          2.35
+        ],
+        "J.Spine.Heart": [
+          0.0,
+          -0.513,
+          2.35
+        ],
+        "J.Spine.Spike": [
+          -1.026,
+          -0.036,
+          3.085
+        ],
+        "J.Spine.Spike.Needle": [
+          -1.122,
+          -0.062,
+          3.021
+        ],
+        "J.Spine.Arm": [
+          1.014,
+          0.007,
+          3.095
+        ],
+        "J.Spine.Arm.Elbow": [
+          1.348,
+          0.007,
+          2.454
+        ],
+        "J.Spine.Arm.Elbow.Paw": [
+          1.552,
+          -0.058,
+          1.902
+        ],
+        "J.Spine.Arm.Elbow.Paw.Finger0": [
+          1.358,
+          -0.288,
+          1.694
+        ],
+        "J.Spine.Arm.Elbow.Paw.Finger1": [
+          1.552,
+          -0.288,
+          1.659
+        ],
+        "J.Spine.Arm.Elbow.Paw.Finger2": [
+          1.746,
+          -0.288,
+          1.694
+        ],
+        "J.Spine.Arm.Elbow.Paw.Thumb": [
+          1.215,
+          -0.155,
+          1.865
+        ],
+        "J.Spine.Head": [
+          0.0,
+          -0.411,
+          3.633
+        ],
+        "J.Spine.Head.Ear0": [
+          -0.361,
+          -0.302,
+          4.022
+        ],
+        "J.Spine.Head.Ear0.Fold": [
+          -0.565,
+          -0.25,
+          4.756
+        ],
+        "J.Spine.Head.Ear0.Fold.Tip": [
+          -0.348,
+          -0.326,
+          5.305
+        ],
+        "J.Spine.Head.Horn0": [
+          -0.32,
+          -0.492,
+          4.11
+        ],
+        "J.Spine.Head.Ear1": [
+          0.361,
+          -0.302,
+          4.022
+        ],
+        "J.Spine.Head.Ear1.Fold": [
+          0.833,
+          -0.244,
+          4.352
+        ],
+        "J.Spine.Head.Ear1.Fold.Tip": [
+          1.295,
+          -0.539,
+          3.909
+        ],
+        "J.Spine.Head.Horn1": [
+          0.32,
+          -0.492,
+          4.11
+        ],
+        "J.Spine.Head.Maw": [
+          0.0,
+          -0.74,
+          3.425
+        ]
+      }
+    },
+    {
+      "name": "Hare.Skin",
+      "type": "MESH",
+      "parent": "Hare.Rig",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.92555,
+          -1.33,
+          0.0
+        ],
+        [
+          2.07198,
+          1.07576,
+          5.47951
+        ]
+      ],
+      "materials": [
+        "Base.Heather",
+        "Base.Powder",
+        "Base.Char",
+        "Base.Tar",
+        "Base.PlushCord",
+        "Base.Lilac",
+        "Base.Velveteen",
+        "Base.HotWelt",
+        "Base.Saffron",
+        "Base.CoalTip",
+        "Base.ColdGem",
+        "Base.Ruby",
+        "Base.EmbroideredX",
+        "Base.GlazeRed",
+        "Base.Wheat",
+        "Base.Biscuit"
+      ],
+      "verts": 28524,
+      "triangles": 52988,
+      "groups": [
+        "J.Thigh0.Knee.Foot",
+        "J.Thigh0.Knee",
+        "J.Thigh0",
+        "J.Thigh1.Knee.Foot",
+        "J.Thigh1.Knee",
+        "J.Thigh1",
+        "J.Spine.Flap0",
+        "J.Spine.Flap1",
+        "J.Spine.Heart",
+        "J.Spine.Spike.Needle",
+        "J.Spine.Spike",
+        "J.Spine.Arm.Elbow.Paw.Finger0",
+        "J.Spine.Arm.Elbow.Paw.Finger1",
+        "J.Spine.Arm.Elbow.Paw.Finger2",
+        "J.Spine.Arm.Elbow.Paw.Thumb",
+        "J.Spine.Arm.Elbow.Paw",
+        "J.Spine.Arm.Elbow",
+        "J.Spine.Arm",
+        "J.Spine.Head.Ear0",
+        "J.Spine.Head.Horn0",
+        "J.Spine.Head.Ear1",
+        "J.Spine.Head.Horn1",
+        "J.Spine.Head.Maw",
+        "J.Spine.Head",
+        "J.Spine",
+        "J.Spine.Head.Ear0.Fold",
+        "J.Spine.Head.Ear0.Fold.Tip",
+        "J.Spine.Head.Ear1.Fold",
+        "J.Spine.Head.Ear1.Fold.Tip"
+      ]
+    }
+  ],
+  "exportSHA256": "f7e82a586c248b76468086e29a504325af2ee2e661ca152c82c23866f9de452b"
+}

@@ -1,0 +1,131 @@
+{
+  "name": "StockRack",
+  "sheet": "Фабрика-игрушек/02-Планировка.png",
+  "source": "Blender/Вылазка/Library/interior.blend",
+  "sourceSHA256": "b9c46942bf6755076dfc4b2a40d99822190f12fde065af9e7d591a21a02e0c50",
+  "companion": "Crates",
+  "originalTriangles": 0,
+  "triangles": 32940,
+  "parts": 4,
+  "nodes": [
+    {
+      "name": "StockRack",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "StockRack.Fringe",
+      "type": "EMPTY",
+      "parent": "StockRack",
+      "bone": "",
+      "local": [
+        0.364,
+        -0.921,
+        0.258
+      ],
+      "origin": [
+        0.364,
+        -0.921,
+        0.258
+      ]
+    },
+    {
+      "name": "StockRack.Fringe.Geo",
+      "type": "MESH",
+      "parent": "StockRack.Fringe",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.364,
+        -0.921,
+        0.258
+      ],
+      "bounds": [
+        [
+          0.04214,
+          -1.02398,
+          0.02473
+        ],
+        [
+          0.68574,
+          -0.91161,
+          0.258
+        ]
+      ],
+      "materials": [
+        "Base.ToyLight",
+        "Base.Scar"
+      ],
+      "verts": 846,
+      "triangles": 1420,
+      "groups": []
+    },
+    {
+      "name": "StockRack.Geo",
+      "type": "MESH",
+      "parent": "StockRack",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.181,
+          -0.95306,
+          0.0
+        ],
+        [
+          1.181,
+          1.02017,
+          2.182
+        ]
+      ],
+      "materials": [
+        "Base.Patina",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Oxide",
+        "Base.Rafter",
+        "Base.Soot",
+        "Base.Stripe",
+        "Base.Oak",
+        "Base.Elm",
+        "Base.Beam",
+        "Base.Honey",
+        "Base.Jester",
+        "Base.Cherry",
+        "Base.ToyLight",
+        "Base.Denim",
+        "Base.Scar",
+        "Base.Thread",
+        "Base.Cord"
+      ],
+      "verts": 16060,
+      "triangles": 31520,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a8b69b9e961b8a724518254c191da4d9da417719397106a8dc481beff849ec36"
+}

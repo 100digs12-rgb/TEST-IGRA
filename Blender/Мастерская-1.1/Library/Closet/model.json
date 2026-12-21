@@ -1,0 +1,716 @@
+{
+  "name": "Closet",
+  "sheet": "Живой-гардероб.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "originalTriangles": 12122,
+  "triangles": 20902,
+  "parts": 27,
+  "nodes": [
+    {
+      "name": "Closet",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Closet.Carcass",
+      "type": "EMPTY",
+      "parent": "Closet",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Closet.Carcass.BrowL",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        -0.395,
+        -0.736,
+        2.622
+      ],
+      "origin": [
+        -0.395,
+        -0.736,
+        2.622
+      ]
+    },
+    {
+      "name": "Closet.Carcass.BrowL.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.BrowL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.395,
+        -0.736,
+        2.622
+      ],
+      "bounds": [
+        [
+          -0.70722,
+          -0.847,
+          2.5298
+        ],
+        [
+          -0.10229,
+          -0.725,
+          2.80863
+        ]
+      ],
+      "materials": [
+        "Base.Purple",
+        "Base.Gilt"
+      ],
+      "verts": 112,
+      "triangles": 216,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.BrowR",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.395,
+        -0.736,
+        2.622
+      ],
+      "origin": [
+        0.395,
+        -0.736,
+        2.622
+      ]
+    },
+    {
+      "name": "Closet.Carcass.BrowR.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.BrowR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.395,
+        -0.736,
+        2.622
+      ],
+      "bounds": [
+        [
+          0.10229,
+          -0.847,
+          2.5298
+        ],
+        [
+          0.70722,
+          -0.725,
+          2.80863
+        ]
+      ],
+      "materials": [
+        "Base.Purple",
+        "Base.Gilt"
+      ],
+      "verts": 112,
+      "triangles": 216,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.DoorL",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        -0.755,
+        -0.532,
+        0.346
+      ],
+      "origin": [
+        -0.755,
+        -0.532,
+        0.346
+      ]
+    },
+    {
+      "name": "Closet.Carcass.DoorL.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.DoorL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.755,
+        -0.532,
+        0.346
+      ],
+      "bounds": [
+        [
+          -0.799,
+          -0.766,
+          0.342
+        ],
+        [
+          0.0136,
+          -0.401,
+          2.222
+        ]
+      ],
+      "materials": [
+        "Base.VioletWood",
+        "Base.Burnish",
+        "Base.Purple",
+        "Base.Brassy",
+        "Base.Edge",
+        "Base.Gilt",
+        "Base.Glow",
+        "Base.Bronze"
+      ],
+      "verts": 1592,
+      "triangles": 2996,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.DoorL.Ring",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass.DoorL",
+      "bone": "",
+      "local": [
+        0.565,
+        -0.193,
+        0.74
+      ],
+      "origin": [
+        -0.19,
+        -0.725,
+        1.086
+      ]
+    },
+    {
+      "name": "Closet.Carcass.DoorL.Ring.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.DoorL.Ring",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.19,
+        -0.725,
+        1.086
+      ],
+      "bounds": [
+        [
+          -0.34647,
+          -0.757,
+          0.81931
+        ],
+        [
+          -0.03353,
+          -0.693,
+          1.11869
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Burnish"
+      ],
+      "verts": 210,
+      "triangles": 412,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.DoorR",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.755,
+        -0.532,
+        0.346
+      ],
+      "origin": [
+        0.755,
+        -0.532,
+        0.346
+      ]
+    },
+    {
+      "name": "Closet.Carcass.DoorR.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.DoorR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.755,
+        -0.532,
+        0.346
+      ],
+      "bounds": [
+        [
+          -0.13738,
+          -0.766,
+          0.342
+        ],
+        [
+          0.79611,
+          -0.401,
+          2.222
+        ]
+      ],
+      "materials": [
+        "Base.VioletWood",
+        "Base.Burnish",
+        "Base.Purple",
+        "Base.Brassy",
+        "Base.Edge",
+        "Base.Gilt",
+        "Base.Glow",
+        "Base.Bronze"
+      ],
+      "verts": 1656,
+      "triangles": 3120,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.DoorR.Ring",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass.DoorR",
+      "bone": "",
+      "local": [
+        -0.565,
+        -0.193,
+        0.74
+      ],
+      "origin": [
+        0.19,
+        -0.725,
+        1.086
+      ]
+    },
+    {
+      "name": "Closet.Carcass.DoorR.Ring.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.DoorR.Ring",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.19,
+        -0.725,
+        1.086
+      ],
+      "bounds": [
+        [
+          0.03353,
+          -0.757,
+          0.81931
+        ],
+        [
+          0.34647,
+          -0.693,
+          1.11869
+        ]
+      ],
+      "materials": [
+        "Base.Gilt",
+        "Base.Burnish"
+      ],
+      "verts": 210,
+      "triangles": 412,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.EyeL",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        -0.395,
+        -0.642,
+        2.56
+      ],
+      "origin": [
+        -0.395,
+        -0.642,
+        2.56
+      ]
+    },
+    {
+      "name": "Closet.Carcass.EyeL.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.EyeL",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.395,
+        -0.642,
+        2.56
+      ],
+      "bounds": [
+        [
+          -0.63805,
+          -0.75511,
+          2.37171
+        ],
+        [
+          -0.15195,
+          -0.52889,
+          2.74829
+        ]
+      ],
+      "materials": [
+        "Base.Glow"
+      ],
+      "verts": 86,
+      "triangles": 168,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.EyeL.Iris",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass.EyeL",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.115,
+        0.0
+      ],
+      "origin": [
+        -0.395,
+        -0.757,
+        2.56
+      ]
+    },
+    {
+      "name": "Closet.Carcass.EyeL.Iris.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.EyeL.Iris",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.395,
+        -0.757,
+        2.56
+      ],
+      "bounds": [
+        [
+          -0.459,
+          -0.801,
+          2.466
+        ],
+        [
+          -0.331,
+          -0.72276,
+          2.69
+        ]
+      ],
+      "materials": [
+        "Base.Void",
+        "Base.Hot",
+        "Base.Star"
+      ],
+      "verts": 98,
+      "triangles": 184,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.EyeR",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.395,
+        -0.642,
+        2.56
+      ],
+      "origin": [
+        0.395,
+        -0.642,
+        2.56
+      ]
+    },
+    {
+      "name": "Closet.Carcass.EyeR.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.EyeR",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.395,
+        -0.642,
+        2.56
+      ],
+      "bounds": [
+        [
+          0.15195,
+          -0.75511,
+          2.37171
+        ],
+        [
+          0.63805,
+          -0.52889,
+          2.74829
+        ]
+      ],
+      "materials": [
+        "Base.Glow"
+      ],
+      "verts": 86,
+      "triangles": 168,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.EyeR.Iris",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass.EyeR",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.115,
+        0.0
+      ],
+      "origin": [
+        0.395,
+        -0.757,
+        2.56
+      ]
+    },
+    {
+      "name": "Closet.Carcass.EyeR.Iris.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.EyeR.Iris",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.395,
+        -0.757,
+        2.56
+      ],
+      "bounds": [
+        [
+          0.331,
+          -0.801,
+          2.466
+        ],
+        [
+          0.459,
+          -0.72276,
+          2.69
+        ]
+      ],
+      "materials": [
+        "Base.Void",
+        "Base.Hot",
+        "Base.Star"
+      ],
+      "verts": 98,
+      "triangles": 184,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.Funnel",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.0,
+        0.112,
+        1.319
+      ],
+      "origin": [
+        0.0,
+        0.112,
+        1.319
+      ]
+    },
+    {
+      "name": "Closet.Carcass.Funnel.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.Funnel",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.112,
+        1.319
+      ],
+      "bounds": [
+        [
+          -0.8051,
+          -0.07561,
+          0.5139
+        ],
+        [
+          0.8051,
+          0.2135,
+          2.1241
+        ]
+      ],
+      "materials": [
+        "Base.Night",
+        "Base.Magic",
+        "Base.Star",
+        "Base.Purple",
+        "Base.Lilac"
+      ],
+      "verts": 766,
+      "triangles": 1480,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.10338,
+          -0.83396,
+          0.0
+        ],
+        [
+          1.10338,
+          0.626,
+          3.12329
+        ]
+      ],
+      "materials": [
+        "Base.VioletWood",
+        "Base.Night",
+        "Base.Purple",
+        "Base.Burnish",
+        "Base.Brassy",
+        "Base.Gilt",
+        "Base.Sky",
+        "Base.Edge",
+        "Base.Tooth",
+        "Base.Ivory",
+        "Base.Gums",
+        "Base.TonguePink"
+      ],
+      "verts": 5713,
+      "triangles": 10786,
+      "groups": []
+    },
+    {
+      "name": "Closet.Carcass.Tongue",
+      "type": "EMPTY",
+      "parent": "Closet.Carcass",
+      "bone": "",
+      "local": [
+        0.0,
+        -0.14,
+        0.696
+      ],
+      "origin": [
+        0.0,
+        -0.14,
+        0.696
+      ]
+    },
+    {
+      "name": "Closet.Carcass.Tongue.Geo",
+      "type": "MESH",
+      "parent": "Closet.Carcass.Tongue",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        -0.14,
+        0.696
+      ],
+      "bounds": [
+        [
+          -0.25466,
+          -0.25118,
+          0.611
+        ],
+        [
+          0.31534,
+          -0.14,
+          1.48078
+        ]
+      ],
+      "materials": [
+        "Base.TonguePink",
+        "Base.Gums"
+      ],
+      "verts": 288,
+      "triangles": 560,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "c397a9f71c645a880ee26c5eac92d59a45b880c95e56fb9ede3368a972162259"
+}

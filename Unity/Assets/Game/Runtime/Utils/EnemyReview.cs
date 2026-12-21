@@ -83,12 +83,14 @@ namespace Abyss
                     Warp(origin+V.Right*2.79f+V.Forward*4.45f,0);
                     AimAt(origin+V.Up*1.53f+V.Forward*2.63f);
                 }
+                ObserveRig(specimen);
                 string id=species.ToString()+n;
                 if(kind==0)Frames(id,.08f,.357f,.52f,.618f,.725f,.92f,1.12f,1.51f);
                 else if(kind==1)Frames(id,.06f,.34f,.78f,.957f,1.12f,1.31f);
                 else Frames(id,.1f,.56f,.743f,.824f,.954f,1.061f,1.24f,1.365f,1.47f,1.66f,1.953f,2.24f,2.697f,2.98f);
                 if(age>(kind==0?1.72f:kind==1?1.48f:n==5?1.93f:n==4?3.956f:3.26f))
                 {
+                    ReportRig(specimen);
                     if(n==0)Require(Me.record.hp==92,"Укус");
                     if(n==1)Require(Me.record.hp==100 && !specimen.connectedHit,"Промах");
                     if(n==2)Require(Me.record.hp==82,"Удар");

@@ -9,6 +9,89 @@ namespace Abyss
     {
         int examined,nearWalls,insideBarriers,behindModel;
         float offsetPeak;
+        Vector3 plantedLeft,plantedRight;
+        void GaitCheck()
+        {
+            if(IsMenu){if(frame==15)NewQA();return;}
+            if(chapter==0)
+            {
+                if(frame<10)return;
+                Warp(new V(.38f,0,-1.47f),0);
+                Angle(true);injected.held=Buttons.Crouch;Next();return;
+            }
+            if(chapter==1)
+            {
+                if(age<.64f)return;
+                var actor=Stage.TestActor(LocalId);
+                var l=actor.Part("BootL").position;
+                var r=actor.Part("BootR").position;
+                if(stepIndex==0)
+                {
+                    Shot("Crouch-"+n);plantedLeft=l;plantedRight=r;stepIndex++;
+                }
+                Require(Me.low>.99f && Vector3.Distance(l,plantedLeft)<.002f &&
+                    Vector3.Distance(r,plantedRight)<.002f,"Стопы в приседе "+n);
+                if(age<1.37f)return;
+                if(n<4){Phase();Me.record.skin=n;return;}
+                Me.record.skin=0;injected.held=0;injected.forward=1;Next();return;
+            }
+            if(chapter==2)
+            {
+                if(age>.42f)injected.held=Buttons.Run;
+                if(age>.78f){injected.forward=0;injected.held=0;}
+                Frames("WalkRun",.24f,.45f,.5f,.56f,.71f,.81f,.95f);
+                if(age>1.17f){injected.yaw=23;Next();}
+                return;
+            }
+            if(chapter>=4)
+            {
+                var s=Rules.layout.stairs;
+                bool upper=chapter<=5,down=chapter%2==0;
+                int index=upper?0:1;
+                float run=s.run[index],top=upper?0:-s.steps[0]*s.rise;
+                if(frame==1)
+                {
+                    float d=down?.24f:run-.24f;
+                    var point=upper?new V(s.top[0]+d,0,s.top[1]):
+                        new V(s.top[0]+s.run[0]+s.width*.5f,top,s.top[1]+s.width*.5f+d);
+                    Warp(point.WithY(Sim.map.Terrain(point)),(upper?90:0)+(down?0:180),down?-29:14);
+                    Angle(true);injected.forward=.27f;
+                    return;
+                }
+                float along=upper?Me.p.x-s.top[0]:Me.p.z-s.top[1]-s.width*.5f;
+                float t=along*s.steps[index]/run;
+                if(age>.19f && t>1 && t<s.steps[index]-1 && !Stage.FirstPerson && Me.grounded)
+                {
+                    int tread=Mathf.FloorToInt(t);
+                    var ankle=Stage.TestActor(LocalId).Part(tread%2==0?"BootL":"BootR");
+                    float error=Mathf.Abs(ankle.position.y-(top-(tread+.5f)*s.rise+.102f));
+                    if(error>.03f && error>offsetPeak)Debug.Log($"ABYSS contact {t:F3} {ankle.position:F3} {Me.p}");
+                    offsetPeak=Mathf.Max(offsetPeak,error);
+                    if(stepIndex++==14)Shot("Stairs-"+chapter);
+                }
+                if(down?along>run-.22f:along<.22f)
+                {
+                    Debug.Log($"ABYSS Stair {chapter} samples={stepIndex} ankle={offsetPeak:F4}");
+                    Require(stepIndex>2 && offsetPeak<.035f,"Опора на ступени "+chapter);
+                    offsetPeak=0;injected.forward=0;
+                    if(chapter==7)Done();else Next();
+                }
+                else Require(age<8,"Проход по маршу "+chapter);
+                return;
+            }
+            if(age<.23f)return;
+            var body=Stage.TestActor(LocalId).transform;
+            if(stepIndex==0)
+            {
+                Require(Mathf.Abs(Mathf.DeltaAngle(body.eulerAngles.y,0))<1 && Mathf.Abs(Me.yaw-23)<1,"Малый поворот");
+                Shot("Look");injected.yaw=125;stepIndex++;
+            }
+            if(age>.92f)
+            {
+                Require(Mathf.Abs(Mathf.DeltaAngle(body.eulerAngles.y,125))<2,"Поворот корпуса");
+                Shot("Turn");Next();
+            }
+        }
         void ObserveLens()
         {
             var a=Stage.eye.transform.position.Sim();

@@ -10,7 +10,7 @@ namespace Abyss
         internal Rig Principal=>me!=null && rigs.TryGetValue(me.Id,out var r)?r:null;
         internal int focusTarget;
         internal Vector2 requested;
-        internal void PhotographEyes()
+        internal void PhotographEyes(int sample)
         {
             // The camera is moved after the eyes have been posed. The real lens is restored
             // by the normal camera update before the next simulated frame.
@@ -18,6 +18,14 @@ namespace Abyss
             var center=me.Eye(rules).U()+Vector3.up*.016f;
             var camera=eye.transform;
             camera.position=center+(camera.position-center).normalized*1.126f;
+            if(sample>=1 && sample<=5)
+            {
+                float angle=sample switch { 1=>-43,2=>-73,3=>-19,4=>0,_=>11 };
+                camera.position=center+Quaternion.Euler(0,angle,0)*(camera.position-center);
+                if(sample==3)Principal.Expression(0,.78f,0,0,0);
+                if(sample==4)Principal.Expression(0,0,0,.92f,0);
+                if(sample==5)Principal.Expression(0,0,.86f,0,0);
+            }
             camera.LookAt(center);eye.fieldOfView=36;
         }
     }
@@ -109,6 +117,7 @@ namespace Abyss
                         GazeOn(-1,"Собеседник вышел");Shot(prefix+"Return");
                         Sim.Drops.Remove(interest);Phase();return;
                     default:
+                        if(chapter==1 && frame<=5)Shot($"Mouth-{frame}");
                         if(age<.565f || !blinkSeen && age<3.36f)return;
                         GazeOn(0,"Предмет убран");
                         Require(blinkSeen,"Моргание "+skinTest);

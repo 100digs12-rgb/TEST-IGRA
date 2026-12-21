@@ -1,0 +1,281 @@
+{
+  "name": "Chest",
+  "sheet": "Подвал/Оружейный-сундук.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 7252,
+  "triangles": 19976,
+  "parts": 10,
+  "nodes": [
+    {
+      "name": "Chest",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Chest.Core",
+      "type": "EMPTY",
+      "parent": "Chest",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.267
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.267
+      ]
+    },
+    {
+      "name": "Chest.Core.Geo",
+      "type": "MESH",
+      "parent": "Chest.Core",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.267
+      ],
+      "bounds": [
+        [
+          -1.286,
+          -0.566,
+          0.2505
+        ],
+        [
+          1.286,
+          0.566,
+          0.3135
+        ]
+      ],
+      "materials": [
+        "Base.SmithPlasma"
+      ],
+      "verts": 32,
+      "triangles": 60,
+      "groups": []
+    },
+    {
+      "name": "Chest.Geo",
+      "type": "MESH",
+      "parent": "Chest",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.51076,
+          -0.8335,
+          0.002
+        ],
+        [
+          1.51076,
+          0.78567,
+          0.7334
+        ]
+      ],
+      "materials": [
+        "Base.SmithOxD",
+        "Base.SmithOx",
+        "Base.SmithDark",
+        "Base.SmithOxL",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithInlay",
+        "Base.SmithSteel",
+        "Base.SmithAzure"
+      ],
+      "verts": 8136,
+      "triangles": 15336,
+      "groups": []
+    },
+    {
+      "name": "Chest.Lid",
+      "type": "EMPTY",
+      "parent": "Chest",
+      "bone": "",
+      "local": [
+        0.0,
+        0.658,
+        0.688
+      ],
+      "origin": [
+        0.0,
+        0.658,
+        0.688
+      ]
+    },
+    {
+      "name": "Chest.Lid.Clasp-1",
+      "type": "EMPTY",
+      "parent": "Chest.Lid",
+      "bone": "",
+      "local": [
+        -0.786,
+        -1.413,
+        0.07
+      ],
+      "origin": [
+        -0.786,
+        -0.755,
+        0.758
+      ]
+    },
+    {
+      "name": "Chest.Lid.Clasp-1.Geo",
+      "type": "MESH",
+      "parent": "Chest.Lid.Clasp-1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.786,
+        -0.755,
+        0.758
+      ],
+      "bounds": [
+        [
+          -0.9175,
+          -0.831,
+          0.595
+        ],
+        [
+          -0.6545,
+          -0.704,
+          0.80772
+        ]
+      ],
+      "materials": [
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithBand"
+      ],
+      "verts": 224,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Chest.Lid.Clasp1",
+      "type": "EMPTY",
+      "parent": "Chest.Lid",
+      "bone": "",
+      "local": [
+        0.786,
+        -1.413,
+        0.07
+      ],
+      "origin": [
+        0.786,
+        -0.755,
+        0.758
+      ]
+    },
+    {
+      "name": "Chest.Lid.Clasp1.Geo",
+      "type": "MESH",
+      "parent": "Chest.Lid.Clasp1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.786,
+        -0.755,
+        0.758
+      ],
+      "bounds": [
+        [
+          0.6545,
+          -0.831,
+          0.595
+        ],
+        [
+          0.9175,
+          -0.704,
+          0.80772
+        ]
+      ],
+      "materials": [
+        "Base.SmithGold",
+        "Base.SmithGlow",
+        "Base.SmithBand"
+      ],
+      "verts": 224,
+      "triangles": 432,
+      "groups": []
+    },
+    {
+      "name": "Chest.Lid.Geo",
+      "type": "MESH",
+      "parent": "Chest.Lid",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.658,
+        0.688
+      ],
+      "bounds": [
+        [
+          -1.4275,
+          -0.726,
+          0.6426
+        ],
+        [
+          1.4275,
+          0.7165,
+          0.88605
+        ]
+      ],
+      "materials": [
+        "Base.SmithOx",
+        "Base.SmithOxD",
+        "Base.SmithOxL",
+        "Base.SmithBand",
+        "Base.SmithGold",
+        "Base.SmithGlow"
+      ],
+      "verts": 1952,
+      "triangles": 3716,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "0d73d8552c68222dccf67d94a759e0eb9cb5bb28825152a697ec394bd3dd67a4"
+}

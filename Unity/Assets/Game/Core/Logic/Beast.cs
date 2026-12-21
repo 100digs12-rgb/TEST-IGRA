@@ -235,7 +235,7 @@ namespace Abyss.Core
             var p=state.Player(e.target);
             bool strike=Fighter(p) && InFront(e,p,rules.test.swingRange,Cos(rules.test.swingHalfDegrees*V.Rad));
             e.connectedHit=strike;
-            Cue("backhand",e.p+e.facing*2,p,e.id,default,strike?1:.4f);
+            Cue("backhand",e.p+e.facing*2,p,e.id,strike?p.p:e.aim,strike?1:.4f);
             if(strike)
             {
                 bool drop=Raid.dice.Unit()<rules.test.knockdownChance;

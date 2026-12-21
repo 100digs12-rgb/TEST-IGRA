@@ -92,6 +92,8 @@ namespace Abyss.Core
             if(read)d.item=new Item();
             Equipment(d.item);Field(ref d.found);Field(ref d.p);Field(ref d.velocity);
             Field(ref d.wait);Field(ref d.yaw);Field(ref d.source);Field(ref d.resting);
+            Field(ref d.axis);Field(ref d.ahead);Field(ref d.spin);Field(ref d.grabber);
+            Check(d.grabber>=0 && d.axis.Sqr<1.01f && d.ahead.Sqr<1.01f);
         }
         void Stalls(Market m)
         {
@@ -118,11 +120,12 @@ namespace Abyss.Core
             Field(ref rec.id);Field(ref rec.skin);Field(ref rec.team);Field(ref rec.seals);
             String(ref rec.name,24);Fixed(ref rec.upgrades,5);
             Field(ref rec.hp);Field(ref rec.stamina);Field(ref rec.charge);
+            Field(ref p.mana);Field(ref p.beamDistance);
             var bag=rec.bag;
             Field(ref bag.active);Thing(ref bag.carry);
             foreach(var slot in bag.slots)Many(slot.items,5,Equipment);
             Check(rec.id>0 && rec.skin>=0 && rec.skin<5 && rec.team>=0 && rec.team<10 && bag.active>=0 && bag.active<3);
-            byte pose=Tag((byte)p.pose,(byte)Pose.Pull),panel=Tag((byte)p.panel,(byte)Panel.Forge);
+            byte pose=Tag((byte)p.pose,(byte)Pose.Tether),panel=Tag((byte)p.panel,(byte)Panel.Forge);
             if(read){p.pose=(Pose)pose;p.panel=(Panel)panel;}
             Field(ref p.connected);Field(ref p.grounded);Field(ref p.exhausted);Field(ref p.ready);
             Field(ref p.radio);Field(ref p.front);Field(ref p.running);Field(ref p.speaking);Field(ref p.committed);
@@ -130,6 +133,7 @@ namespace Abyss.Core
             Field(ref p.handType);Field(ref p.gesture);Field(ref p.combo);Field(ref p.poseArg);Field(ref p.noticeId);
             Field(ref p.reward);Field(ref p.raidSeals);Field(ref p.revivals);Field(ref p.delivered);
             Field(ref p.seenRoom);Field(ref p.p);Field(ref p.knock);Field(ref p.from);Field(ref p.destination);
+            if(p.pose==Pose.Catch){Field(ref p.catchAxis);Field(ref p.catchAhead);}
             Field(ref p.lastLook);Field(ref p.aimTarget);Field(ref p.yaw);Field(ref p.pitch);Field(ref p.velocityY);
             Field(ref p.apex);Field(ref p.low);Field(ref p.stride);Field(ref p.speed);Field(ref p.timeMoving);
             Field(ref p.tiredTime);Field(ref p.sinceShot);Field(ref p.comboTime);Field(ref p.attackCooldown);

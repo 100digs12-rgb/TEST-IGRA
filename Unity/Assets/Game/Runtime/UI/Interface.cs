@@ -10,6 +10,9 @@ namespace Abyss
     public sealed partial class GameApp
     {
         Ink ink;
+        StartupSequence startup;
+        Texture2D developerLogo;
+        internal static bool StartupSkipPressed=>Keyboard.current?.spaceKey.wasPressedThisFrame==true;
         public Font Labels=>ink?.Face??Art.font;
         bool wheel;
         int direction=-1;
@@ -28,6 +31,12 @@ namespace Abyss
             ink=new Ink(this);
             rarities=Array.ConvertAll(Rules.player.gems,ConvertSpace.Hex);
             ShowTitle();
+            if(!IsQA)BeginStartup();
+        }
+        void BeginStartup()
+        {
+            developerLogo=Resources.Load<Texture2D>("DeveloperLogo");
+            startup=new StartupSequence(developerLogo!=null);
         }
         void Choose(Choice c,int arg=0,int value=0,int item=0)
         {
@@ -47,8 +56,18 @@ namespace Abyss
         partial void OverlayEnd();
         partial void ReadMenus()
         {
-            if(IsQA)return;
+            if(IsQA || startup!=null)return;
+            if(Focused && DeveloperProfile && Keyboard.current?.f1Key.wasPressedThisFrame==true &&
+                (!Paused || page==Page.Pause || page==Page.Developer) && question==Question.None)
+            {
+                ToggleDeveloper();return;
+            }
             bool cancel=Keyboard.current?.escapeKey.wasPressedThisFrame==true;
+            if(Inspecting)
+            {
+                if(cancel){inspecting=false;Input.Sync(Me);}
+                return;
+            }
             bool used=false;
             MenuKeys(cancel,ref used);
             if(used||Me==null){wheel=false;return;}
@@ -60,7 +79,7 @@ namespace Abyss
                 else FocusPause();
                 return;
             }
-            if(Paused || Me.panel!=Panel.None || !Me.Alive || World.lift.Locked || Me.Busy || Me.lockId>=0 ||
+            if(Paused || Me.panel!=Panel.None || !Me.Alive || World.lift.LockMovement || Me.Busy || Me.lockId>=0 ||
                Me.grabbedBy>=0 || Me.Bag.carry!=null || !Me.grounded || Me.motion>.04f)
             {
                 wheel=false;
@@ -91,6 +110,20 @@ namespace Abyss
         }
         partial void Paint()
         {
+            if(startup!=null)
+            {
+                startup.Tick(Now,Focused,!IsQA && StartupSkipPressed);
+                if(startup.Current!=StartupSequence.Screen.Finished)
+                {
+                    ink.Start(false);
+                    DrawStartup();
+                    ink.Finish();
+                    return;
+                }
+                startup=null;
+                developerLogo=null;
+                consumePointer=true;
+            }
             var p=Me;
             bool ui=IsMenu || Paused || p==null || p.panel!=Panel.None || wheel;
             ink.Start(ui && Focused,ui?1:Config.hud);
@@ -101,10 +134,15 @@ namespace Abyss
             {
                 UserInterface();
             }
+            else if(Inspecting)
+            {
+                ink.Text("Пауза    •    WASD   полёт      Q / E   высота      Shift   быстрее      Esc   вернуться      F1   меню",
+                    ink.X-490,ink.H-55,980,40,17,cream,C);
+            }
             else if(p!=null)
             {
                 if(former!=p.panel){former=p.panel;EnterPanel();}
-                if(Ready)
+                if(Ready || World.lift.Riding)
                 {
                     if(p.panel!=Panel.None && p.panelDelay<=0)StationMenu();
                     else
@@ -138,10 +176,44 @@ namespace Abyss
             ink.Rect(ink.X-115,ink.Y+67,230,4,brown);
             ink.Rect(ink.X-115,ink.Y+67,230*Stage.Progress,4,honey);
         }
+        string Talent(School school,int tier,int level)
+        {
+            var s=Rules.staff;
+            bool high=level==s.levels[3];
+            if(level==s.levels[2])
+                return school==School.Fire?s.stream.ultimates[tier]:s.Ultimate(school);
+            if(!high && level!=s.levels[1])return null;
+            return school switch {
+                School.Fire=>high?"Усиленный поджог":"Поджог",
+                School.Frost=>high?"Заморозка за три удара":"Замедление",
+                School.Poison=>high?"Усиленный яд":"Отравление",
+                School.Rage=>"Прямой урон ×"+(high?s.schools.rage.master:s.schools.rage.trained).ToString("0.##").Replace('.',','),
+                _=>"Дальность "+(Rules.player.attack_range_m+s.schools.heal.bonus_m[high?1:0]).ToString("0")+" м"
+            };
+        }
+
+        bool ForgeText()
+        {
+            if(!Stage.SmithResult(Me.Id,out var pos,out float t,out bool success,out int level,out var school,out int tier))return false;
+            if(t>2.168f)return true;
+            if(!Project(pos.Sim(),out var pt))pt=new Vector2(ink.X,ink.Y);
+            string unlocked=success?Talent(school,tier,level):null;
+            float top=ink.Alpha;
+            ink.Alpha*=Mathf.SmoothStep(0,1,Mathf.Clamp01(t/.081f))*Mathf.Clamp01((2.168f-t)*2.12f);
+            float x=Mathf.Clamp(pt.x,177,ink.W-177);
+            float y=Mathf.Clamp(pt.y-97-55*Mathf.Sqrt(t*.47f),43,ink.H-165);
+            ink.Text(success?"Уровень "+level:"Без изменений",x-174,y-23,348,43,29,success?honey:cream,C,true,ink.Title);
+            if(unlocked!=null)
+                ink.Text(unlocked,x-170,y+16,340,32,21,Color.Lerp(Gem(tier),milk,.591f),C,true,null,false,true,0,true);
+            ink.Alpha=top;
+            return true;
+        }
+
         void Alert()
         {
             var p=Me;
             if(p.noticeTime<=0 || string.IsNullOrEmpty(p.notice))return;
+            if((p.notice=="Без изменений" || p.notice.StartsWith("Посох усилен",StringComparison.Ordinal)) && ForgeText())return;
             float w=Mathf.Clamp(36+p.notice.Length*11,200,ink.W-32);
             bool menu=p.panel!=Panel.None;
             float y=menu?ink.H-48:ink.H-141;

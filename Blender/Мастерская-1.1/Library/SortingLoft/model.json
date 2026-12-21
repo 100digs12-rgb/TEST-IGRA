@@ -1,0 +1,67 @@
+{
+  "name": "SortingLoft",
+  "sheet": "Фабрика-игрушек/02-Планировка.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": "UpperDeck",
+  "originalTriangles": 0,
+  "triangles": 13244,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "SortingLoft",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "SortingLoft.Geo",
+      "type": "MESH",
+      "parent": "SortingLoft",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -6.355,
+          -1.28067,
+          0.0
+        ],
+        [
+          6.36009,
+          1.28067,
+          3.765
+        ]
+      ],
+      "materials": [
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Patina"
+      ],
+      "verts": 7312,
+      "triangles": 13244,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "7ed3812afd5e0984eb527e98840bc0cd28bbe23a5d78ff6e3fa9c0a4b617c0d2"
+}

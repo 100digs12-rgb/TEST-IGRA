@@ -1,0 +1,67 @@
+{
+  "name": "Window",
+  "sheet": "Фабрика-игрушек/03-Швейный-цех.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 156,
+  "triangles": 824,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Window",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Window.Geo",
+      "type": "MESH",
+      "parent": "Window",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -1.795,
+          -1.31,
+          -0.1865
+        ],
+        [
+          1.795,
+          1.31,
+          0.027
+        ]
+      ],
+      "materials": [
+        "Base.Twilight",
+        "Base.Rafter",
+        "Base.Oxide",
+        "Base.Rust",
+        "Base.Soot"
+      ],
+      "verts": 488,
+      "triangles": 824,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "b38f9686ae0dbdd436349f58a2621416672b6d262568ef2ffd3e33025ede1856"
+}

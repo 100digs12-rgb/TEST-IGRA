@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЕСТ-ИГРА · 1.1 · Кадры из игры</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1240px,94%);background:#100f14;color:#fff4db;font:16px/1.5 system-ui,sans-serif}
+header,nav,footer,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:24px 0 15px;border-bottom:1px solid #49404a;justify-content:space-between}
+h1{font:700 clamp(23px,3vw,34px) Georgia,serif;letter-spacing:-.03em;margin:0}
+small,footer,aside{color:#c5b9b1}small{font-size:13px;letter-spacing:.13em;text-transform:uppercase}
+nav{gap:4px}button,select{font:inherit;background:#26202b;color:inherit;padding:9px 16px;border:1px solid #4f424b;cursor:pointer;border-radius:6px}
+button[aria-pressed=true]{color:#2c160e;background:#ffbc69;border-color:#ffbc69;font-weight:650}
+button:hover,select:hover{border-color:#ffbc69}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #6be4d0;outline-offset:3px}
+.line{padding:16px 0}#counter{margin-left:auto;font-variant-numeric:tabular-nums;color:#ffbc69}
+figure{margin:0;position:relative;background:black;aspect-ratio:16/9;overflow:hidden;border-radius:6px;--divider:42%}
+img,video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#old{clip-path:inset(0 calc(100% - var(--divider)) 0 0)}
+#rule{position:absolute;left:var(--divider);width:2px;height:100%;background:#ffe5bd;pointer-events:none}
+#compare{display:flex;align-items:center;gap:16px;color:#ffdcaa;margin-top:12px}
+input{accent-color:#ffc071;flex:1;cursor:ew-resize}
+footer{justify-content:space-between;margin:16px 0 28px;font-size:14px}
+aside{font-size:14px}a{color:#80e3ce} [hidden]{display:none!important}
+@media(max-width:680px){button,select{font-size:14px;padding:8px}#counter{display:none}select{max-width:70%}header{padding-top:16px}}
+</style>
+<header><div><small>Windows · 1.1 Preview</small><h1>ТЕСТ-ИГРА</h1></div><nav aria-label="Разделы"></nav></header>
+<main>
+<div class="line"><button id="prev" aria-label="Предыдущий кадр">←</button><select id="scene" aria-label="Сцена"></select><button id="next" aria-label="Следующий кадр">→</button><span id="counter"></span></div>
+<figure><img id="current" alt=""><img id="old" alt=""><div id="rule"></div><video controls playsinline preload="metadata" hidden></video></figure>
+<div id="compare">До<input type="range" min="0" max="100" value="42" aria-label="Доля исходного кадра">После</div>
+<footer><aside></aside><a id="open" target="_blank" rel="noopener">Открыть файл ↗</a></footer>
+</main>
+<script>
+const $=q=>document.querySelector(q), scene=$('#scene'), current=$('#current'), old=$('#old'), video=$('video');
+const frames=(dir,entries)=>entries.map(([title,file])=>[title,dir+'/'+file+'.png']);
+const factory=[['Галерея','05-Gallery'],['Вход','03-Entrance'],['Кучи игрушек','06-Toys'],['Швейный цех','09-Stitches'],['Главный зал','12-Chamber'],['Верхняя площадка','15-Gallery']];
+const sets={
+'Фабрика':factory.map(([title,file])=>[title,'Atelier11-factory-1920-2/Room-'+file+'.png','Before11-factory-1280-1/Room-'+file+'.png']).concat(frames('Atelier11-factory-1920-2',[['Окна мастерской','Room-02-Workshop'],['Котельная','Room-04-Boiler'],['Склад','Room-01-Stockroom']])),
+'Испытания':frames('Encore11-trials-1280-1',[['Зеркало','Mirror'],['Искатель крупным планом','Voice'],['Переходы F1','Trials'],['Выбор противника','Combat'],['Появление босса','Arena'],['Свободная камера · слон','Inspect'],['После сброса · медведь','Repeat']]).concat(frames('Tour11-gait-1280-1',['Искатель','Монстрик','Робот','Мистическое существо','Король джекпотов'].map((name,i)=>[name+' · присед','Crouch-'+i]))),
+'Оружие':frames('Rod11-arsenal-1280-1',[['Проклятый посох','StaffStarter'],...['Fire','Frost','Poison','Rage','Heal'].flatMap((key,i)=>['Обычный','Редкий','Эпический','Легендарный'].map((tier,n)=>[['Огонь','Заморозка','Яд','Ярость','Лечение'][i]+' · '+tier,'Staff'+key+(i===0||i===4||n>0?n:'')]))]),
+'Видео':[['Огонь и захват · 1.1','Atelier11-showcase-1280-1/Gameplay.mp4'],['Огонь и захват · до обновления','EmberV9-showcase-1280-1/Gameplay.mp4']]
+};
+let group;
+function show(){
+ const index=scene.selectedIndex, [title,path,original]=sets[group][index], film=path.endsWith('.mp4');
+ video.pause();video.hidden=!film;current.hidden=film;old.hidden=$('#compare').hidden=$('#rule').hidden=!original;
+ if(film)video.src='Work/'+path;
+ else{current.src='Work/'+path;current.alt=title+' после обновления';}
+ if(original){old.src='Work/'+original;old.alt=title+' до обновления';}
+ $('#open').href='Work/'+path;
+ $('#counter').textContent=(index+1)+' / '+sets[group].length;
+ $('aside').textContent=original?'Сдвигайте ползунок. Слева 720p, справа 1080p. Расстановка в цехах зависит от генератора.':
+ film?'Звук записан внутри игры. Включите воспроизведение для просмотра.':'Кадр из контрольной сборки. Переключение стрелками ← →.';
+}
+function select(name){
+ group=name;
+ for(const btn of $('nav').children)btn.setAttribute('aria-pressed',String(btn.textContent===name));
+ scene.replaceChildren(...sets[name].map(([label])=>new Option(label)));scene.selectedIndex=0;show();
+}
+for(const name of Object.keys(sets)){
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>select(name);$('nav').append(b);
+}
+function step(n){const l=scene.length;scene.selectedIndex=(scene.selectedIndex+n+l)%l;show()}
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);scene.onchange=show;
+$('input').oninput=e=>$('figure').style.setProperty('--divider',e.target.value+'%');
+document.onkeydown=e=>{if(e.target.matches('input,select,video'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
+select('Фабрика');
+</script>
+</html>

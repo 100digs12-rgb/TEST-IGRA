@@ -1,0 +1,70 @@
+{
+  "name": "Calm1",
+  "sheet": "Фабрика-игрушек/13-Зайчонок.png",
+  "source": "Blender/Вылазка/Library/clues.blend",
+  "sourceSHA256": "d7c220fa201357f689eaeefa571bc21660516214ae6c263231e96b4322b1e8b6",
+  "originalTriangles": 3250,
+  "triangles": 18552,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Calm1",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Calm1.Geo",
+      "type": "MESH",
+      "parent": "Calm1",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.1963,
+          -0.21401,
+          0.0002
+        ],
+        [
+          0.35887,
+          0.16388,
+          0.85601
+        ]
+      ],
+      "materials": [
+        "Base.Heather",
+        "Base.Tar",
+        "Base.PlushCord",
+        "Base.Char",
+        "Base.Velveteen",
+        "Base.Powder",
+        "Base.Biscuit",
+        "Base.Lilac",
+        "Base.Linen"
+      ],
+      "verts": 9956,
+      "triangles": 18552,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a7eb9f6720b8097c740ae1336c88380638abceeb9608d22adebe6607e6885e7e"
+}

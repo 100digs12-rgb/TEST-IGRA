@@ -1,0 +1,170 @@
+{
+  "RodZinc": {
+    "color": "514557",
+    "emission": 0,
+    "metallic": 0.6,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodZinc.png"
+  },
+  "RodMail": {
+    "color": "32263b",
+    "emission": 0,
+    "metallic": 0.52,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodMail.png"
+  },
+  "RodDeadIron": {
+    "color": "453640",
+    "emission": 0,
+    "metallic": 0.5,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodDeadIron.png"
+  },
+  "CaneFireShade": {
+    "color": "ffffff",
+    "emission": 0,
+    "metallic": 0.56,
+    "opacity": 1,
+    "smoothness": 0.51,
+    "texture": "Textures/Canes/CaneFireShade.png"
+  },
+  "RodSable": {
+    "color": "1c1323",
+    "emission": 0,
+    "metallic": 0.31,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodSable.png"
+  },
+  "RodWraith": {
+    "color": "100c18",
+    "emission": 0,
+    "metallic": 0.26,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodWraith.png"
+  },
+  "RodCinders": {
+    "color": "410908",
+    "emission": 0.23,
+    "metallic": 0.08,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "texture": "Textures/Canes/RodCinders.png"
+  },
+  "CaneFireGlint": {
+    "color": "ffffff",
+    "emission": 0.65,
+    "metallic": 0.14,
+    "opacity": 1,
+    "smoothness": 0.65,
+    "texture": "Textures/Canes/CaneFireGlint.png"
+  },
+  "RodDarkElm": {
+    "color": "5f3425",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "texture": "Textures/Canes/RodDarkElm.png"
+  },
+  "RodSplit": {
+    "color": "bd814d",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "texture": "Textures/Canes/RodSplit.png"
+  },
+  "RodAshen": {
+    "color": "734028",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "texture": "Textures/Canes/RodAshen.png"
+  },
+  "RodGarnet": {
+    "color": "562434",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Canes/RodGarnet.png"
+  },
+  "RodPitch": {
+    "color": "26171b",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.44,
+    "texture": "Textures/Canes/RodPitch.png"
+  },
+  "RodEdged": {
+    "color": "afa0a0",
+    "emission": 0,
+    "metallic": 0.66,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodEdged.png"
+  },
+  "RodTarnished": {
+    "color": "77321a",
+    "emission": 0,
+    "metallic": 0.41,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodTarnished.png"
+  },
+  "RodBrassRed": {
+    "color": "d1611e",
+    "emission": 0.04,
+    "metallic": 0.59,
+    "opacity": 1,
+    "smoothness": 0.64,
+    "texture": "Textures/Canes/RodBrassRed.png"
+  },
+  "RodSpentCloth": {
+    "color": "845041",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.17,
+    "texture": "Textures/Canes/RodSpentCloth.png"
+  },
+  "RodPeat": {
+    "color": "322330",
+    "emission": 0,
+    "metallic": 0,
+    "opacity": 1,
+    "smoothness": 0.46,
+    "texture": "Textures/Canes/RodPeat.png"
+  },
+  "RodEmberRind": {
+    "color": "c82012",
+    "emission": 0.74,
+    "metallic": 0.22,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "texture": "Textures/Canes/RodEmberRind.png"
+  },
+  "RodThunder": {
+    "color": "ffef94",
+    "emission": 1.31,
+    "metallic": 0.1,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "texture": "Textures/Canes/RodThunder.png"
+  },
+  "RodInferno": {
+    "color": "ff6807",
+    "emission": 2.45,
+    "metallic": 0.17,
+    "opacity": 1,
+    "smoothness": 0.77,
+    "texture": "Textures/Canes/RodInferno.png"
+  }
+}

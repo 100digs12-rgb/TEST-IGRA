@@ -107,7 +107,8 @@ namespace Abyss
             Bounds bounds=default;bool initial=true;
             foreach(var renderer in obj.GetComponentsInChildren<Renderer>())
             {
-                if(!renderer.enabled)continue;
+                if(!renderer.enabled || renderer.forceRenderingOff)continue;
+                if(weapon && renderer.sharedMaterial==embers)continue;
                 if(initial){bounds=renderer.bounds;initial=false;}
                 else bounds.Encapsulate(renderer.bounds);
             }

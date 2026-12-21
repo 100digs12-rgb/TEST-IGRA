@@ -98,7 +98,8 @@ namespace Abyss.Core
             if(s.soul!=null){Inspect(s.soul);Expect(s.soul.kind==Kind.Soul,"Ящик");}
             foreach(var d in s.floor)
             {
-                Expect(d!=null && d.p.Finite && d.velocity.Finite && float.IsFinite(d.wait) && float.IsFinite(d.yaw),"Предмет на полу");
+                Expect(d!=null && d.p.Finite && d.velocity.Finite && float.IsFinite(d.wait) && float.IsFinite(d.yaw) &&
+                    d.axis.Finite && d.ahead.Finite && d.spin.Finite && d.axis.Sqr<1.01f && d.ahead.Sqr<1.01f,"Предмет на полу");
                 Inspect(d.item);
             }
         }

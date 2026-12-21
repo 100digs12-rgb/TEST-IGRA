@@ -1,0 +1,64 @@
+{
+  "name": "Carpet",
+  "sheet": "Каминный-уголок/07-Ковёр.png",
+  "source": "Blender/База/Библиотека.blend",
+  "sourceSHA256": "213fd77f50aecc214d699d8d37c97633dba3869e1c02467ca7ffa5193ae9fe0f",
+  "companion": null,
+  "originalTriangles": 5976,
+  "triangles": 60,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "Carpet",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Carpet.Geo",
+      "type": "MESH",
+      "parent": "Carpet",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.69,
+          -2.14,
+          0.0
+        ],
+        [
+          2.69,
+          2.14,
+          0.024
+        ]
+      ],
+      "materials": [
+        "Base.SnugRug",
+        "Base.SnugWelt"
+      ],
+      "verts": 32,
+      "triangles": 60,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a2bc35d4f5aa2034625702c9f3a34b820bcc960ed3c2bc50bdbba12d645fe98a"
+}

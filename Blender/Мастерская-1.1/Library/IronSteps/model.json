@@ -1,0 +1,68 @@
+{
+  "name": "IronSteps",
+  "sheet": "Фабрика-игрушек/05-Оборудование.png",
+  "source": "Blender/Вылазка/Library/factory.blend",
+  "sourceSHA256": "d0cd67fd3796f04d62fa7f1994b734766f303d44d693332ec9f57b9aedf2e8f0",
+  "companion": null,
+  "originalTriangles": 3864,
+  "triangles": 7960,
+  "parts": 2,
+  "nodes": [
+    {
+      "name": "IronSteps",
+      "type": "EMPTY",
+      "parent": null,
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "IronSteps.Geo",
+      "type": "MESH",
+      "parent": "IronSteps",
+      "bone": "",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -3.08025,
+          -1.3085,
+          -0.04933
+        ],
+        [
+          3.037,
+          1.3085,
+          3.7474
+        ]
+      ],
+      "materials": [
+        "Base.Oxide",
+        "Base.Rafter",
+        "Base.Rust",
+        "Base.Glaze",
+        "Base.Stripe",
+        "Base.Patina"
+      ],
+      "verts": 4476,
+      "triangles": 7960,
+      "groups": []
+    }
+  ],
+  "exportSHA256": "a64e73f1f7be1612e9e027b27f971bbfe259f8c7356cf777f88bb4c83a3b8cb2"
+}
